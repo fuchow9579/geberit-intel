@@ -2,8 +2,8 @@ name: Daily Geberit HK & Macau Intelligence Update
 
 on:
   schedule:
-    - cron: '30 23 * * *'
-    - cron: '30 5 * * *'
+    # 01:00 UTC = 09:00 HKT every morning
+    - cron: '0 1 * * *'
   workflow_dispatch:
 
 permissions:
@@ -32,3 +32,35 @@ jobs:
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "chore: daily intelligence update $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]"
           git push
+
+      - name: Send iPhone Push Notification (ntfy)
+        if: env.NTFY_TOPIC != ''
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          topic = os.environ["NTFY_TOPIC"].strip()
+          data = json.load(open("data/intel.json", encoding="utf-8"))
+          items = data.get("items", [])
+          st = data.get("stats", {})
+          top_titles = [f"• {it['title'][:38]}" for it in items[:3]]
+          body = (
+              f"今日精選 {st.get('totalItems', 0)} 則"
+              f"（工程 {st.get('projectsCount', 0)}｜競品 {st.get('competitors', 0)}｜零售 {st.get('retailCount', 0)}）\n"
+              + "\n".join(top_titles)
+          )
+          req = urllib.request.Request(
+              f"https://ntfy.sh/{topic}",
+              data=body.encode("utf-8"),
+              method="POST",
+              headers={
+                  "Title": "Geberit HK & Macau (09:00 Update)",
+                  "Click": "https://fuchow9579.github.io/geberit-intel/",
+                  "Priority": "default",
+                  "Tags": "newspaper",
+              },
+          )
+          with urllib.request.urlopen(req, timeout=15) as resp:
+              print("NTFY_STATUS=", resp.status)
+          PY
