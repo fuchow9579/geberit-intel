@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Geberit 情報" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>GEBERIT HK &amp; Macau — 每日市場情報</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <!-- Minimal Swiss Header -->
+    <header class="header">
+      <div class="brand">
+        <span class="brand-logo">GEBERIT</span>
+        <span class="brand-divider">/</span>
+        <span class="brand-title">HK &amp; Macau 每日情報</span>
+      </div>
+      <div class="header-actions">
+        <input type="search" id="searchInput" class="search-inline" placeholder="搜尋關鍵字..." />
+        <button id="btnMorningBrief" class="text-btn">複製晨報</button>
+        <button id="btnExportCsv" class="text-btn">匯出 Excel</button>
+        <button id="btnRefresh" class="primary-btn">
+          <span class="spin-icon">⟳</span>
+          <span class="btn-label">更新情報</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Single-line Status Summary -->
+    <div class="status-strip">
+      <span id="summaryLine">正在載入最新情報...</span>
+      <select id="historySelect" class="minimal-select" title="歷史日期">
+        <option value="">今日最新</option>
+      </select>
+    </div>
+
+    <!-- Clean Underline Navigation -->
+    <nav class="tabs-bar" id="mainTabs">
+      <button class="nav-tab active" data-tab="brief">今日精選</button>
+      <button class="nav-tab" data-tab="projects">工程與項目 <span class="tab-num" id="cntProjects">0</span></button>
+      <button class="nav-tab" data-tab="competitors">競爭對手 <span class="tab-num" id="cntComp">0</span></button>
+      <button class="nav-tab" data-tab="retail">本地零售 <span class="tab-num" id="cntRetail">0</span></button>
+      <button class="nav-tab" data-tab="watchlist">已收藏 <span class="tab-num" id="cntWatch">0</span></button>
+      <button class="nav-tab" data-tab="sources">官方入口</button>
+    </nav>
+
+    <!-- Subtle Inline Sub-Filter -->
+    <div id="subFilters" class="subfilters hidden"></div>
+
+    <!-- Clean Single-Column Editorial Reading Stream -->
+    <main id="mainContent" class="stream">
+      <p class="muted-empty">正在載入情報...</p>
+    </main>
+  </div>
+
+  <!-- Morning Brief Modal -->
+  <div id="briefModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <h3>每日晨報摘要（WhatsApp / Teams / Email 適用）</h3>
+        <button id="closeBriefModal" class="icon-close">✕</button>
+      </div>
+      <textarea id="briefTextArea" class="brief-area" readonly></textarea>
+      <div class="modal-foot">
+        <button id="btnCopyBrief" class="primary-btn">一鍵複製</button>
+        <button id="btnPrintBrief" class="text-btn">列印 / PDF</button>
+        <button id="btnCloseBrief2" class="text-btn">關閉</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="data/intel_bundle.js" onerror="void(0)"></script>
+  <script src="app.js"></script>
+</body>
+</html>

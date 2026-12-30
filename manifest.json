@@ -1,0 +1,22 @@
+{
+  "name": "Geberit HK & Macau 每日情報",
+  "short_name": "Geberit 情報",
+  "description": "Geberit HK & Macau 工程項目、競爭對手與零售市場每日簡報",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
