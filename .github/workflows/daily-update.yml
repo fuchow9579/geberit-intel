@@ -1,0 +1,34 @@
+name: Daily Geberit HK & Macau Intelligence Update
+
+on:
+  schedule:
+    - cron: '30 23 * * *'
+    - cron: '30 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-intel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch and filter latest HK/Macau & Competitor intelligence
+        run: python3 scripts/collect.py
+
+      - name: Commit updated intelligence data
+        run: |
+          git config user.name "Geberit Intel Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "chore: daily intelligence update $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]"
+          git push
