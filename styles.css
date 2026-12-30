@@ -333,11 +333,27 @@ body {
   word-break: break-word;
 }
 .article-title a {
-  color: inherit;
+  color: #0b3c5d;
+  text-decoration: underline;
+  text-decoration-color: rgba(0, 101, 164, 0.38);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+.article-title a::after {
+  content: " ↗";
+  font-size: 0.78em;
+  color: var(--accent);
+  opacity: 0.75;
   text-decoration: none;
+  display: inline-block;
 }
 .article-title a:hover {
   color: var(--accent);
+  text-decoration-color: var(--accent);
+}
+.article-title a:hover::after {
+  opacity: 1;
 }
 
 .article-summary {
