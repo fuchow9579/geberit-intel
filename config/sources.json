@@ -8,6 +8,15 @@
                  },
     "feeds":  [
                   {
+                      "id":  "vsc_official_atom",
+                      "name":  "VSC 萬順昌官方最新推廣 (vscbphk.com)",
+                      "category":  "distributors",
+                      "region":  "HK",
+                      "type":  "rss",
+                      "enabled":  true,
+                      "url":  "https://www.vscbphk.com/blogs/news.atom"
+                  },
+                  {
                       "id":  "hk_gov_projects",
                       "name":  "香港政府新聞公報",
                       "category":  "projects",
@@ -258,6 +267,60 @@
                       "type":  "rss",
                       "enabled":  true,
                       "url":  "https://www.bing.com/news/search?q=%E9%A6%99%E6%B8%AF+(%E7%B0%A1%E6%A8%B8%E6%88%BF+OR+%E7%94%A8%E6%B0%B4%E6%95%88%E7%9B%8A%E6%A8%99%E7%B1%A4+OR+WELS+OR+%E6%8E%92%E6%B0%B4%E8%A6%8F%E4%BE%8B)\u0026qft=sortbydate%3d%221%22\u0026format=rss\u0026mkt=zh-HK"
+                  },
+                  {
+                      "id":  "dist_vsc_zh",
+                      "name":  "分銷商 VSC 萬順昌（工程與零售）",
+                      "category":  "distributors",
+                      "region":  "HK",
+                      "type":  "rss",
+                      "enabled":  true,
+                      "url":  "https://www.bing.com/news/search?q=(%E8%90%AC%E9%A0%86%E6%98%8C+OR+%22Van+Shung+Chong%22+OR+VSC)+(%E9%A6%99%E6%B8%AF+OR+%E5%BB%BA%E6%9D%90+OR+%E8%A1%9B%E6%B5%B4+OR+%E6%BD%94%E5%85%B7+OR+%E5%B7%A5%E7%A8%8B)\u0026qft=sortbydate%3d%221%22\u0026format=rss\u0026mkt=zh-HK"
+                  },
+                  {
+                      "id":  "dist_arnhold",
+                      "name":  "分銷商 Arnhold（工程與展廳）",
+                      "category":  "distributors",
+                      "region":  "HK",
+                      "type":  "rss",
+                      "enabled":  true,
+                      "url":  "https://www.bing.com/news/search?q=Arnhold+(%22Hong+Kong%22+OR+bathroom+OR+sanitary+OR+building+OR+showroom+OR+project)\u0026qft=sortbydate%3d%221%22\u0026format=rss\u0026mkt=en-US"
+                  },
+                  {
+                      "id":  "dist_ebon_h2o",
+                      "name":  "分銷商 E. Bon 怡邦行 / H2O（衛浴與推廣）",
+                      "category":  "distributors",
+                      "region":  "HK",
+                      "type":  "rss",
+                      "enabled":  true,
+                      "url":  "https://www.bing.com/news/search?q=(%E6%80%A1%E9%82%A6%E8%A1%8C+OR+%22E.+Bon%22+OR+%22H2O+PRO%22)+(%E8%A1%9B%E6%B5%B4+OR+%E6%BD%94%E5%85%B7+OR+%E5%B1%95%E5%BB%B3+OR+%E5%84%AA%E6%83%A0+OR+%E6%8E%A8%E5%BB%A3+OR+sanitary+OR+bathroom)\u0026qft=sortbydate%3d%221%22\u0026format=rss\u0026mkt=zh-HK"
+                  },
+                  {
+                      "id":  "dist_bsc",
+                      "name":  "分銷商 BSC 恆威（工程與零售）",
+                      "category":  "distributors",
+                      "region":  "HK",
+                      "type":  "rss",
+                      "enabled":  true,
+                      "url":  "https://www.bing.com/news/search?q=(%E6%81%86%E5%A8%81+OR+%E6%81%92%E5%A8%81+OR+BSC)+(%E9%A6%99%E6%B8%AF+%E8%A1%9B%E6%B5%B4+OR+%E6%BD%94%E5%85%B7+OR+%E5%BB%BA%E6%9D%90+OR+%E5%B1%95%E5%BB%B3+OR+%E5%B7%A5%E7%A8%8B)\u0026qft=sortbydate%3d%221%22\u0026format=rss\u0026mkt=zh-HK"
+                  },
+                  {
+                      "id":  "gnews_dist_hk",
+                      "name":  "香港主要分銷商即時動態（VSC / Arnhold / E. Bon / BSC）",
+                      "category":  "distributors",
+                      "region":  "HK",
+                      "type":  "rss",
+                      "enabled":  true,
+                      "url":  "https://news.google.com/rss/search?q=(%22Van+Shung+Chong%22+OR+%22%E8%90%AC%E9%A0%86%E6%98%8C%22+OR+%22Arnhold%22+OR+%22E.+Bon%22+OR+%22%E6%80%A1%E9%82%A6%E8%A1%8C%22+OR+%22H2O+PRO%22+OR+%22BSC%22+%E6%81%86%E5%A8%81+OR+%22%E6%81%86%E5%A8%81%E5%BB%BA%E6%9D%90%22)+(%E8%A1%9B%E6%B5%B4+OR+%E6%BD%94%E5%85%B7+OR+%E5%BB%BA%E6%9D%90+OR+%E5%B1%95%E5%BB%B3+OR+%E5%84%AA%E6%83%A0+OR+%E6%8E%A8%E5%BB%A3+OR+sanitary+OR+bathroom+OR+showroom+OR+project)+when:60d\u0026hl=zh-HK\u0026gl=HK\u0026ceid=HK:zh-Hant"
+                  },
+                  {
+                      "id":  "dist_ebon_hkex_bkee",
+                      "name":  "怡邦行 (00599.HK) 企業公告及 BKEE 恒威網購動態",
+                      "category":  "distributors",
+                      "region":  "HK",
+                      "type":  "rss",
+                      "enabled":  true,
+                      "url":  "https://news.google.com/rss/search?q=(%22%E6%80%A1%E9%82%A6%E8%A1%8C%22+OR+%2200599%22+OR+%22BKEE%22+OR+%22%E6%81%92%E5%A8%81%E7%B6%B2%E8%B3%BC%22)+when:60d\u0026hl=zh-HK\u0026gl=HK\u0026ceid=HK:zh-Hant"
                   }
               ],
     "officialPortals":  [
@@ -538,7 +601,16 @@
                                                   "加強巡查",
                                                   "日常維護",
                                                   "預防性維護",
-                                                  "疏通"
+                                                  "疏通",
+                                                  "VS Code",
+                                                  "Visual Studio",
+                                                  "Binance",
+                                                  "Bachelor of Science",
+                                                  "BSc",
+                                                  "H2O2",
+                                                  "過氧化氫",
+                                                  "氫氣",
+                                                  "BSC掃描"
                                               ],
                     "nonHkMacauRegions":  [
                                               "廣州",
@@ -863,7 +935,71 @@
                                                     "陳列室",
                                                     "建材",
                                                     "裝修"
-                                                ]
+                                                ],
+                    "distributorContextRequired":  [
+                                                       "衛浴",
+                                                       "潔具",
+                                                       "建材",
+                                                       "浴室",
+                                                       "廚衛",
+                                                       "水龍頭",
+                                                       "花灑",
+                                                       "座廁",
+                                                       "馬桶",
+                                                       "五金",
+                                                       "展廳",
+                                                       "陳列室",
+                                                       "推廣",
+                                                       "優惠",
+                                                       "促銷",
+                                                       "折扣",
+                                                       "開倉",
+                                                       "代理",
+                                                       "分銷",
+                                                       "經銷",
+                                                       "中標",
+                                                       "合約",
+                                                       "工程",
+                                                       "項目",
+                                                       "裝修",
+                                                       "翻新",
+                                                       "合作",
+                                                       "新品",
+                                                       "旗艦",
+                                                       "活動",
+                                                       "bathroom",
+                                                       "sanitary",
+                                                       "building material",
+                                                       "showroom",
+                                                       "promotion",
+                                                       "promo",
+                                                       "offer",
+                                                       "contract",
+                                                       "project",
+                                                       "tender",
+                                                       "distributor",
+                                                       "distribution",
+                                                       "partnership",
+                                                       "ironmongery",
+                                                       "plumbing",
+                                                       "faucet",
+                                                       "shower",
+                                                       "toilet",
+                                                       "tile",
+                                                       "kitchen",
+                                                       "interior",
+                                                       "architect",
+                                                       "收購物業",
+                                                       "主要交易",
+                                                       "通函",
+                                                       "00599",
+                                                       "中期報告",
+                                                       "BKEE",
+                                                       "批發",
+                                                       "現貨",
+                                                       "清貨",
+                                                       "展銷"
+                                                   ]
                 },
     "dictionaries":  {
                          "developers":  [
@@ -994,7 +1130,27 @@
                                           "macau_works":  "工程視角：澳門公建或博企翻新／擴建工程，建議核對澳門承建商與業主顧問名單，爭取潔具及靜音排水入標。",
                                           "retail_market":  "零售視角：涉及本地衛浴零售、裝修趨勢或節水標準，可配合經銷商推廣策略及陳列室展示作即時部署。",
                                           "comp_project":  "工程競品視角：對手正積極切入酒店或大型項目渠道，建議比對 Geberit 方案賣點並留意現有客戶專案防禦。",
-                                          "comp_retail":  "零售競品視角：對手有新品、智能座廁或展廳佈局動作，建議檢視 Geberit 同級型號（AquaClean／潔具／水箱）定價及經銷話術。"
-                                      }
+                                          "comp_retail":  "零售競品視角：對手有新品、智能座廁或展廳佈局動作，建議檢視 Geberit 同級型號（AquaClean／潔具／水箱）定價及經銷話術。",
+                                          "dist_project":  "分銷商工程動態：留意合作條款、品牌代理變動或項目配貨動向。",
+                                          "dist_retail":  "分銷商零售動態：留意推廣優惠、陳列室活動或新代理品牌。"
+                                      },
+                         "distributors":  [
+                                              {
+                                                  "name":  "VSC 萬順昌",
+                                                  "regex":  "(?\u003c![A-Za-z])VSC(?![A-Za-z])|萬順昌|Van Shung Chong"
+                                              },
+                                              {
+                                                  "name":  "Arnhold",
+                                                  "regex":  "(?\u003c![A-Za-z])Arnhold(?![A-Za-z])"
+                                              },
+                                              {
+                                                  "name":  "E. Bon / 怡邦行 (H2O)",
+                                                  "regex":  "E\\.?\\s*Bon|怡邦行|00599|H2O\\s*PRO|(?\u003c![A-Za-z])H2O(?![A-Za-z])"
+                                              },
+                                              {
+                                                  "name":  "BSC 恆威",
+                                                  "regex":  "恆威|恒威|(?\u003c![A-Za-z])BSC(?![A-Za-z])|B\\.S\\.C\\.|Building Supply|BKEE"
+                                              }
+                                          ]
                      }
 }

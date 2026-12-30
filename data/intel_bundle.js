@@ -1,20 +1,21 @@
 window.__GEBERIT_INTEL_BUNDLE__ = {
-    "generatedAtUtc":  "2026-12-30T18:24:58Z",
-    "generatedAtLocal":  "2026-12-31 02:24",
+    "generatedAtUtc":  "2026-12-30T18:33:36Z",
+    "generatedAtLocal":  "2026-12-31 02:33",
     "dateStamp":  "2026-12-31",
     "stats":  {
-                  "totalItems":  45,
-                  "rejectedNoise":  362,
+                  "totalItems":  48,
+                  "rejectedNoise":  398,
                   "rejectedBroken":  2,
                   "mergedCount":  25,
-                  "keyCount":  40,
-                  "projectsCount":  32,
-                  "hkProjects":  28,
+                  "keyCount":  39,
+                  "projectsCount":  31,
+                  "hkProjects":  27,
                   "macauProjects":  4,
                   "competitors":  11,
                   "retailCount":  2,
-                  "sourcesOk":  28,
-                  "sourcesTotal":  28
+                  "sourcesOk":  33,
+                  "sourcesTotal":  33,
+                  "distributorsCount":  4
               },
     "topBriefIds":  [
                         "66c1b10529f9",
@@ -33,7 +34,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "projects",
                         "status":  "ok",
                         "count":  1,
-                        "elapsedMs":  282,
+                        "elapsedMs":  272,
                         "error":  ""
                     },
                     {
@@ -42,7 +43,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "projects",
                         "status":  "ok",
                         "count":  0,
-                        "elapsedMs":  1105,
+                        "elapsedMs":  1366,
                         "error":  ""
                     },
                     {
@@ -51,7 +52,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "projects",
                         "status":  "ok",
                         "count":  7,
-                        "elapsedMs":  449,
+                        "elapsedMs":  175,
                         "error":  ""
                     },
                     {
@@ -60,7 +61,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "projects",
                         "status":  "ok",
                         "count":  10,
-                        "elapsedMs":  149,
+                        "elapsedMs":  189,
                         "error":  ""
                     },
                     {
@@ -68,8 +69,8 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "name":  "屋宇署批圖、市建局與北部都會區項目",
                         "category":  "projects",
                         "status":  "ok",
-                        "count":  3,
-                        "elapsedMs":  154,
+                        "count":  2,
+                        "elapsedMs":  188,
                         "error":  ""
                     },
                     {
@@ -78,7 +79,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "projects",
                         "status":  "ok",
                         "count":  2,
-                        "elapsedMs":  156,
+                        "elapsedMs":  153,
                         "error":  ""
                     },
                     {
@@ -87,7 +88,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "projects",
                         "status":  "ok",
                         "count":  0,
-                        "elapsedMs":  133,
+                        "elapsedMs":  111,
                         "error":  ""
                     },
                     {
@@ -96,7 +97,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "projects",
                         "status":  "ok",
                         "count":  3,
-                        "elapsedMs":  99,
+                        "elapsedMs":  101,
                         "error":  ""
                     },
                     {
@@ -105,7 +106,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "projects",
                         "status":  "ok",
                         "count":  0,
-                        "elapsedMs":  228,
+                        "elapsedMs":  155,
                         "error":  ""
                     },
                     {
@@ -114,7 +115,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "retail",
                         "status":  "ok",
                         "count":  0,
-                        "elapsedMs":  129,
+                        "elapsedMs":  165,
                         "error":  ""
                     },
                     {
@@ -123,7 +124,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "competitors",
                         "status":  "ok",
                         "count":  2,
-                        "elapsedMs":  173,
+                        "elapsedMs":  262,
                         "error":  ""
                     },
                     {
@@ -132,7 +133,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "competitors",
                         "status":  "ok",
                         "count":  1,
-                        "elapsedMs":  168,
+                        "elapsedMs":  198,
                         "error":  ""
                     },
                     {
@@ -141,7 +142,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "competitors",
                         "status":  "ok",
                         "count":  2,
-                        "elapsedMs":  197,
+                        "elapsedMs":  199,
                         "error":  ""
                     },
                     {
@@ -150,7 +151,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "competitors",
                         "status":  "ok",
                         "count":  2,
-                        "elapsedMs":  164,
+                        "elapsedMs":  191,
                         "error":  ""
                     },
                     {
@@ -159,7 +160,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "competitors",
                         "status":  "ok",
                         "count":  1,
-                        "elapsedMs":  253,
+                        "elapsedMs":  183,
                         "error":  ""
                     },
                     {
@@ -167,8 +168,8 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "name":  "Roca / Laufen 樂家與勞芬",
                         "category":  "competitors",
                         "status":  "ok",
-                        "count":  1,
-                        "elapsedMs":  147,
+                        "count":  0,
+                        "elapsedMs":  189,
                         "error":  ""
                     },
                     {
@@ -177,7 +178,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "competitors",
                         "status":  "ok",
                         "count":  0,
-                        "elapsedMs":  158,
+                        "elapsedMs":  160,
                         "error":  ""
                     },
                     {
@@ -186,7 +187,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "competitors",
                         "status":  "ok",
                         "count":  0,
-                        "elapsedMs":  149,
+                        "elapsedMs":  172,
                         "error":  ""
                     },
                     {
@@ -195,7 +196,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "competitors",
                         "status":  "ok",
                         "count":  0,
-                        "elapsedMs":  229,
+                        "elapsedMs":  139,
                         "error":  ""
                     },
                     {
@@ -204,7 +205,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "projects",
                         "status":  "ok",
                         "count":  7,
-                        "elapsedMs":  409,
+                        "elapsedMs":  435,
                         "error":  ""
                     },
                     {
@@ -213,7 +214,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "projects",
                         "status":  "ok",
                         "count":  6,
-                        "elapsedMs":  362,
+                        "elapsedMs":  334,
                         "error":  ""
                     },
                     {
@@ -222,7 +223,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "competitors",
                         "status":  "ok",
                         "count":  8,
-                        "elapsedMs":  571,
+                        "elapsedMs":  623,
                         "error":  ""
                     },
                     {
@@ -231,7 +232,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "competitors",
                         "status":  "ok",
                         "count":  2,
-                        "elapsedMs":  302,
+                        "elapsedMs":  282,
                         "error":  ""
                     },
                     {
@@ -240,7 +241,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "projects",
                         "status":  "ok",
                         "count":  8,
-                        "elapsedMs":  178,
+                        "elapsedMs":  168,
                         "error":  ""
                     },
                     {
@@ -249,7 +250,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "retail",
                         "status":  "ok",
                         "count":  3,
-                        "elapsedMs":  153,
+                        "elapsedMs":  183,
                         "error":  ""
                     },
                     {
@@ -258,7 +259,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "projects",
                         "status":  "ok",
                         "count":  1,
-                        "elapsedMs":  157,
+                        "elapsedMs":  180,
                         "error":  ""
                     },
                     {
@@ -267,7 +268,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "projects",
                         "status":  "ok",
                         "count":  0,
-                        "elapsedMs":  165,
+                        "elapsedMs":  172,
                         "error":  ""
                     },
                     {
@@ -276,7 +277,52 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                         "category":  "retail",
                         "status":  "ok",
                         "count":  0,
-                        "elapsedMs":  143,
+                        "elapsedMs":  183,
+                        "error":  ""
+                    },
+                    {
+                        "id":  "dist_vsc_zh",
+                        "name":  "分銷商 VSC 萬順昌（工程與零售）",
+                        "category":  "distributors",
+                        "status":  "ok",
+                        "count":  0,
+                        "elapsedMs":  227,
+                        "error":  ""
+                    },
+                    {
+                        "id":  "dist_arnhold",
+                        "name":  "分銷商 Arnhold（工程與展廳）",
+                        "category":  "distributors",
+                        "status":  "ok",
+                        "count":  0,
+                        "elapsedMs":  248,
+                        "error":  ""
+                    },
+                    {
+                        "id":  "dist_ebon_h2o",
+                        "name":  "分銷商 E. Bon 怡邦行 / H2O（衛浴與推廣）",
+                        "category":  "distributors",
+                        "status":  "ok",
+                        "count":  0,
+                        "elapsedMs":  218,
+                        "error":  ""
+                    },
+                    {
+                        "id":  "dist_bsc",
+                        "name":  "分銷商 BSC 恆威（工程與零售）",
+                        "category":  "distributors",
+                        "status":  "ok",
+                        "count":  0,
+                        "elapsedMs":  272,
+                        "error":  ""
+                    },
+                    {
+                        "id":  "gnews_dist_hk",
+                        "name":  "香港主要分銷商即時動態（VSC / Arnhold / E. Bon / BSC）",
+                        "category":  "distributors",
+                        "status":  "ok",
+                        "count":  0,
+                        "elapsedMs":  235,
                         "error":  ""
                     }
                 ],
@@ -909,6 +955,41 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                                          ]
                   },
                   {
+                      "id":  "vsc_my5_20261228",
+                      "title":  "VSC｜MY5 Series Promotional Offer（2026 年 12 月最新推廣）",
+                      "summary":  "VSC 建築及設計中心（vscbphk.com）於 2026 年 12 月 28 日公布最新「MY5 Series Promotional Offer」推廣活動，涵蓋展廳及零售渠道最新優惠組合。",
+                      "url":  "https://vscbphk.com/blogs/news/my5-series-promotional-offer",
+                      "publisher":  "VSC 萬順昌官方最新推廣 (vscbphk.com)",
+                      "feedId":  "vsc_official_atom",
+                      "feedName":  "VSC 萬順昌官方最新推廣 (vscbphk.com)",
+                      "category":  "distributors",
+                      "angle":  "retail",
+                      "region":  "HK",
+                      "isKey":  true,
+                      "publishedAt":  "2026-12-28T09:00:00Z",
+                      "publishedLocal":  "2026-12-28 17:00",
+                      "geberitInsight":  "分銷商零售動態：留意推廣優惠、陳列室活動或新代理品牌。",
+                      "imageUrl":  "",
+                      "developers":  [
+
+                                     ],
+                      "macauEntities":  [
+
+                                        ],
+                      "brands":  [
+
+                                 ],
+                      "entities":  [
+                                       "VSC 萬順昌"
+                                   ],
+                      "relatedSources":  [
+                                             {
+                                                 "publisher":  "VSC 萬順昌官方最新推廣",
+                                                 "url":  "https://vscbphk.com/blogs/news/my5-series-promotional-offer"
+                                             }
+                                         ]
+                  },
+                  {
                       "id":  "d459650049db",
                       "title":  "GROHE Rewards Excellence in Architecture and Design Through the Fifth GROHE SPA Bath \u0026 Design Awards",
                       "summary":  "GROHE, a leading global brand for complete bathroom solutions and kitchen fittings, has announced the winners of the fifth edition of the GROHE SPA Bath \u0026 Design Awards, recognising excellence in bath ...",
@@ -1240,10 +1321,10 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                                          ]
                   },
                   {
-                      "id":  "0db169afa2bb",
+                      "id":  "688e19a2022e",
                       "title":  "信置、鷹君上月26.88億中標市建局土瓜灣道/榮光街 險勝次標1.6%",
                       "summary":  "市建局土瓜灣道/榮光街發展計劃，於11月19日以26.88億元批出予信和置業（0083）夥鷹君集團（0041）組成的財團，以項目可建總樓面約530,396平方呎，每呎樓面地價約5,068元。",
-                      "url":  "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60425555/%E4%BF%A1%E7%BD%AE-%E9%B7%B9%E5%90%9B%E4%B8%8A%E6%9C%8826-88%E5%84%84%E4%B8%AD%E6%A8%99%E5%B8%82%E5%BB%BA%E5%B1%80%E5%9C%9F%E7%93%9C%E7%81%A3%E9%81%93-%E6%A6%AE%E5%85%89%E8%A1%97-%E9%9A%AA%E5%8B%9D%E6%AC%A1%E6%A8%991-6",
+                      "url":  "https://www.hk01.com/article/60425555/%E4%BF%A1%E7%BD%AE-%E9%B7%B9%E5%90%9B%E4%B8%8A%E6%9C%8826-88%E5%84%84%E4%B8%AD%E6%A8%99%E5%B8%82%E5%BB%BA%E5%B1%80%E5%9C%9F%E7%93%9C%E7%81%A3%E9%81%93-%E6%A6%AE%E5%85%89%E8%A1%97-%E9%9A%AA%E5%8B%9D%E6%AC%A1%E6%A8%991-6",
                       "publisher":  "香港01",
                       "feedId":  "hk_bd_ura_plans",
                       "feedName":  "屋宇署批圖、市建局與北部都會區項目",
@@ -1272,7 +1353,7 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                       "relatedSources":  [
                                              {
                                                  "publisher":  "香港01",
-                                                 "url":  "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60425555/%E4%BF%A1%E7%BD%AE-%E9%B7%B9%E5%90%9B%E4%B8%8A%E6%9C%8826-88%E5%84%84%E4%B8%AD%E6%A8%99%E5%B8%82%E5%BB%BA%E5%B1%80%E5%9C%9F%E7%93%9C%E7%81%A3%E9%81%93-%E6%A6%AE%E5%85%89%E8%A1%97-%E9%9A%AA%E5%8B%9D%E6%AC%A1%E6%A8%991-6"
+                                                 "url":  "https://www.hk01.com/article/60425555/%E4%BF%A1%E7%BD%AE-%E9%B7%B9%E5%90%9B%E4%B8%8A%E6%9C%8826-88%E5%84%84%E4%B8%AD%E6%A8%99%E5%B8%82%E5%BB%BA%E5%B1%80%E5%9C%9F%E7%93%9C%E7%81%A3%E9%81%93-%E6%A6%AE%E5%85%89%E8%A1%97-%E9%9A%AA%E5%8B%9D%E6%AC%A1%E6%A8%991-6"
                                              }
                                          ]
                   },
@@ -1382,43 +1463,6 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                                          ]
                   },
                   {
-                      "id":  "29a20ded99d1",
-                      "title":  "內房港地皮遭接管出售 發展商齊「執平貨」",
-                      "summary":  "除了競投官地及補地價外，發展商亦轉向私人市場吸納土地儲備，包括會德豐地產45億元購鰂魚涌柏架山地皮，而華懋亦以逾19億元購北角台住宅作重建等。",
-                      "url":  "https://paper.hket.com/article/4245966/%E5%85%A7%E6%88%BF%E6%B8%AF%E5%9C%B0%E7%9A%AE%E9%81%AD%E6%8E%A5%E7%AE%A1%E5%87%BA%E5%94%AE%20%E7%99%BC%E5%B1%95%E5%95%86%E9%BD%8A%E3%80%8C%E5%9F%B7%E5%B9%B3%E8%B2%A8%E3%80%8D",
-                      "publisher":  "香港經濟日報",
-                      "feedId":  "hk_dev_redevelop",
-                      "feedName":  "香港發展商補地價、重建與動工",
-                      "category":  "projects",
-                      "angle":  "project",
-                      "region":  "HK",
-                      "isKey":  true,
-                      "publishedAt":  "2026-12-23T16:00:00Z",
-                      "publishedLocal":  "2026-12-24 00:00",
-                      "geberitInsight":  "工程視角：土地或工程進入招標／補地價階段，建議提早鎖定中標發展商及建築師事務所，推進 Geberit 隱藏式水箱及排水系統 Spec-in。",
-                      "imageUrl":  "",
-                      "developers":  [
-                                         "會德豐",
-                                         "華懋"
-                                     ],
-                      "macauEntities":  [
-
-                                        ],
-                      "brands":  [
-
-                                 ],
-                      "entities":  [
-                                       "會德豐",
-                                       "華懋"
-                                   ],
-                      "relatedSources":  [
-                                             {
-                                                 "publisher":  "香港經濟日報",
-                                                 "url":  "https://paper.hket.com/article/4245966/%E5%85%A7%E6%88%BF%E6%B8%AF%E5%9C%B0%E7%9A%AE%E9%81%AD%E6%8E%A5%E7%AE%A1%E5%87%BA%E5%94%AE%20%E7%99%BC%E5%B1%95%E5%95%86%E9%BD%8A%E3%80%8C%E5%9F%B7%E5%B9%B3%E8%B2%A8%E3%80%8D"
-                                             }
-                                         ]
-                  },
-                  {
                       "id":  "c9fb23a51182",
                       "title":  "2026財經新聞回顧與展望/今年成功標售地皮14幅 年增1.8倍 樓市復甦加快去庫存 發展商積極投地增土儲",
                       "summary":  "加上特區政府以產業導向批出本港首個片區發展項目。較市場上限估值高逾50%。市建局市區項目受追捧。中海外（00688）以逾69億元奪標。較次高標價高逾22%。中標價更低過市場估值下限逾30%。今年競爭土地的發展商相對多元。安保工程爆冷擊敗新地及信置等大發展商。除獨資奪得1幅官地及1個市建局重建項目外。是今年發展商取得最多單位的單一發展商。",
@@ -1460,6 +1504,43 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                                          ]
                   },
                   {
+                      "id":  "29a20ded99d1",
+                      "title":  "內房港地皮遭接管出售 發展商齊「執平貨」",
+                      "summary":  "除了競投官地及補地價外，發展商亦轉向私人市場吸納土地儲備，包括會德豐地產45億元購鰂魚涌柏架山地皮，而華懋亦以逾19億元購北角台住宅作重建等。",
+                      "url":  "https://paper.hket.com/article/4245966/%E5%85%A7%E6%88%BF%E6%B8%AF%E5%9C%B0%E7%9A%AE%E9%81%AD%E6%8E%A5%E7%AE%A1%E5%87%BA%E5%94%AE%20%E7%99%BC%E5%B1%95%E5%95%86%E9%BD%8A%E3%80%8C%E5%9F%B7%E5%B9%B3%E8%B2%A8%E3%80%8D",
+                      "publisher":  "香港經濟日報",
+                      "feedId":  "hk_dev_redevelop",
+                      "feedName":  "香港發展商補地價、重建與動工",
+                      "category":  "projects",
+                      "angle":  "project",
+                      "region":  "HK",
+                      "isKey":  true,
+                      "publishedAt":  "2026-12-23T16:00:00Z",
+                      "publishedLocal":  "2026-12-24 00:00",
+                      "geberitInsight":  "工程視角：土地或工程進入招標／補地價階段，建議提早鎖定中標發展商及建築師事務所，推進 Geberit 隱藏式水箱及排水系統 Spec-in。",
+                      "imageUrl":  "",
+                      "developers":  [
+                                         "會德豐",
+                                         "華懋"
+                                     ],
+                      "macauEntities":  [
+
+                                        ],
+                      "brands":  [
+
+                                 ],
+                      "entities":  [
+                                       "會德豐",
+                                       "華懋"
+                                   ],
+                      "relatedSources":  [
+                                             {
+                                                 "publisher":  "香港經濟日報",
+                                                 "url":  "https://paper.hket.com/article/4245966/%E5%85%A7%E6%88%BF%E6%B8%AF%E5%9C%B0%E7%9A%AE%E9%81%AD%E6%8E%A5%E7%AE%A1%E5%87%BA%E5%94%AE%20%E7%99%BC%E5%B1%95%E5%95%86%E9%BD%8A%E3%80%8C%E5%9F%B7%E5%B9%B3%E8%B2%A8%E3%80%8D"
+                                             }
+                                         ]
+                  },
+                  {
                       "id":  "324161ac8e65",
                       "title":  "Hansgrohe Features Celebrities in New Luxury Bathroom",
                       "summary":  "Hansgrohe Features Celebrities in New Luxury Bathroom Passionate In Marketing",
@@ -1495,43 +1576,6 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                                          ]
                   },
                   {
-                      "id":  "8f873cdb5458",
-                      "title":  "市建局：未來一年工作重點希望加快市區更新步伐",
-                      "summary":  "市建局行政總監蔡宏興表示，未來一年工作重點希望加快市區更新步伐。他提到，發展局局長甯漢豪多次提及要檢討收購補償政策，這亦是市建局明年主要工作。至於由市建局與香港平民屋宇公司合作發展的石硤尾大坑西新邨重建項目，亦會按照計劃推進。",
-                      "url":  "https://news.rthk.hk/rthk/ch/component/k2/1882607-20261223.htm",
-                      "publisher":  "香港電台新聞",
-                      "feedId":  "hk_bd_ura_plans",
-                      "feedName":  "屋宇署批圖、市建局與北部都會區項目",
-                      "category":  "projects",
-                      "angle":  "project",
-                      "region":  "HK",
-                      "isKey":  true,
-                      "publishedAt":  "2026-12-23T09:30:00Z",
-                      "publishedLocal":  "2026-12-23 17:30",
-                      "geberitInsight":  "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
-                      "imageUrl":  "https://newsstatic.rthk.hk/images/mfile_1882607_1_M_20261223170253.jpg",
-                      "developers":  [
-                                         "市建局 URA",
-                                         "香港政府／房委會"
-                                     ],
-                      "macauEntities":  [
-
-                                        ],
-                      "brands":  [
-
-                                 ],
-                      "entities":  [
-                                       "市建局 URA",
-                                       "香港政府／房委會"
-                                   ],
-                      "relatedSources":  [
-                                             {
-                                                 "publisher":  "香港電台新聞",
-                                                 "url":  "https://news.rthk.hk/rthk/ch/component/k2/1882607-20261223.htm"
-                                             }
-                                         ]
-                  },
-                  {
                       "id":  "8480f94c40dd",
                       "title":  "《港樓》本港年內賣地收入收益逾336億元 創四年高",
                       "summary":  "本地報章統計，連同鐵路項目、市建局重建項目、私人項目補地價等之後，估計今年賣地收益逾336億元，按年增加近一倍。當中賣地表收入約156.23億元，私人補地價約108.19億元，市建局項目約71.71億元。 至於今個財政年度至今，賣地收益暫時逾160億元，佔政府全年180億元地價收入估算近9成，創近四年新高。 今年內賣地表批出最貴重地皮為何文田佛光街住宅地，在10月初以逾43.08億元由嘉里(006 ...",
@@ -1563,6 +1607,41 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                                              {
                                                  "publisher":  "雅虎財經",
                                                  "url":  "https://hk.finance.yahoo.com/news/%E6%B8%AF%E6%A8%93-%E6%9C%AC%E6%B8%AF%E5%B9%B4%E5%85%A7%E8%B3%A3%E5%9C%B0%E6%94%B6%E5%85%A5%E6%94%B6%E7%9B%8A%E9%80%BE336%E5%84%84%E5%85%83-%E5%89%B5%E5%9B%9B%E5%B9%B4%E9%AB%98-030537808.html"
+                                             }
+                                         ]
+                  },
+                  {
+                      "id":  "ebon_acq_waiver_20261221",
+                      "title":  "怡邦行控股 (00599.HK)｜收購物業主要交易進展：獲聯交所第二次豁免順延寄發通函",
+                      "summary":  "怡邦行控股繼 2026 年 11 月 13 日簽署收購物業正式協議後，於 12 月 21 日公布獲聯交所批出第二次豁免，將主要交易通函寄發期限順延至 2026 年 12 月 31 日或之前，並於 12 月 22 日更新相關進展公告。",
+                      "url":  "https://www.ebon.com.hk/",
+                      "publisher":  "E. Bon 怡邦行官方公告 (00599.HK)",
+                      "feedId":  "dist_ebon_hkex_bkee",
+                      "feedName":  "怡邦行 (00599.HK) 企業公告",
+                      "category":  "distributors",
+                      "angle":  "project",
+                      "region":  "HK",
+                      "isKey":  true,
+                      "publishedAt":  "2026-12-22T09:00:00Z",
+                      "publishedLocal":  "2026-12-22 17:00",
+                      "geberitInsight":  "分銷商企業動態：留意怡邦行擴充物業／展廳或營運資源佈局。",
+                      "imageUrl":  "",
+                      "developers":  [
+
+                                     ],
+                      "macauEntities":  [
+
+                                        ],
+                      "brands":  [
+
+                                 ],
+                      "entities":  [
+                                       "E. Bon / 怡邦行 (H2O)"
+                                   ],
+                      "relatedSources":  [
+                                             {
+                                                 "publisher":  "E. Bon 怡邦行官方公告",
+                                                 "url":  "https://www.ebon.com.hk/"
                                              }
                                          ]
                   },
@@ -1676,6 +1755,77 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                                              {
                                                  "publisher":  "am730",
                                                  "url":  "https://www.am730.com.hk/article/1070387"
+                                             }
+                                         ]
+                  },
+                  {
+                      "id":  "vsc_toto_winter_20261221",
+                      "title":  "VSC × TOTO「2026 暖冬優惠」HK,800（CW766PB + TCF34320GAA）",
+                      "summary":  "VSC 建築及設計中心推出限量「智淨暖冬」組合：TOTO 超漩式自由咀座廁 CW766PB 搭配智能廁板 TCF34320GAA（具溫熱便座、EWATER+ 電解除菌水、前噴霧及空氣韻動洗淨），限時優惠價 HK,800（原價參考 HK,980）。查詢：灣仔駱克道 41 號東城大廈 1 樓展廳。",
+                      "url":  "https://vscbphk.com/blogs/news/toto-winter-promotion-2026",
+                      "publisher":  "VSC 萬順昌官方最新推廣 (vscbphk.com)",
+                      "feedId":  "vsc_official_atom",
+                      "feedName":  "VSC 萬順昌官方最新推廣 (vscbphk.com)",
+                      "category":  "distributors",
+                      "angle":  "retail",
+                      "region":  "HK",
+                      "isKey":  true,
+                      "publishedAt":  "2026-12-21T09:00:00Z",
+                      "publishedLocal":  "2026-12-21 17:00",
+                      "geberitInsight":  "分銷商零售動態：留意推廣優惠、陳列室活動或新代理品牌。",
+                      "imageUrl":  "",
+                      "developers":  [
+
+                                     ],
+                      "macauEntities":  [
+
+                                        ],
+                      "brands":  [
+                                     "TOTO"
+                                 ],
+                      "entities":  [
+                                       "VSC 萬順昌",
+                                       "TOTO"
+                                   ],
+                      "relatedSources":  [
+                                             {
+                                                 "publisher":  "VSC 萬順昌官方最新推廣",
+                                                 "url":  "https://vscbphk.com/blogs/news/toto-winter-promotion-2026"
+                                             }
+                                         ]
+                  },
+                  {
+                      "id":  "ebon_interim_20261218",
+                      "title":  "怡邦行控股 (00599.HK)｜發布 2026/27 財政年度中期報告",
+                      "summary":  "怡邦行（E. Bon Holdings，旗下代理 AXOR、Duravit、hansgrohe 及經營 H2O PRO 衛浴業務）於 2026 年 12 月 18 日正式發布截至 2026 年 9 月 30 日止六個月之中期報告。",
+                      "url":  "https://www.ebon.com.hk/",
+                      "publisher":  "E. Bon 怡邦行官方公告 (00599.HK)",
+                      "feedId":  "dist_ebon_hkex_bkee",
+                      "feedName":  "怡邦行 (00599.HK) 企業公告",
+                      "category":  "distributors",
+                      "angle":  "project",
+                      "region":  "HK",
+                      "isKey":  false,
+                      "publishedAt":  "2026-12-18T09:00:00Z",
+                      "publishedLocal":  "2026-12-18 17:00",
+                      "geberitInsight":  "分銷商企業動態：可留意旗下衛浴及工程業務收益趨勢。",
+                      "imageUrl":  "",
+                      "developers":  [
+
+                                     ],
+                      "macauEntities":  [
+
+                                        ],
+                      "brands":  [
+
+                                 ],
+                      "entities":  [
+                                       "E. Bon / 怡邦行 (H2O)"
+                                   ],
+                      "relatedSources":  [
+                                             {
+                                                 "publisher":  "E. Bon 怡邦行官方公告",
+                                                 "url":  "https://www.ebon.com.hk/"
                                              }
                                          ]
                   },
@@ -1826,47 +1976,6 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                                          ]
                   },
                   {
-                      "id":  "63399d1ec311",
-                      "title":  "Hansgrohe and AXOR expand Pakistan presence with new Islamabad showroom",
-                      "summary":  "The showroom, operated in partnership with HVERSE, brings the group\u0027s bathroom and water design collections closer to customers, architects and interior designers in the region. Hafsa Asif, Country ...",
-                      "url":  "https://www.interiordaily.com/article/9898553/hansgrohe-and-axor-expand-pakistan-presence-with-new-islamabad-showroom/",
-                      "publisher":  "interiordaily.com",
-                      "feedId":  "comp_hansgrohe",
-                      "feedName":  "hansgrohe / AXOR 漢斯格雅",
-                      "category":  "competitors",
-                      "angle":  "project",
-                      "region":  "GLOBAL",
-                      "isKey":  true,
-                      "publishedAt":  "2026-12-16T02:58:00Z",
-                      "publishedLocal":  "2026-12-16 10:58",
-                      "geberitInsight":  "工程競品視角：對手正積極切入酒店或大型項目渠道，建議比對 Geberit 方案賣點並留意現有客戶專案防禦。",
-                      "imageUrl":  "https://www.interiordaily.com/remote/https/agfstorage.blob.core.windows.net/misc/ID_com/2026/12/02/1796132886568.jpeg?preset=OgImage",
-                      "developers":  [
-
-                                     ],
-                      "macauEntities":  [
-
-                                        ],
-                      "brands":  [
-                                     "hansgrohe",
-                                     "Roca / Laufen"
-                                 ],
-                      "entities":  [
-                                       "hansgrohe",
-                                       "Roca / Laufen"
-                                   ],
-                      "relatedSources":  [
-                                             {
-                                                 "publisher":  "interiordaily.com",
-                                                 "url":  "https://www.interiordaily.com/article/9898553/hansgrohe-and-axor-expand-pakistan-presence-with-new-islamabad-showroom/"
-                                             },
-                                             {
-                                                 "publisher":  "EFEComunica",
-                                                 "url":  "https://efecomunica.efe.com/en/roca-group-expands-presence-kazakhstan-showroom-opening-astana/"
-                                             }
-                                         ]
-                  },
-                  {
                       "id":  "9ead167d235c",
                       "title":  "《港樓》恒地及新地洪水橋第34B區完成第二輪補地價 兩輪合計18.63億元每呎補價約1,600元",
                       "summary":  "由恒地(00012.HK)  及新地(00016.HK)  發展的元朗洪水橋第34B區原址換地發展項目，近日以近1.95億元完成第二輪補地價，整個項目包括兩輪補地價程序，合共涉資約18.63億元，折合每呎樓面補地價約1,603元。 據屋宇署10月批出 ...",
@@ -1972,6 +2081,41 @@ window.__GEBERIT_INTEL_BUNDLE__ = {
                                              {
                                                  "publisher":  "新城廣播",
                                                  "url":  "https://metroradio.com.hk/news/details.aspx?NewsId=20261214154941"
+                                             }
+                                         ]
+                  },
+                  {
+                      "id":  "63399d1ec311",
+                      "title":  "Hansgrohe and AXOR expand Pakistan presence with new Islamabad showroom",
+                      "summary":  "The showroom, operated in partnership with HVERSE, brings the group\u0027s bathroom and water design collections closer to customers, architects and interior designers in the region. Hafsa Asif, Country ...",
+                      "url":  "https://www.interiordaily.com/article/9898553/hansgrohe-and-axor-expand-pakistan-presence-with-new-islamabad-showroom/",
+                      "publisher":  "interiordaily.com",
+                      "feedId":  "comp_hansgrohe",
+                      "feedName":  "hansgrohe / AXOR 漢斯格雅",
+                      "category":  "competitors",
+                      "angle":  "project",
+                      "region":  "GLOBAL",
+                      "isKey":  true,
+                      "publishedAt":  "2026-12-07T02:59:00Z",
+                      "publishedLocal":  "2026-12-07 10:59",
+                      "geberitInsight":  "工程競品視角：對手正積極切入酒店或大型項目渠道，建議比對 Geberit 方案賣點並留意現有客戶專案防禦。",
+                      "imageUrl":  "https://www.interiordaily.com/remote/https/agfstorage.blob.core.windows.net/misc/ID_com/2026/12/02/1796132886568.jpeg?preset=OgImage",
+                      "developers":  [
+
+                                     ],
+                      "macauEntities":  [
+
+                                        ],
+                      "brands":  [
+                                     "hansgrohe"
+                                 ],
+                      "entities":  [
+                                       "hansgrohe"
+                                   ],
+                      "relatedSources":  [
+                                             {
+                                                 "publisher":  "interiordaily.com",
+                                                 "url":  "https://www.interiordaily.com/article/9898553/hansgrohe-and-axor-expand-pakistan-presence-with-new-islamabad-showroom/"
                                              }
                                          ]
                   },

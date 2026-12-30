@@ -17,6 +17,7 @@
     historySelect: document.getElementById("historySelect"),
     cntProjects: document.getElementById("cntProjects"),
     cntComp: document.getElementById("cntComp"),
+    cntDist: document.getElementById("cntDist"),
     cntRetail: document.getElementById("cntRetail"),
     cntWatch: document.getElementById("cntWatch"),
     mainTabs: document.getElementById("mainTabs"),
@@ -274,6 +275,7 @@
 
   function angleText(it) {
     if (it.category === "projects") return regionText(it.region) + "工程";
+    if (it.category === "distributors") return it.angle === "project" ? "分銷・工程" : "分銷・零售";
     if (it.category === "retail") return "港澳零售";
     return it.angle === "project" ? "對手・工程" : "對手・零售";
   }
@@ -321,6 +323,19 @@
       }
       if (has(["hotel", "hospitality", "酒店", "resort"])) {
         return "備註：對手切入酒店項目動態，留意相關專案防禦。";
+      }
+      return "";
+    }
+
+    if (it.category === "distributors") {
+      if (has(["推廣", "優惠", "促銷", "折扣", "開倉", "promo", "promotion"])) {
+        return "備註：分銷商正進行促銷／推廣活動，留意品牌定價及渠道競爭。";
+      }
+      if (has(["代理", "分銷", "經銷", "合作", "partnership", "中標", "合約", "contract"])) {
+        return "備註：涉及代理變動、合作或項目配貨動向，建議確認團隊關係。";
+      }
+      if (has(["展廳", "陳列室", "showroom", "旗艦"])) {
+        return "備註：分銷商展廳／陳列室有新動向，可留意其主推品牌配置。";
       }
       return "";
     }
@@ -422,6 +437,7 @@
       : "尚未載入情報";
     els.cntProjects.textContent = visible.filter(i => i.category === "projects").length;
     els.cntComp.textContent = visible.filter(i => i.category === "competitors").length;
+    if (els.cntDist) els.cntDist.textContent = visible.filter(i => i.category === "distributors").length;
     els.cntRetail.textContent = visible.filter(i => i.category === "retail" || (i.category === "competitors" && i.angle === "retail")).length;
     els.cntWatch.textContent = Object.keys(state.watchlist || {}).length;
   }
@@ -431,6 +447,7 @@
     const items = filterBySearch((state.intel && state.intel.items) || []);
     const proj = items.filter(it => it.category === "projects").slice(0, 8);
     const comp = items.filter(it => it.category === "competitors").slice(0, 8);
+    const dist = items.filter(it => it.category === "distributors").slice(0, 6);
     const ret = items.filter(it => it.category === "retail").slice(0, 5);
 
     if (items.length === 0) {
@@ -444,6 +461,9 @@
     }
     if (comp.length) {
       html += `<div class="section-label">競爭對手動態（衛浴產品・展廳・項目）</div><div class="article-list">${comp.map(i => renderArticleRow(i)).join("")}</div>`;
+    }
+    if (dist.length) {
+      html += `<div class="section-label">分銷商動態（VSC・Arnhold・E. Bon・BSC 恆威）</div><div class="article-list">${dist.map(i => renderArticleRow(i)).join("")}</div>`;
     }
     if (ret.length) {
       html += `<div class="section-label">港澳零售、裝修與潔具市場</div><div class="article-list">${ret.map(i => renderArticleRow(i)).join("")}</div>`;
@@ -479,6 +499,32 @@
     els.mainContent.innerHTML = list.length
       ? `<div class="article-list">${list.map(i => renderArticleRow(i)).join("")}</div>`
       : `<p class="muted-empty">暫無相關競爭對手衛浴情報。</p>`;
+  }
+
+  function renderDistributors() {
+    const all = filterBySearch(((state.intel && state.intel.items) || []).filter(it => it.category === "distributors"));
+    const dists = ["VSC 萬順昌", "Arnhold", "E. Bon / 怡邦行 (H2O)", "BSC 恆威"];
+    const opts = [{ value: "ALL", label: `全部分銷商 (${all.length})` }];
+    dists.forEach(d => {
+      const c = all.filter(it => (it.entities || []).includes(d)).length;
+      opts.push({ value: d, label: `${d} (${c})` });
+    });
+    renderSubFilters(opts);
+    const list = state.subFilter === "ALL" ? all : all.filter(it => (it.entities || []).includes(state.subFilter));
+    const distPortals = `
+      <div class="directory-section" style="margin-top:26px;">
+        <h3>分銷商官方網站與展廳直達（查看最新推廣・代理・項目）</h3>
+        <div class="directory-links">
+          <a href="https://www.vscbphk.com/blogs/news" target="_blank" rel="noopener"><span>VSC 萬順昌官方最新推廣</span><span>↗</span></a>
+          <a href="https://www.arnhold.com.hk/" target="_blank" rel="noopener"><span>Arnhold 官方網站</span><span>↗</span></a>
+          <a href="https://www.ebon.com.hk/" target="_blank" rel="noopener"><span>E. Bon 怡邦行 / H2O 官方網站</span><span>↗</span></a>
+          <a href="https://www.bkee.com/" target="_blank" rel="noopener"><span>BSC 恆威（BKEE.com B2B 潔具平台）</span><span>↗</span></a>
+        </div>
+      </div>
+    `;
+    els.mainContent.innerHTML = (list.length
+      ? `<div class="article-list">${list.map(i => renderArticleRow(i)).join("")}</div>`
+      : `<p class="muted-empty">目前時間範圍內暫無相關分銷商新聞報道（系統每日 09:00 自動監察，一有推廣／代理／中標新聞會即時出現）。</p>`) + distPortals;
   }
 
   function renderRetail() {
@@ -563,6 +609,7 @@
     if (state.activeTab === "brief") renderBrief();
     else if (state.activeTab === "projects") renderProjects();
     else if (state.activeTab === "competitors") renderCompetitors();
+    else if (state.activeTab === "distributors") renderDistributors();
     else if (state.activeTab === "retail") renderRetail();
     else if (state.activeTab === "watchlist") renderWatchlist();
     else if (state.activeTab === "sources") renderSources();

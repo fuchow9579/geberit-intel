@@ -324,13 +324,34 @@ def validate_and_classify(title, summary, publisher, url, feed_cat, region, cfg)
         for c in cfg["dictionaries"]["competitors"]
         if re.search(c["regex"], title, re.I)
     ]
+    matched_dists = [
+        d["name"]
+        for d in cfg["dictionaries"].get("distributors", [])
+        if re.search(d["regex"], f"{combined} {publisher}", re.I)
+    ]
 
     insights = cfg["dictionaries"]["insights"]
     angle = "project"
     insight = insights["building_plan"]
     is_key = False
 
-    if feed_cat == "competitors":
+    if feed_cat == "distributors":
+        if not matched_dists:
+            return None
+        dist_ctx = cfg["filters"].get("distributorContextRequired", [])
+        if dist_ctx and not contains_any(combined, dist_ctx):
+            return None
+        is_proj_d = contains_any(
+            combined,
+            ["工程", "項目", "中標", "合約", "招標", "project", "contract", "tender", "hospital", "hotel", "residential"],
+        )
+        angle = "project" if is_proj_d else "retail"
+        insight = insights.get("dist_project" if is_proj_d else "dist_retail", insights["retail_market"])
+        is_key = contains_any(
+            combined,
+            ["推廣", "優惠", "促銷", "折扣", "開倉", "代理", "中標", "合約", "展廳", "陳列室", "showroom", "promo", "promotion", "contract", "tender"],
+        )
+    elif feed_cat == "competitors":
         if not matched_brands:
             return None
         if not contains_any(combined, cfg["filters"]["sanitaryContextRequired"]):
@@ -393,7 +414,7 @@ def validate_and_classify(title, summary, publisher, url, feed_cat, region, cfg)
                 )
 
     entities = []
-    for lst in (matched_brands, matched_devs, matched_macau):
+    for lst in (matched_dists, matched_brands, matched_devs, matched_macau):
         for item in lst:
             if item not in entities:
                 entities.append(item)
@@ -552,7 +573,7 @@ def main():
         try:
             prev_data = json.loads(prev_intel_path.read_text(encoding="utf-8"))
             for pit in prev_data.get("items", []):
-                if pit.get("feedId") in ("hk_gov_projects", "macau_dsop_tender", "macau_dsop_news"):
+                if pit.get("feedId") in ("hk_gov_projects", "macau_dsop_tender", "macau_dsop_news", "vsc_official_atom"):
                     pdt = parse_date_utc(pit.get("publishedAt", ""))
                     if pdt >= retain_cutoff:
                         nk = title_key(pit.get("title", ""))
@@ -679,6 +700,7 @@ def main():
             "hkProjects": sum(1 for x in verified if x["category"] == "projects" and x["region"] == "HK"),
             "macauProjects": sum(1 for x in verified if x["category"] == "projects" and x["region"] == "MO"),
             "competitors": sum(1 for x in verified if x["category"] == "competitors"),
+            "distributorsCount": sum(1 for x in verified if x["category"] == "distributors"),
             "retailCount": sum(1 for x in verified if x["category"] == "retail"),
             "sourcesOk": sum(1 for s in source_status if s["status"] == "ok"),
             "sourcesTotal": len(source_status),
