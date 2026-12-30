@@ -416,7 +416,7 @@
     const data = state.intel || {};
     const st = data.stats || {};
     const visible = filterByRangeAndSearch((data.items) || []);
-    const cloudHint = state.mode === "cloud" ? " · 每日 07:30 自動更新" : "";
+    const cloudHint = state.mode === "cloud" ? " · 每日 09:00 自動更新" : "";
     els.summaryLine.textContent = data.generatedAtLocal
       ? `${data.generatedAtLocal} HKT 更新 · 顯示 ${visible.length} / ${st.totalItems ?? 0} 則（已濾除 ${st.rejectedNoise ?? 0} 則雜訊）${cloudHint}`
       : "尚未載入情報";
