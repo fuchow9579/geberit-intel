@@ -6,12 +6,14 @@
     activeTab: "brief",
     search: "",
     subFilter: "ALL",
+    rangeDays: 7,
     selectedDate: "",
     mode: "offline" // "local" | "cloud" | "offline"
   };
 
   const els = {
     summaryLine: document.getElementById("summaryLine"),
+    rangeToggle: document.getElementById("rangeToggle"),
     historySelect: document.getElementById("historySelect"),
     cntProjects: document.getElementById("cntProjects"),
     cntComp: document.getElementById("cntComp"),
@@ -134,13 +136,37 @@
     }
   }
 
-  function filterBySearch(items) {
+  function getRelativeDate(it) {
+    const dt = it.publishedAt ? new Date(it.publishedAt) : null;
+    if (!dt || isNaN(dt.getTime())) return { label: (it.publishedLocal || "").slice(0, 10), isFresh: false, daysAgo: 99 };
+    const nowHkt = new Date(Date.now() + 8 * 3600 * 1000);
+    const pubHkt = new Date(dt.getTime() + 8 * 3600 * 1000);
+    const todayStart = Date.UTC(nowHkt.getUTCFullYear(), nowHkt.getUTCMonth(), nowHkt.getUTCDate());
+    const pubStart = Date.UTC(pubHkt.getUTCFullYear(), pubHkt.getUTCMonth(), pubHkt.getUTCDate());
+    const daysAgo = Math.max(0, Math.round((todayStart - pubStart) / 86400000));
+    if (daysAgo === 0) return { label: "今天", isFresh: true, daysAgo };
+    if (daysAgo === 1) return { label: "昨天", isFresh: true, daysAgo };
+    if (daysAgo <= 6) return { label: `${daysAgo} 天前`, isFresh: false, daysAgo };
+    return { label: (it.publishedLocal || "").slice(5, 10), isFresh: false, daysAgo };
+  }
+
+  function filterByRangeAndSearch(items) {
     const q = state.search.trim().toLowerCase();
-    if (!q) return items;
     return items.filter(it => {
-      const hay = [it.title, it.publisher, it.geberitInsight, ...(it.entities || [])].join(" ").toLowerCase();
-      return hay.includes(q);
+      if (state.rangeDays > 0) {
+        const rel = getRelativeDate(it);
+        if (rel.daysAgo > state.rangeDays) return false;
+      }
+      if (q) {
+        const hay = [it.title, it.summary, it.publisher, it.geberitInsight, ...(it.entities || [])].join(" ").toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
     });
+  }
+
+  function filterBySearch(items) {
+    return filterByRangeAndSearch(items);
   }
 
   function regionText(r) {
@@ -159,7 +185,10 @@
     const saved = Boolean(state.watchlist[it.id]);
     const w = state.watchlist[it.id] || { status: "待跟進", owner: "", notes: "" };
     const entityStr = (it.entities || []).slice(0, 3).join(" / ");
-    const dateShort = (it.publishedLocal || "").slice(0, 10);
+    const relDate = getRelativeDate(it);
+    const dateHtml = relDate.isFresh
+      ? `<span class="fresh-tag">${esc(relDate.label)}</span>`
+      : `<span>${esc(relDate.label)}</span>`;
 
     const also = (it.relatedSources || []).slice(1);
     const alsoHtml = also.length
@@ -191,7 +220,7 @@
             <span class="meta-sep">·</span>
             <span>${esc(it.publisher)}</span>
             <span class="meta-sep">·</span>
-            <span>${esc(dateShort)}</span>
+            ${dateHtml}
           </div>
           <h3 class="article-title">
             <a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
@@ -222,13 +251,14 @@
   function renderSummary() {
     const data = state.intel || {};
     const st = data.stats || {};
+    const visible = filterByRangeAndSearch((data.items) || []);
     const cloudHint = state.mode === "cloud" ? " · 每日 07:30 自動更新" : "";
     els.summaryLine.textContent = data.generatedAtLocal
-      ? `${data.generatedAtLocal} HKT 更新 · 精選 ${st.totalItems ?? 0} 則（已濾除 ${st.rejectedNoise ?? 0} 則雜訊）${cloudHint}`
+      ? `${data.generatedAtLocal} HKT 更新 · 顯示 ${visible.length} / ${st.totalItems ?? 0} 則（已濾除 ${st.rejectedNoise ?? 0} 則雜訊）${cloudHint}`
       : "尚未載入情報";
-    els.cntProjects.textContent = st.projectsCount ?? 0;
-    els.cntComp.textContent = st.competitors ?? 0;
-    els.cntRetail.textContent = st.retailCount ?? 0;
+    els.cntProjects.textContent = visible.filter(i => i.category === "projects").length;
+    els.cntComp.textContent = visible.filter(i => i.category === "competitors").length;
+    els.cntRetail.textContent = visible.filter(i => i.category === "retail").length;
     els.cntWatch.textContent = Object.keys(state.watchlist || {}).length;
   }
 
@@ -423,6 +453,17 @@
     state.selectedDate = e.target.value;
     loadInitial();
   });
+
+  if (els.rangeToggle) {
+    els.rangeToggle.addEventListener("click", e => {
+      const btn = e.target.closest(".range-btn");
+      if (!btn) return;
+      els.rangeToggle.querySelectorAll(".range-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.rangeDays = parseInt(btn.dataset.days, 10) || 30;
+      render();
+    });
+  }
 
   els.mainContent.addEventListener("click", async e => {
     const star = e.target.closest(".bookmark-btn");

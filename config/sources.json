@@ -177,6 +177,42 @@
       "type": "rss",
       "enabled": true,
       "url": "https://www.bing.com/news/search?q=TOTO+GROHE+KOHLER+%E8%A1%9B%E6%B5%B4+%E6%BD%94%E5%85%B7&qft=sortbydate%3d%221%22&format=rss&mkt=zh-HK"
+    },
+    {
+      "id": "gnews_hk_breaking",
+      "name": "香港地產與賣地即時快訊（近 7 天）",
+      "category": "projects",
+      "region": "HK",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=%E9%A6%99%E6%B8%AF+(%E8%B3%A3%E5%9C%B0+OR+%E5%9C%B0%E7%9A%AE+OR+%E8%A3%9C%E5%9C%B0%E5%83%B9+OR+%E5%BB%BA%E7%AF%89%E5%9C%96%E5%89%87+OR+%E5%B8%82%E5%BB%BA%E5%B1%80%E6%8B%9B%E6%A8%99+OR+%E5%8B%95%E5%B7%A5+OR+%E5%BC%B7%E6%8B%8D)+when:7d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+    },
+    {
+      "id": "gnews_macau_breaking",
+      "name": "澳門工程與博企即時快訊（近 14 天）",
+      "category": "projects",
+      "region": "MO",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(%E6%BE%B3%E9%96%80+OR+Macau)+(%E5%85%AC%E5%85%B1%E5%BB%BA%E8%A8%AD%E5%B1%80+OR+%E9%8A%80%E6%B2%B3+OR+%E9%87%91%E6%B2%99+OR+%E6%96%B0%E6%BF%A0+OR+Galaxy+OR+Sands)+(%E6%8B%9B%E6%A8%99+OR+%E5%BB%BA%E9%80%A0%E5%B7%A5%E7%A8%8B+OR+%E7%BF%BB%E6%96%B0+OR+%E6%93%B4%E5%BB%BA+OR+renovation+OR+construction)+when:14d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+    },
+    {
+      "id": "gnews_comp_en",
+      "name": "國際衛浴競爭對手即時快訊（近 14 天）",
+      "category": "competitors",
+      "region": "GLOBAL",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(GROHE+OR+hansgrohe+OR+TOTO+OR+KOHLER+OR+Duravit+OR+Laufen+OR+Roca)+(bathroom+OR+Washlet+OR+SensoWash+OR+sanitary+OR+faucet+OR+showroom)+when:14d&hl=en-HK&gl=HK&ceid=HK:en"
+    },
+    {
+      "id": "gnews_comp_zh",
+      "name": "大中華／港澳衛浴競品即時快訊（近 14 天）",
+      "category": "competitors",
+      "region": "HK",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(TOTO+OR+GROHE+OR+KOHLER+OR+%E9%AB%98%E5%84%80+OR+%E6%BC%A2%E6%96%AF%E6%A0%BC%E9%9B%85+OR+Duravit+OR+Roca)+(%E8%A1%9B%E6%B5%B4+OR+%E6%BD%94%E5%85%B7+OR+%E5%BA%A7%E5%BB%81+OR+%E9%A6%AC%E6%A1%B6+OR+%E5%B1%95%E5%BB%B3+OR+%E9%85%92%E5%BA%97)+when:14d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
     }
   ],
   "officialPortals": [
@@ -203,10 +239,10 @@
       "1000logos", "architonic", "consumeraffairs"
     ],
     "globalExcludePatterns": [
-      "股價", "目標價", "大行", "評級", "熊貓債", "發債", "配股", "派息", "中期業績", "全年業績", "虧損", "蝕讓", "劈價", "二手成交", "呎租", "租金回報",
+      "股價", "目標價", "大行", "評級", "熊貓債", "發債", "配股", "派息", "中期業績", "全年業績", "虧損", "蝕讓", "劈價", "二手成交", "二手居屋", "未補地價", "中層戶", "高層戶", "低層戶", "呎租", "租金回報",
       "選股", "腰斬", "左小腿", "拉傷", "公牛", "NBA", "英超", "足球", "馬會", "賽馬",
       "除夕", "聖誕好去處", "好去處", "打卡", "免費穿梭巴", "演唱會", "Blackpink", "Lisa",
-      "工傷", "致命", "斜坡倒塌", "違例斜坡", "斜坡", "黑雨", "天文台", "交通意外", "改道資訊", "單向行車", "交通改道",
+      "工傷", "致命", "黑工", "活埋", "斜坡倒塌", "違例斜坡", "斜坡", "黑雨", "天文台", "交通意外", "改道資訊", "單向行車", "交通改道",
       "馬桶細菌", "只需一粒", "清潔劑", "中古屋", "房仲", "全新未拆",
       "委任", "諮詢委員會", "專利代理", "低空經濟", "非傳統航空器", "保持地方整潔", "郵輪碼頭", "集體運輸",
       "share price", "earnings", "dividend", "analyst", "target price", "market cap",

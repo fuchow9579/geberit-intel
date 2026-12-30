@@ -11,7 +11,7 @@
   <link rel="manifest" href="manifest.json" />
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
   <link rel="icon" type="image/png" href="icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
   <div class="page">
@@ -33,12 +33,18 @@
       </div>
     </header>
 
-    <!-- Single-line Status Summary -->
+    <!-- Single-line Status Summary & Time Window Toggle -->
     <div class="status-strip">
       <span id="summaryLine">正在載入最新情報...</span>
-      <select id="historySelect" class="minimal-select" title="歷史日期">
-        <option value="">今日最新</option>
-      </select>
+      <div class="status-right">
+        <div class="range-toggle" id="rangeToggle">
+          <button class="range-btn active" data-days="7">近 7 天</button>
+          <button class="range-btn" data-days="30">近 30 天</button>
+        </div>
+        <select id="historySelect" class="minimal-select" title="歷史日期">
+          <option value="">今日最新</option>
+        </select>
+      </div>
     </div>
 
     <!-- Clean Underline Navigation -->
@@ -79,7 +85,7 @@
 
   <div id="toast" class="toast hidden"></div>
 
-  <script src="data/intel_bundle.js" onerror="void(0)"></script>
-  <script src="app.js"></script>
+  <script src="data/intel_bundle.js?v=4" onerror="void(0)"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>

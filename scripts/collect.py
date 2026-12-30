@@ -468,8 +468,32 @@ def main():
             "error": err_msg,
         })
 
-    # Deduplicate similar headlines (keep the richest summary!)
-    raw_accepted.sort(key=lambda x: (x["publishedAt"], len(x["summary"]), x["isKey"]), reverse=True)
+    # Retain recent official HK Gov / Macau DSOP items from previous intel.json so midnight RSS rollover never drops them
+    prev_intel_path = DATA_DIR / "intel.json"
+    retain_cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=10)
+    if prev_intel_path.exists():
+        try:
+            prev_data = json.loads(prev_intel_path.read_text(encoding="utf-8"))
+            for pit in prev_data.get("items", []):
+                if pit.get("feedId") in ("hk_gov_projects", "macau_dsop_tender", "macau_dsop_news"):
+                    pdt = parse_date_utc(pit.get("publishedAt", ""))
+                    if pdt >= retain_cutoff:
+                        nk = title_key(pit.get("title", ""))
+                        pit["_normKey"] = nk
+                        pit["_bigrams"] = get_bigrams(nk)
+                        raw_accepted.append(pit)
+        except Exception:
+            pass
+
+    # Deduplicate similar headlines (prefer direct URL + richest summary, keep newest timestamp!)
+    raw_accepted.sort(
+        key=lambda x: (
+            "news.google.com" not in x["url"],
+            len(x.get("summary") or ""),
+            x["publishedAt"],
+        ),
+        reverse=True,
+    )
     deduped = []
     for item in raw_accepted:
         merged = False
@@ -480,8 +504,15 @@ def main():
             if sim >= 0.34:
                 if not any(rs["publisher"] == item["publisher"] for rs in ex["relatedSources"]):
                     ex["relatedSources"].append({"publisher": item["publisher"], "url": item["url"]})
-                if len(item["summary"]) > len(ex["summary"]):
+                # Upgrade summary & URL if incoming item has a richer summary or direct publisher URL
+                if len(item.get("summary") or "") > len(ex.get("summary") or ""):
                     ex["summary"] = item["summary"]
+                if "news.google.com" in ex["url"] and "news.google.com" not in item["url"]:
+                    ex["url"] = item["url"]
+                    ex["publisher"] = item["publisher"]
+                if item["publishedAt"] > ex["publishedAt"]:
+                    ex["publishedAt"] = item["publishedAt"]
+                    ex["publishedLocal"] = item["publishedLocal"]
                 for e in item["entities"]:
                     if e not in ex["entities"]:
                         ex["entities"].append(e)
@@ -494,6 +525,9 @@ def main():
                 break
         if not merged:
             deduped.append(item)
+
+    # Sort final deduped list strictly newest first!
+    deduped.sort(key=lambda x: (x["publishedAt"], x["isKey"]), reverse=True)
 
     # Parallel URL verification + HTML summary enrichment for official/short-summary items
     verified = []
