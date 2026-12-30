@@ -137,12 +137,45 @@ def extract_summary_from_html(page_html: str, title: str = "") -> str:
     return ""
 
 
+def enrich_google_news_via_bing(item: dict) -> bool:
+    try:
+        q_title = (item.get("title") or "")[:65]
+        is_zh = bool(re.search(r"[\u4e00-\u9fff]", q_title))
+        mkt = "zh-HK" if is_zh else "en-US"
+        search_url = (
+            f"https://www.bing.com/news/search?q={urllib.parse.quote(q_title)}"
+            f"&format=rss&mkt={mkt}"
+        )
+        xml_str = fetch_url(search_url, timeout=8, retries=0)
+        xml_str = re.sub(r"[\x00-\x08\x0B\x0C\x0E-\x1F]", "", xml_str)
+        root = ET.fromstring(xml_str)
+        nodes = [el for el in root.iter() if strip_ns(el.tag) == "item"][:3]
+        orig_bg = get_bigrams(title_key(item.get("title", "")))
+        for bn in nodes:
+            bt = clean_html(child_text(bn, "title"))
+            bd = clean_summary_text(child_text(bn, "description"), bt)
+            if len(bd) < 35:
+                continue
+            sim = jaccard(orig_bg, get_bigrams(title_key(bt)))
+            if sim >= 0.28:
+                item["summary"] = bd
+                real_u = unwrap_article_url(child_text(bn, "link"))
+                if real_u.startswith("http") and "bing.com" not in real_u:
+                    item["url"] = real_u
+                return True
+    except Exception:
+        pass
+    return False
+
+
 def verify_and_enrich_item(item: dict, verify_urls: bool):
     url = item["url"]
     if not url or not re.match(r"^https?://", url):
         return (False, item)
     if "news.google.com/rss/articles/" in url:
-        return (True, item)
+        if len(item.get("summary") or "") < 35:
+            enrich_google_news_via_bing(item)
+        return (len(item.get("summary") or "") >= 25, item)
 
     need_summary = len(item.get("summary") or "") < 40
     if not verify_urls and not need_summary:
@@ -190,7 +223,8 @@ def parse_date_utc(date_str: str) -> datetime.datetime:
 
 
 def title_key(title: str) -> str:
-    clean = re.sub(r"\s+[\-\|]\s+[^-\|]{2,40}$", "", title or "")
+    clean = re.sub(r"^\s*\S{2,5}\s*-\s*", "", title or "")
+    clean = re.sub(r"\s+[\-\|]\s+[^-\|]{2,40}$", "", clean)
     return re.sub(r"[^\w]", "", clean.lower(), flags=re.UNICODE)
 
 

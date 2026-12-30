@@ -258,7 +258,7 @@
       : "尚未載入情報";
     els.cntProjects.textContent = visible.filter(i => i.category === "projects").length;
     els.cntComp.textContent = visible.filter(i => i.category === "competitors").length;
-    els.cntRetail.textContent = visible.filter(i => i.category === "retail").length;
+    els.cntRetail.textContent = visible.filter(i => i.category === "retail" || (i.category === "competitors" && i.angle === "retail")).length;
     els.cntWatch.textContent = Object.keys(state.watchlist || {}).length;
   }
 
