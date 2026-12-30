@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Geberit HK & Macau Market Intelligence Collector (Cloud / GitHub Actions Edition)
+Geberit HK & Macau Market Intelligence Collector (V3 — Real Content Summaries + Direct URL Verification)
 Pure Python 3 standard library — zero external dependencies required.
 """
 import concurrent.futures
@@ -9,10 +9,10 @@ import email.utils
 import hashlib
 import html
 import json
-import os
 import re
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -39,6 +39,41 @@ def clean_html(text: str) -> str:
     return re.sub(r"\s+", " ", stripped).strip()
 
 
+def clean_summary_text(text: str, title: str = "") -> str:
+    s = clean_html(text)
+    if not s:
+        return ""
+    # Remove leading bullets/photo captions like "●" or "資料圖片"
+    s = re.sub(r"^[●•▪◆\s]+", "", s).strip()
+    # Strip AASTOCKS inline stock quote clutter
+    s = re.sub(r"[+-]?\d+\.\d+\s*\([+-]?\d+\.\d+%\)\s*\S{2}\s*\$[\d\.]+\S*;\s*\S{2}\s*[\d\.]+%", "", s).strip()
+    # Deduplicate repeated prefix (Bing occasionally repeats the excerpt twice)
+    if len(s) > 40:
+        probe = s[:25]
+        second_pos = s.find(probe, 25)
+        if second_pos > 25:
+            s = s[:second_pos].strip()
+    # If summary just repeats title verbatim with nothing added, clear it so HTML extractor can fill it
+    if title and len(s) <= len(title) + 18 and s.startswith(title[: min(16, len(title))]):
+        return ""
+    if len(s) > 260:
+        s = s[:257].rstrip(" ,.;，。；") + "..."
+    return s
+
+
+def unwrap_article_url(url: str) -> str:
+    if not url:
+        return ""
+    # Unwrap Bing News redirect wrapper -> direct clean publisher URL!
+    if "bing.com/news/apiclick.aspx" in url:
+        parsed = urllib.parse.urlparse(url)
+        qs = urllib.parse.parse_qs(parsed.query)
+        real_list = qs.get("url")
+        if real_list and real_list[0].startswith("http"):
+            return real_list[0]
+    return url.strip()
+
+
 def fetch_url(url: str, timeout: int = 14, retries: int = 1) -> str:
     last_err = None
     for attempt in range(retries + 1):
@@ -47,37 +82,91 @@ def fetch_url(url: str, timeout: int = 14, retries: int = 1) -> str:
                 url,
                 headers={
                     "User-Agent": USER_AGENT,
-                    "Accept": "application/rss+xml, application/xml, text/xml, */*;q=0.8",
+                    "Accept": "application/rss+xml, application/xml, text/xml, text/html, */*;q=0.8",
+                    "Accept-Language": "zh-HK,zh-TW;q=0.9,en-US;q=0.8,en;q=0.7",
                 },
             )
             with urllib.request.urlopen(req, timeout=timeout) as resp:
-                raw = resp.read()
-                charset = resp.headers.get_content_charset() or "utf-8"
+                raw = resp.read(220000)
+                charset = resp.headers.get_content_charset()
+                if not charset:
+                    # Sniff meta charset for HK/Macau government pages (e.g. Big5/UTF-8)
+                    m = re.search(rb'charset=["\']?([a-zA-Z0-9_\-]+)', raw[:4000], re.I)
+                    charset = m.group(1).decode("ascii", errors="ignore") if m else "utf-8"
                 return raw.decode(charset, errors="replace")
         except Exception as exc:
             last_err = exc
             if attempt < retries:
-                time.sleep(1.0)
+                time.sleep(0.9)
     raise last_err
 
 
-def test_direct_url_alive(url: str) -> bool:
+def extract_summary_from_html(page_html: str, title: str = "") -> str:
+    if not page_html:
+        return ""
+    # 1. Try og:description or meta description first
+    for pat in (
+        r'<meta[^>]+property=["\']og:description["\'][^>]+content=["\']([^"\']+)["\']',
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:description["\']',
+        r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']+)["\']',
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']description["\']',
+    ):
+        m = re.search(pat, page_html, re.I)
+        if m:
+            cand = clean_summary_text(m.group(1), title)
+            if len(cand) >= 35:
+                return cand
+
+    # 2. Extract first 2 meaningful <p> paragraphs (ideal for info.gov.hk & dsop.gov.mo!)
+    body = re.sub(r"<(script|style|nav|header|footer|aside)[^>]*>[\s\S]*?</\1>", " ", page_html, flags=re.I)
+    paras = re.findall(r"<p[^>]*>([\s\S]*?)</p>", body, flags=re.I)
+    picked = []
+    for p in paras:
+        txt = clean_html(p)
+        if len(txt) < 22:
+            continue
+        if re.search(r"(cookie|copyright|版權所有|免責聲明|搜尋|登入|訂閱|all rights reserved|javascript)", txt, re.I):
+            continue
+        if title and txt == title:
+            continue
+        picked.append(txt)
+        if sum(len(x) for x in picked) >= 150 or len(picked) >= 2:
+            break
+    if picked:
+        return clean_summary_text(" ".join(picked), title)
+    return ""
+
+
+def verify_and_enrich_item(item: dict, verify_urls: bool):
+    url = item["url"]
     if not url or not re.match(r"^https?://", url):
-        return False
+        return (False, item)
     if "news.google.com/rss/articles/" in url:
-        return True
-    for method in ("HEAD", "GET"):
-        try:
-            req = urllib.request.Request(url, method=method, headers={"User-Agent": USER_AGENT})
-            with urllib.request.urlopen(req, timeout=6) as resp:
-                return 200 <= resp.status < 400
-        except urllib.error.HTTPError as he:
-            if method == "HEAD" and he.code in (403, 405):
-                continue
-            return False
-        except Exception:
-            return False
-    return False
+        return (True, item)
+
+    need_summary = len(item.get("summary") or "") < 40
+    if not verify_urls and not need_summary:
+        return (True, item)
+
+    try:
+        page_html = fetch_url(url, timeout=7, retries=0)
+        if re.search(r"<title>\s*(404|page not found|access denied|error)\b", page_html[:2000], re.I):
+            return (False, item)
+        if need_summary:
+            enriched = extract_summary_from_html(page_html, item.get("title", ""))
+            if len(enriched) > len(item.get("summary") or ""):
+                item["summary"] = enriched
+        return (True, item)
+    except urllib.error.HTTPError as he:
+        # 403/429 on strict anti-bot publishers (like Bloomberg/SCMP/HKET) still opens fine in real Safari!
+        if he.code in (401, 403, 429):
+            return (True, item)
+        return (False, item)
+    except Exception:
+        # Keep item if we already have a verified Bing excerpt and only timed out on slow corporate site
+        if len(item.get("summary") or "") >= 40:
+            return (True, item)
+        return (False, item)
 
 
 def parse_date_utc(date_str: str) -> datetime.datetime:
@@ -92,8 +181,7 @@ def parse_date_utc(date_str: str) -> datetime.datetime:
     except Exception:
         pass
     try:
-        iso = date_str.replace("Z", "+00:00")
-        dt = datetime.datetime.fromisoformat(iso)
+        dt = datetime.datetime.fromisoformat(date_str.replace("Z", "+00:00"))
         if dt.tzinfo is None:
             dt = dt.replace(tzinfo=datetime.timezone.utc)
         return dt.astimezone(datetime.timezone.utc)
@@ -133,7 +221,7 @@ def contains_any(text: str, terms: list) -> bool:
     return any(t and t.lower() in low for t in terms)
 
 
-def validate_and_classify(title, summary, publisher, source_url, url, feed_cat, region, cfg):
+def validate_and_classify(title, summary, publisher, url, feed_cat, region, cfg):
     if not title or len(title) < 10 or re.match(r"^[\-\|\s]+", title):
         return None
     if re.search(r"\.(pdf|zip|jpg|png)(\?|$)", url, re.I) or re.search(
@@ -141,7 +229,7 @@ def validate_and_classify(title, summary, publisher, source_url, url, feed_cat, 
     ):
         return None
 
-    pub_check = f"{publisher} {source_url}".lower()
+    pub_check = f"{publisher} {url}".lower()
     if any(bp.lower() in pub_check for bp in cfg["filters"]["blockedPublishers"]):
         return None
 
@@ -224,7 +312,7 @@ def validate_and_classify(title, summary, publisher, source_url, url, feed_cat, 
             else:
                 insight = insights["building_plan"]
                 is_key = bool(matched_devs) or contains_any(
-                    title, ["建築圖則", "批圖", "強拍", "重建", "市建局", "北部都會區", "上蓋", "酒店"]
+                    title, ["建築圖則", "批圖", "強拍", "重建", "市建局", "北部都會區", "上蓋", "酒店", "商住大樓"]
                 )
 
     entities = []
@@ -257,15 +345,17 @@ def strip_ns(tag: str) -> str:
 
 
 def child_text(elem, name: str) -> str:
+    lname = name.lower()
     for ch in elem:
-        if strip_ns(ch.tag) == name:
+        if strip_ns(ch.tag).lower() == lname:
             return "".join(ch.itertext()).strip()
     return ""
 
 
 def child_elem(elem, name: str):
+    lname = name.lower()
     for ch in elem:
-        if strip_ns(ch.tag) == name:
+        if strip_ns(ch.tag).lower() == lname:
             return ch
     return None
 
@@ -288,7 +378,7 @@ def main():
         if not feed.get("enabled", True):
             continue
         if idx > 0:
-            time.sleep(0.3)
+            time.sleep(0.25)
         t0 = time.monotonic()
         kept = 0
         status = "ok"
@@ -308,42 +398,30 @@ def main():
                     continue
 
                 link_el = child_elem(node, "link")
-                link = ""
+                raw_link = ""
                 if link_el is not None:
-                    link = (link_el.attrib.get("href") or "".join(link_el.itertext())).strip()
+                    raw_link = (link_el.attrib.get("href") or "".join(link_el.itertext())).strip()
+                link = unwrap_article_url(raw_link)
                 if not link or not re.match(r"^https?://", link):
                     rejected_broken += 1
                     continue
-
-                raw_desc = child_text(node, "description") or child_text(node, "summary")
-                summary = clean_html(raw_desc)
-                if len(summary) > 240:
-                    summary = summary[:237] + "..."
 
                 pub_raw = child_text(node, "pubDate") or child_text(node, "updated") or child_text(node, "published")
                 pub_utc = parse_date_utc(pub_raw)
                 if pub_utc < cutoff_utc:
                     continue
 
-                publisher = feed["name"]
-                source_url = ""
-                src_el = child_elem(node, "source")
-                if src_el is not None:
-                    src_txt = clean_html("".join(src_el.itertext()))
-                    source_url = src_el.attrib.get("url", "")
-                    if src_txt:
-                        publisher = src_txt
-
+                publisher = clean_html(child_text(node, "source")) or feed["name"]
                 display_title = title
                 suffix = f" - {publisher}"
                 if publisher and display_title.endswith(suffix):
                     display_title = display_title[: -len(suffix)].strip()
-                if summary and len(display_title) >= 15 and summary.startswith(display_title[:15]):
-                    if len(summary) <= len(title) + 25:
-                        summary = ""
+
+                raw_desc = child_text(node, "description") or child_text(node, "summary")
+                summary = clean_summary_text(raw_desc, display_title)
 
                 check = validate_and_classify(
-                    display_title, summary, publisher, source_url, link,
+                    display_title, summary, publisher, link,
                     feed["category"], feed.get("region", "GLOBAL"), cfg
                 )
                 if not check:
@@ -390,8 +468,8 @@ def main():
             "error": err_msg,
         })
 
-    # Deduplicate similar headlines
-    raw_accepted.sort(key=lambda x: (x["publishedAt"], x["isKey"]), reverse=True)
+    # Deduplicate similar headlines (keep the richest summary!)
+    raw_accepted.sort(key=lambda x: (x["publishedAt"], len(x["summary"]), x["isKey"]), reverse=True)
     deduped = []
     for item in raw_accepted:
         merged = False
@@ -402,6 +480,8 @@ def main():
             if sim >= 0.34:
                 if not any(rs["publisher"] == item["publisher"] for rs in ex["relatedSources"]):
                     ex["relatedSources"].append({"publisher": item["publisher"], "url": item["url"]})
+                if len(item["summary"]) > len(ex["summary"]):
+                    ex["summary"] = item["summary"]
                 for e in item["entities"]:
                     if e not in ex["entities"]:
                         ex["entities"].append(e)
@@ -415,25 +495,19 @@ def main():
         if not merged:
             deduped.append(item)
 
-    # Parallel direct URL liveness verification
+    # Parallel URL verification + HTML summary enrichment for official/short-summary items
     verified = []
-    if verify_direct and deduped:
+    if deduped:
         with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
-            results = list(pool.map(lambda d: test_direct_url_alive(d["url"]), deduped))
-        for item, alive in zip(deduped, results):
+            results = list(pool.map(lambda d: verify_and_enrich_item(d, verify_direct), deduped))
+        for alive, item in results:
             if not alive:
                 rejected_broken += 1
                 continue
             item.pop("_normKey", None)
             item.pop("_bigrams", None)
             verified.append(item)
-    else:
-        for item in deduped:
-            item.pop("_normKey", None)
-            item.pop("_bigrams", None)
-            verified.append(item)
 
-    # Top 8 highlights (4 Projects + 4 Competitors/Retail)
     proj_top = sorted(
         [x for x in verified if x["category"] == "projects"],
         key=lambda x: (x["isKey"], x["publishedAt"]),
@@ -481,7 +555,6 @@ def main():
         f"window.__GEBERIT_INTEL_BUNDLE__ = {json_str};", encoding="utf-8"
     )
 
-    # Maintain history index (keep latest 60 days)
     hist_dates = sorted(
         [p.stem for p in HISTORY_DIR.glob("*.json") if re.match(r"^\d{4}-\d{2}-\d{2}$", p.stem)],
         reverse=True,
@@ -495,9 +568,11 @@ def main():
         json.dumps(hist_dates[:60], ensure_ascii=False), encoding="utf-8"
     )
 
+    with_sum = sum(1 for x in verified if len(x.get("summary") or "") >= 25)
     print(
-        f"CLOUD_COLLECT_DONE|kept={len(verified)}|rejected_noise={rejected_noise}"
-        f"|rejected_broken={rejected_broken}|ok={payload['stats']['sourcesOk']}/{payload['stats']['sourcesTotal']}"
+        f"CLOUD_COLLECT_V3_DONE|kept={len(verified)}|with_summary={with_sum}"
+        f"|rejected_noise={rejected_noise}|rejected_broken={rejected_broken}"
+        f"|ok={payload['stats']['sourcesOk']}/{payload['stats']['sourcesTotal']}"
     )
 
 

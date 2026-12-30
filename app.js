@@ -177,6 +177,10 @@
       </div>
     ` : "";
 
+    const summaryHtml = it.summary
+      ? `<p class="article-summary">${esc(it.summary)}</p>`
+      : "";
+
     return `
       <article class="article-row">
         <div class="article-main">
@@ -192,7 +196,8 @@
           <h3 class="article-title">
             <a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
           </h3>
-          <p class="article-insight">${esc(it.geberitInsight)}</p>
+          ${summaryHtml}
+          <p class="article-insight">→ ${esc(it.geberitInsight)}</p>
           ${alsoHtml}
           ${noteHtml}
         </div>
@@ -381,12 +386,12 @@
       ``,
       `▍工程與發展項目（香港／澳門）`
     ];
-    proj.forEach((it, i) => lines.push(`${i + 1}. ${it.title}（${it.publisher}）\n   ${it.url}`));
+    proj.forEach((it, i) => lines.push(`${i + 1}. ${it.title}（${it.publisher}）${it.summary ? `\n   摘要：${it.summary}` : ""}\n   ${it.url}`));
     lines.push(``, `▍競爭對手動態（產品・展廳・項目）`);
-    comp.forEach((it, i) => lines.push(`${i + 1}. [${(it.brands || []).join("/") || "競品"}] ${it.title}（${it.publisher}）\n   ${it.url}`));
+    comp.forEach((it, i) => lines.push(`${i + 1}. [${(it.brands || []).join("/") || "競品"}] ${it.title}（${it.publisher}）${it.summary ? `\n   摘要：${it.summary}` : ""}\n   ${it.url}`));
     if (ret.length) {
       lines.push(``, `▍港澳零售與潔具市場`);
-      ret.forEach((it, i) => lines.push(`${i + 1}. ${it.title}（${it.publisher}）\n   ${it.url}`));
+      ret.forEach((it, i) => lines.push(`${i + 1}. ${it.title}（${it.publisher}）${it.summary ? `\n   摘要：${it.summary}` : ""}\n   ${it.url}`));
     }
     return lines.join("\n");
   }

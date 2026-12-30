@@ -9,7 +9,7 @@
   "feeds": [
     {
       "id": "hk_gov_projects",
-      "name": "香港政府新聞公報（賣地／發展／屋宇）",
+      "name": "香港政府新聞公報",
       "category": "projects",
       "region": "HK",
       "type": "rss",
@@ -18,7 +18,7 @@
     },
     {
       "id": "rthk_finance",
-      "name": "香港電台 RTHK（地產與工程）",
+      "name": "香港電台 RTHK",
       "category": "projects",
       "region": "HK",
       "type": "rss",
@@ -27,25 +27,43 @@
     },
     {
       "id": "hk_land_tenders",
-      "name": "香港賣地、招標、補地價與批圖",
+      "name": "香港賣地、招標與地皮",
       "category": "projects",
       "region": "HK",
       "type": "rss",
       "enabled": true,
-      "url": "https://news.google.com/rss/search?q=%E9%A6%99%E6%B8%AF+(%E8%B3%A3%E5%9C%B0+OR+%E5%9C%B0%E7%9A%AE+OR+%E6%8A%95%E5%9C%B0+OR+%E8%A3%9C%E5%9C%B0%E5%83%B9+OR+%E5%BB%BA%E7%AF%89%E5%9C%96%E5%89%87+OR+%E5%BC%B7%E6%8B%8D+OR+%E5%B8%82%E5%BB%BA%E5%B1%80%E6%8B%9B%E6%A8%99)+when:21d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+      "url": "https://www.bing.com/news/search?q=%E9%A6%99%E6%B8%AF+%E8%B3%A3%E5%9C%B0+%E5%9C%B0%E7%9A%AE&qft=sortbydate%3d%221%22&format=rss&mkt=zh-HK"
     },
     {
-      "id": "hk_dev_construction",
-      "name": "香港發展商興建、重建與酒店商廈項目",
+      "id": "hk_dev_redevelop",
+      "name": "香港發展商補地價、重建與動工",
       "category": "projects",
       "region": "HK",
       "type": "rss",
       "enabled": true,
-      "url": "https://news.google.com/rss/search?q=(%E6%96%B0%E9%B4%BB%E5%9F%BA+OR+%E6%81%92%E5%9F%BA+OR+%E9%95%B7%E5%AF%A6+OR+%E6%96%B0%E4%B8%96%E7%95%8C+OR+%E4%BF%A1%E5%92%8C+OR+%E6%9C%83%E5%BE%B7%E8%B1%90+OR+%E5%A4%AA%E5%8F%A4+OR+%E5%98%89%E9%87%8C+OR+%E8%8F%AF%E6%87%8B+OR+%E4%B8%AD%E6%B5%B7%E5%A4%96)+(%E9%87%8D%E5%BB%BA+OR+%E8%A3%9C%E5%9C%B0%E5%83%B9+OR+%E5%9C%96%E5%89%87+OR+%E8%88%88%E5%BB%BA+OR+%E5%8B%95%E5%B7%A5+OR+%E5%9C%B0%E7%9A%AE+OR+%E9%85%92%E5%BA%97%E9%A0%85%E7%9B%AE)+when:21d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+      "url": "https://www.bing.com/news/search?q=%E9%A6%99%E6%B8%AF+%E7%99%BC%E5%B1%95%E5%95%86+%E8%A3%9C%E5%9C%B0%E5%83%B9+%E9%87%8D%E5%BB%BA&qft=sortbydate%3d%221%22&format=rss&mkt=zh-HK"
+    },
+    {
+      "id": "hk_bd_ura_plans",
+      "name": "屋宇署批圖、市建局與北部都會區項目",
+      "category": "projects",
+      "region": "HK",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://www.bing.com/news/search?q=%E9%A6%99%E6%B8%AF+%E5%B1%8B%E5%AE%87%E7%BD%B2+%E5%9C%96%E5%89%87+%E5%B8%82%E5%BB%BA%E5%B1%80&qft=sortbydate%3d%221%22&format=rss&mkt=zh-HK"
+    },
+    {
+      "id": "hk_developers_projects",
+      "name": "新鴻基、恒基、長實、新世界、信和、會德豐工程項目",
+      "category": "projects",
+      "region": "HK",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://www.bing.com/news/search?q=%E6%96%B0%E4%B8%96%E7%95%8C+%E6%96%B0%E9%B4%BB%E5%9F%BA+%E6%81%92%E5%9F%BA+%E9%95%B7%E5%AF%A6+%E5%8B%95%E5%B7%A5+%E5%9C%B0%E7%9A%AE&qft=sortbydate%3d%221%22&format=rss&mkt=zh-HK"
     },
     {
       "id": "macau_dsop_tender",
-      "name": "澳門公共建設局 (DSOP) 招標公告",
+      "name": "澳門公共建設局 (DSOP) 招標",
       "category": "projects",
       "region": "MO",
       "type": "rss",
@@ -54,7 +72,7 @@
     },
     {
       "id": "macau_dsop_news",
-      "name": "澳門公共建設局 (DSOP) 工程動態",
+      "name": "澳門公共建設局 (DSOP) 工程",
       "category": "projects",
       "region": "MO",
       "type": "rss",
@@ -63,21 +81,21 @@
     },
     {
       "id": "macau_hotel_works",
-      "name": "澳門博企酒店擴建、翻新及工程項目",
+      "name": "澳門博企酒店擴建與建造工程",
       "category": "projects",
       "region": "MO",
       "type": "rss",
       "enabled": true,
-      "url": "https://news.google.com/rss/search?q=(Macau+OR+%E6%BE%B3%E9%96%80)+(Galaxy+OR+Sands+OR+Wynn+OR+MGM+OR+Melco+OR+SJM+OR+%E9%8A%80%E6%B2%B3+OR+%E9%87%91%E6%B2%99+OR+%E6%96%B0%E6%BF%A0)+(construction+OR+renovation+OR+expansion+OR+%E5%BB%BA%E9%80%A0%E5%B7%A5%E7%A8%8B+OR+%E7%BF%BB%E6%96%B0+OR+%E6%93%B4%E5%BB%BA+OR+%E5%9B%9B%E6%9C%9F)+when:45d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+      "url": "https://www.bing.com/news/search?q=%E6%BE%B3%E9%96%80+%E9%85%92%E5%BA%97+%E6%93%B4%E5%BB%BA+%E5%BB%BA%E9%80%A0%E5%B7%A5%E7%A8%8B&qft=sortbydate%3d%221%22&format=rss&mkt=zh-HK"
     },
     {
       "id": "hk_sanitary_retail",
-      "name": "香港／澳門衛浴潔具、裝修與建材零售動態",
+      "name": "港澳衛浴、廚衛與建材零售動態",
       "category": "retail",
       "region": "HK",
       "type": "rss",
       "enabled": true,
-      "url": "https://news.google.com/rss/search?q=(%E9%A6%99%E6%B8%AF+OR+%E6%BE%B3%E9%96%80)+(%E8%A1%9B%E6%B5%B4+OR+%E6%BD%94%E5%85%B7+OR+%E5%BB%9A%E8%A1%9B+OR+%E5%BA%A7%E5%BB%81+OR+%E6%99%BA%E8%83%BD%E9%A6%AC%E6%A1%B6+OR+%E7%94%A8%E6%B0%B4%E6%95%88%E7%9B%8A%E6%A8%99%E7%B1%A4+OR+%E5%BB%BA%E6%9D%90%E5%B1%95+OR+%E6%B5%B4%E5%AE%A4%E8%A3%9D%E4%BF%AE)+when:45d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+      "url": "https://www.bing.com/news/search?q=%E9%A6%99%E6%B8%AF+%E8%A1%9B%E6%B5%B4+%E6%BD%94%E5%85%B7+%E5%BB%9A%E8%A1%9B&qft=sortbydate%3d%221%22&format=rss&mkt=zh-HK"
     },
     {
       "id": "comp_grohe",
@@ -86,7 +104,7 @@
       "region": "GLOBAL",
       "type": "rss",
       "enabled": true,
-      "url": "https://news.google.com/rss/search?q=(GROHE+OR+%E9%AB%98%E5%84%80)+(bathroom+OR+sanitary+OR+faucet+OR+shower+OR+hospitality+OR+showroom+OR+%E8%A1%9B%E6%B5%B4)+-hansgrohe+when:45d&hl=en-HK&gl=HK&ceid=HK:en"
+      "url": "https://www.bing.com/news/search?q=GROHE+bathroom&qft=sortbydate%3d%221%22&format=rss&mkt=en-US"
     },
     {
       "id": "comp_hansgrohe",
@@ -95,7 +113,7 @@
       "region": "GLOBAL",
       "type": "rss",
       "enabled": true,
-      "url": "https://news.google.com/rss/search?q=(hansgrohe+OR+%E6%BC%A2%E6%96%AF%E6%A0%BC%E9%9B%85)+(bathroom+OR+shower+OR+faucet+OR+sanitary+OR+showroom+OR+hotel+OR+AXOR+OR+%E8%A1%9B%E6%B5%B4)+when:45d&hl=en-HK&gl=HK&ceid=HK:en"
+      "url": "https://www.bing.com/news/search?q=hansgrohe+bathroom&qft=sortbydate%3d%221%22&format=rss&mkt=en-US"
     },
     {
       "id": "comp_toto",
@@ -104,7 +122,16 @@
       "region": "GLOBAL",
       "type": "rss",
       "enabled": true,
-      "url": "https://news.google.com/rss/search?q=TOTO+(toilet+OR+Washlet+OR+Neorest+OR+bathroom+OR+sanitary+OR+ceramics+OR+%E8%A1%9B%E6%B5%B4+OR+%E5%85%8D%E6%B2%BB)+when:45d&hl=en-HK&gl=HK&ceid=HK:en"
+      "url": "https://www.bing.com/news/search?q=TOTO+bathroom&qft=sortbydate%3d%221%22&format=rss&mkt=en-US"
+    },
+    {
+      "id": "comp_toto_washlet",
+      "name": "TOTO Washlet 智能座廁動態",
+      "category": "competitors",
+      "region": "GLOBAL",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://www.bing.com/news/search?q=TOTO+Washlet&qft=sortbydate%3d%221%22&format=rss&mkt=en-US"
     },
     {
       "id": "comp_kohler",
@@ -113,7 +140,7 @@
       "region": "GLOBAL",
       "type": "rss",
       "enabled": true,
-      "url": "https://news.google.com/rss/search?q=KOHLER+(bathroom+OR+toilet+OR+sanitary+OR+faucet+OR+shower+OR+showroom+OR+hospitality)+when:45d&hl=en-HK&gl=HK&ceid=HK:en"
+      "url": "https://www.bing.com/news/search?q=KOHLER+bathroom&qft=sortbydate%3d%221%22&format=rss&mkt=en-US"
     },
     {
       "id": "comp_roca_laufen",
@@ -122,16 +149,25 @@
       "region": "GLOBAL",
       "type": "rss",
       "enabled": true,
-      "url": "https://news.google.com/rss/search?q=(%22Roca+Group%22+OR+%22Roca+bathroom%22+OR+%22Laufen+bathroom%22+OR+%22LAUFEN%22)+(bathroom+OR+sanitary+OR+toilet+OR+ceramic+OR+showroom+OR+VDMA)+when:60d&hl=en-HK&gl=HK&ceid=HK:en"
+      "url": "https://www.bing.com/news/search?q=Roca+bathroom&qft=sortbydate%3d%221%22&format=rss&mkt=en-US"
     },
     {
       "id": "comp_duravit_vb",
-      "name": "Duravit / Villeroy & Boch / Ideal Standard",
+      "name": "Duravit 杜拉維特",
       "category": "competitors",
       "region": "GLOBAL",
       "type": "rss",
       "enabled": true,
-      "url": "https://news.google.com/rss/search?q=(Duravit+OR+%22Villeroy+%26+Boch%22+OR+%22Ideal+Standard%22)+(bathroom+OR+sanitary+OR+toilet+OR+SensoWash+OR+wellness+OR+washbasin)+when:60d&hl=en-HK&gl=HK&ceid=HK:en"
+      "url": "https://www.bing.com/news/search?q=Duravit+bathroom&qft=sortbydate%3d%221%22&format=rss&mkt=en-US"
+    },
+    {
+      "id": "comp_vb_en",
+      "name": "Villeroy & Boch 衛浴",
+      "category": "competitors",
+      "region": "GLOBAL",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://www.bing.com/news/search?q=%22Villeroy+%26+Boch%22+bathroom&qft=sortbydate%3d%221%22&format=rss&mkt=en-US"
     },
     {
       "id": "comp_zh_sanitary",
@@ -140,7 +176,7 @@
       "region": "HK",
       "type": "rss",
       "enabled": true,
-      "url": "https://news.google.com/rss/search?q=(TOTO+OR+KOHLER+OR+GROHE+OR+%E9%AB%98%E5%84%80+OR+%E6%BC%A2%E6%96%AF%E6%A0%BC%E9%9B%85+OR+Duravit+OR+Roca+OR+Laufen)+(%E8%A1%9B%E6%B5%B4+OR+%E6%BD%94%E5%85%B7+OR+%E9%A6%AC%E6%A1%B6+OR+%E5%BA%A7%E5%BB%81+OR+%E8%8A%B1%E7%81%91+OR+%E5%B1%95%E5%BB%B3+OR+%E6%B5%B4%E5%AE%A4)+when:45d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+      "url": "https://www.bing.com/news/search?q=TOTO+GROHE+KOHLER+%E8%A1%9B%E6%B5%B4+%E6%BD%94%E5%85%B7&qft=sortbydate%3d%221%22&format=rss&mkt=zh-HK"
     }
   ],
   "officialPortals": [
@@ -163,14 +199,15 @@
     "blockedPublishers": [
       "newsbreak", "quiver quantitative", "懂球帝", "u travel", "inquirer.net",
       "vocus.cc", "cdn.cloud.", "tiktok", "instagram", "youtube", "pinterest",
-      "reddit", "yahoo sports", "espn", "ad hoc news", "facebook", "mobile01", "carousell"
+      "reddit", "yahoo sports", "espn", "facebook", "mobile01", "carousell", "msn.com/en-us/sports",
+      "1000logos", "architonic", "consumeraffairs"
     ],
     "globalExcludePatterns": [
       "股價", "目標價", "大行", "評級", "熊貓債", "發債", "配股", "派息", "中期業績", "全年業績", "虧損", "蝕讓", "劈價", "二手成交", "呎租", "租金回報",
       "選股", "腰斬", "左小腿", "拉傷", "公牛", "NBA", "英超", "足球", "馬會", "賽馬",
       "除夕", "聖誕好去處", "好去處", "打卡", "免費穿梭巴", "演唱會", "Blackpink", "Lisa",
       "工傷", "致命", "斜坡倒塌", "違例斜坡", "斜坡", "黑雨", "天文台", "交通意外", "改道資訊", "單向行車", "交通改道",
-      "馬桶細菌", "只需一粒", "清潔劑", "中古屋", "房仲",
+      "馬桶細菌", "只需一粒", "清潔劑", "中古屋", "房仲", "全新未拆",
       "委任", "諮詢委員會", "專利代理", "低空經濟", "非傳統航空器", "保持地方整潔", "郵輪碼頭", "集體運輸",
       "share price", "earnings", "dividend", "analyst", "target price", "market cap",
       "Wolff", "Mercedes", "Formula 1", "F1 ", "lottery", "Sports Toto", "Toto band",
@@ -184,7 +221,7 @@
       "賣地", "地皮", "投地", "截標", "批地", "補地價", "建築圖則", "批圖", "批出圖則", "強拍", "重建", "市建局",
       "北部都會區", "公營房屋", "簡約公屋", "過渡性房屋", "興建", "動工", "上蓋", "地基", "擴建", "翻新",
       "發展項目", "住宅項目", "商業項目", "商廈", "酒店項目", "醫院擴建", "安達臣", "古洞北", "粉嶺北", "洪水橋",
-      "招標", "公開開標", "建造工程", "裝修工程", "基礎及地庫", "地段", "公共建設局", "公建局", "土地", "工程",
+      "招標", "公開開標", "建造工程", "裝修工程", "基礎及地庫", "地段", "公共建設局", "公建局", "土地", "工程", "商住大樓",
       "construction", "renovation", "expansion", "building works", "phase 4", "phase 3", "hotel tower", "development project", "redevelopment", "land sale", "tender"
     ],
     "retailMustMatch": [
@@ -201,7 +238,7 @@
   },
   "dictionaries": {
     "developers": [
-      { "name": "新鴻基 SHKP", "regex": "新鴻基|新地|SHKP|Sun Hung Kai" },
+      { "name": "新鴻基 SHKP", "regex": "新鴻基|新地|(?<![A-Za-z])SHKP(?![A-Za-z])|Sun Hung Kai" },
       { "name": "恒基地產", "regex": "恒基|恆基|恒地|Henderson" },
       { "name": "長實 CK", "regex": "長實|長江實業|CK Asset" },
       { "name": "新世界", "regex": "新世界|New World" },
@@ -210,6 +247,7 @@
       { "name": "太古地產", "regex": "太古地產|Swire Properties" },
       { "name": "嘉里建設", "regex": "嘉里建設|嘉里發展|Kerry Properties" },
       { "name": "華懋", "regex": "華懋|Chinachem" },
+      { "name": "麗新發展", "regex": "麗新" },
       { "name": "中國海外", "regex": "中國海外|中海外|China Overseas" },
       { "name": "港鐵 MTR", "regex": "港鐵|(?<![A-Za-z])MTR(?![A-Za-z])" },
       { "name": "市建局 URA", "regex": "市建局|市區重建局|(?<![A-Za-z])URA(?![A-Za-z])" },
@@ -221,7 +259,7 @@
       { "name": "新濠", "regex": "新濠|Melco|City of Dreams|Studio City" },
       { "name": "永利澳門", "regex": "永利澳門|Wynn Macau|Wynn Palace" },
       { "name": "美高梅", "regex": "美高梅|MGM China|MGM Cotai" },
-      { "name": "澳娛綜合", "regex": "澳娛綜合|上葡京|SJM" },
+      { "name": "澳娛綜合", "regex": "澳娛綜合|上葡京|(?<![A-Za-z])SJM(?![A-Za-z])" },
       { "name": "澳門公建局 DSOP", "regex": "公共建設局|公建局|DSOP" }
     ],
     "competitors": [
