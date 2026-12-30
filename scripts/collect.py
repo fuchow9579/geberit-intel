@@ -168,6 +168,34 @@ def enrich_google_news_via_bing(item: dict) -> bool:
     return False
 
 
+def is_good_image_url(img_url: str) -> bool:
+    if not img_url or not re.match(r"^https?://", img_url, re.I):
+        return False
+    low = img_url.lower()
+    bad_tokens = ("favicon", "1x1", "pixel", "spacer", "sprite", "default-logo", "site-logo", "avatar", ".svg")
+    if any(t in low for t in bad_tokens):
+        return False
+    return True
+
+
+def extract_image_from_html(page_html: str, base_url: str) -> str:
+    if not page_html:
+        return ""
+    for pat in (
+        r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)["\']',
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image(?::secure_url)?["\']',
+        r'<meta[^>]+name=["\']twitter:image(?::src)?["\'][^>]+content=["\']([^"\']+)["\']',
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']twitter:image(?::src)?["\']',
+    ):
+        m = re.search(pat, page_html, re.I)
+        if m:
+            raw = html.unescape(m.group(1).strip())
+            abs_u = urllib.parse.urljoin(base_url, raw)
+            if is_good_image_url(abs_u):
+                return abs_u
+    return ""
+
+
 def verify_and_enrich_item(item: dict, verify_urls: bool):
     url = item["url"]
     if not url or not re.match(r"^https?://", url):
@@ -175,10 +203,13 @@ def verify_and_enrich_item(item: dict, verify_urls: bool):
     if "news.google.com/rss/articles/" in url:
         if len(item.get("summary") or "") < 35:
             enrich_google_news_via_bing(item)
-        return (len(item.get("summary") or "") >= 25, item)
+        if "news.google.com/rss/articles/" in item["url"]:
+            return (len(item.get("summary") or "") >= 25, item)
+        url = item["url"]
 
     need_summary = len(item.get("summary") or "") < 40
-    if not verify_urls and not need_summary:
+    need_image = not is_good_image_url(item.get("imageUrl") or "")
+    if not verify_urls and not need_summary and not need_image:
         return (True, item)
 
     try:
@@ -189,6 +220,10 @@ def verify_and_enrich_item(item: dict, verify_urls: bool):
             enriched = extract_summary_from_html(page_html, item.get("title", ""))
             if len(enriched) > len(item.get("summary") or ""):
                 item["summary"] = enriched
+        if need_image:
+            img = extract_image_from_html(page_html, url)
+            if img:
+                item["imageUrl"] = img
         return (True, item)
     except urllib.error.HTTPError as he:
         # 403/429 on strict anti-bot publishers (like Bloomberg/SCMP/HKET) still opens fine in real Safari!

@@ -138,21 +138,33 @@
 
   function getRelativeDate(it) {
     const dt = it.publishedAt ? new Date(it.publishedAt) : null;
-    if (!dt || isNaN(dt.getTime())) return { label: (it.publishedLocal || "").slice(0, 10), isFresh: false, daysAgo: 99 };
+    const actualDate = (it.publishedLocal || "").slice(0, 10);
+    if (!dt || isNaN(dt.getTime())) return { label: actualDate, isFresh: false, daysAgo: 99 };
     const nowHkt = new Date(Date.now() + 8 * 3600 * 1000);
     const pubHkt = new Date(dt.getTime() + 8 * 3600 * 1000);
+    const pad = n => String(n).padStart(2, "0");
+    const dateStr = actualDate || `${pubHkt.getUTCFullYear()}-${pad(pubHkt.getUTCMonth() + 1)}-${pad(pubHkt.getUTCDate())}`;
     const todayStart = Date.UTC(nowHkt.getUTCFullYear(), nowHkt.getUTCMonth(), nowHkt.getUTCDate());
     const pubStart = Date.UTC(pubHkt.getUTCFullYear(), pubHkt.getUTCMonth(), pubHkt.getUTCDate());
     const daysAgo = Math.max(0, Math.round((todayStart - pubStart) / 86400000));
-    if (daysAgo === 0) return { label: "今天", isFresh: true, daysAgo };
-    if (daysAgo === 1) return { label: "昨天", isFresh: true, daysAgo };
-    if (daysAgo <= 6) return { label: `${daysAgo} 天前`, isFresh: false, daysAgo };
-    return { label: (it.publishedLocal || "").slice(5, 10), isFresh: false, daysAgo };
+    if (daysAgo === 0) return { label: `${dateStr}（今天）`, isFresh: true, daysAgo };
+    if (daysAgo === 1) return { label: `${dateStr}（昨天）`, isFresh: true, daysAgo };
+    if (daysAgo <= 6) return { label: `${dateStr}（${daysAgo} 天前）`, isFresh: false, daysAgo };
+    return { label: dateStr, isFresh: false, daysAgo };
+  }
+
+  function sortByDateDesc(items) {
+    return [...items].sort((a, b) => {
+      const ta = a.publishedAt ? new Date(a.publishedAt).getTime() : 0;
+      const tb = b.publishedAt ? new Date(b.publishedAt).getTime() : 0;
+      if (tb !== ta) return tb - ta;
+      return String(b.publishedLocal || "").localeCompare(String(a.publishedLocal || ""));
+    });
   }
 
   function filterByRangeAndSearch(items) {
     const q = state.search.trim().toLowerCase();
-    return items.filter(it => {
+    const filtered = items.filter(it => {
       if (state.rangeDays > 0) {
         const rel = getRelativeDate(it);
         if (rel.daysAgo > state.rangeDays) return false;
@@ -163,6 +175,7 @@
       }
       return true;
     });
+    return sortByDateDesc(filtered);
   }
 
   function filterBySearch(items) {
@@ -181,14 +194,60 @@
     return it.angle === "project" ? "對手・工程" : "對手・零售";
   }
 
+  function getImportantNote(it) {
+    const text = `${it.title || ""} ${it.summary || ""}`;
+    const has = kw => kw.some(k => text.toLowerCase().includes(k.toLowerCase()));
+
+    if (it.category === "projects") {
+      if (has(["中標", "奪", "批出予", "以", "批出"]) && has(["市建局", "地皮", "重建", "項目", "招標", "土地", "億"])) {
+        if (has(["中標", "奪", "批出予"])) {
+          return "備註：投標結果已公布，可優先跟進中標發展商、建築師及 MEP 顧問。";
+        }
+      }
+      if (has(["公開開標", "截標"])) {
+        return "備註：招標／開標關鍵節點，留意中標承建商及顧問名單。";
+      }
+      if (has(["完成補地價", "補地價"]) && has(["億", "萬呎", "商住", "住宅", "項目"])) {
+        return "備註：項目完成補地價，可留意後續動工及入則時間表。";
+      }
+      if (has(["批出", "份建築圖則"]) || has(["批圖"])) {
+        return "備註：新批出建築圖則，建議核對涉及之大型住宅／商業項目。";
+      }
+      if (has(["動工"]) && has(["伙", "幢", "住宅", "商住", "大樓", "項目"])) {
+        return "備註：項目已動工，留意採購及潔具／管道規格確認進度。";
+      }
+      return "";
+    }
+
+    if (it.category === "competitors") {
+      if (has(["Washlet", "SensoWash", "launch", "new version", "新品", "推出", "發布", "release"])) {
+        return "備註：對手有新品／改款動向，留意規格與定價對比。";
+      }
+      if (has(["showroom", "展廳", "旗艦"])) {
+        return "備註：對手擴張展廳渠道，可參考其市場佈局。";
+      }
+      if (has(["hotel", "hospitality", "酒店", "resort"])) {
+        return "備註：對手切入酒店項目動態，留意相關專案防禦。";
+      }
+      return "";
+    }
+
+    if (it.category === "retail") {
+      if (has(["WELS", "用水效益"])) {
+        return "備註：涉及本地節水標準，留意合規及產品認證影響。";
+      }
+      return "";
+    }
+
+    return "";
+  }
+
   function renderArticleRow(it, editable = false) {
     const saved = Boolean(state.watchlist[it.id]);
     const w = state.watchlist[it.id] || { status: "待跟進", owner: "", notes: "" };
     const entityStr = (it.entities || []).slice(0, 3).join(" / ");
     const relDate = getRelativeDate(it);
-    const dateHtml = relDate.isFresh
-      ? `<span class="fresh-tag">${esc(relDate.label)}</span>`
-      : `<span>${esc(relDate.label)}</span>`;
+    const dateHtml = `<span class="date-badge">${esc(relDate.label)}</span>`;
 
     const also = (it.relatedSources || []).slice(1);
     const alsoHtml = also.length
@@ -210,6 +269,15 @@
       ? `<p class="article-summary">${esc(it.summary)}</p>`
       : "";
 
+    const reminder = getImportantNote(it);
+    const reminderHtml = reminder
+      ? `<p class="article-insight">${esc(reminder)}</p>`
+      : "";
+
+    const thumbHtml = it.imageUrl
+      ? `<a class="article-thumb-link" href="${esc(it.url)}" target="_blank" rel="noopener"><img class="article-thumb" src="${esc(it.imageUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.remove()" /></a>`
+      : "";
+
     return `
       <article class="article-row">
         <div class="article-main">
@@ -226,13 +294,16 @@
             <a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
           </h3>
           ${summaryHtml}
-          <p class="article-insight">→ ${esc(it.geberitInsight)}</p>
+          ${reminderHtml}
           ${alsoHtml}
           ${noteHtml}
         </div>
-        <button class="bookmark-btn ${saved ? "saved" : ""}" data-star-id="${esc(it.id)}" title="${saved ? "取消收藏" : "收藏跟進"}">
-          ${saved ? "★" : "☆"}
-        </button>
+        <div class="article-right">
+          ${thumbHtml}
+          <button class="bookmark-btn ${saved ? "saved" : ""}" data-star-id="${esc(it.id)}" title="${saved ? "取消收藏" : "收藏跟進"}">
+            ${saved ? "★" : "☆"}
+          </button>
+        </div>
       </article>
     `;
   }
@@ -328,7 +399,7 @@
   function renderWatchlist() {
     renderSubFilters([]);
     const ids = Object.keys(state.watchlist || {});
-    const list = ((state.intel && state.intel.items) || []).filter(it => ids.includes(it.id));
+    const list = sortByDateDesc(((state.intel && state.intel.items) || []).filter(it => ids.includes(it.id)));
     els.mainContent.innerHTML = list.length
       ? `<div class="article-list">${list.map(i => renderArticleRow(i, true)).join("")}</div>`
       : `<p class="muted-empty">尚未收藏任何情報。點擊任何文章右側的「☆」即可加入跟進清單。</p>`;
