@@ -294,6 +294,14 @@ def validate_and_classify(title, summary, publisher, url, feed_cat, region, cfg)
     else:
         if not contains_any(title, cfg["filters"]["projectMustMatchTitle"]):
             return None
+        # Reject Mainland China / overseas city projects unless explicitly about HK/Macau
+        non_local = cfg["filters"].get("nonHkMacauRegions", [])
+        if non_local and contains_any(title, non_local):
+            if not contains_any(title, ["香港", "本港", "港樓", "澳門", "Macau", "Macao"]):
+                return None
+        anchors = cfg["filters"].get("hkMacauAnchors", [])
+        if anchors and not contains_any(combined, anchors):
+            return None
         angle = "project"
         if region == "MO" or matched_macau:
             region = "MO"

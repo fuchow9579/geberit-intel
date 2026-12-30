@@ -3,14 +3,14 @@
     "generatedAtLocal":  "2026-12-31 00:25",
     "dateStamp":  "2026-12-31",
     "stats":  {
-                  "totalItems":  49,
+                  "totalItems":  37,
                   "rejectedNoise":  187,
                   "rejectedBroken":  0,
                   "mergedCount":  25,
                   "keyCount":  42,
-                  "projectsCount":  36,
-                  "hkProjects":  24,
-                  "macauProjects":  12,
+                  "projectsCount":  24,
+                  "hkProjects":  18,
+                  "macauProjects":  6,
                   "competitors":  13,
                   "retailCount":  0,
                   "sourcesOk":  22,
@@ -695,74 +695,6 @@
                                          ]
                   },
                   {
-                      "id":  "bcc67df7ec76",
-                      "title":  "科技研發產業園工程開標料明年第二季動工",
-                      "summary":  "",
-                      "url":  "https://news.google.com/rss/articles/CBMioAFBVV95cUxORDN1MW45UzFSaEczcE0xcUJZdGZWZUs5bkc5TE5NdmJwei1leUlZb3U3dzlWV29aR3dBbDhVRjJGWU9PMHlZQnhXZmY4ZV9pejk0MGt2ZGRwSkpqUTV2UThHbW1ScC10MlNrX1VBajhCaW55QmRwN1FLZXA1aHFQNEVPaUNlUEZYNGx0ajIxYkctdTF6NlZVRWdtdWNCSzRR?oc=5",
-                      "publisher":  "TDM",
-                      "feedId":  "gnews_macau_breaking",
-                      "feedName":  "澳門工程與博企即時快訊（近 14 天）",
-                      "category":  "projects",
-                      "angle":  "project",
-                      "region":  "MO",
-                      "isKey":  false,
-                      "publishedAt":  "2026-12-29T06:45:58Z",
-                      "publishedLocal":  "2026-12-29 14:45",
-                      "geberitInsight":  "工程視角：澳門公建或博企翻新／擴建工程，建議核對澳門承建商與業主顧問名單，爭取潔具及靜音排水入標。",
-                      "developers":  [
-
-                                     ],
-                      "macauEntities":  [
-
-                                        ],
-                      "brands":  [
-
-                                 ],
-                      "entities":  [
-
-                                   ],
-                      "relatedSources":  [
-                                             {
-                                                 "publisher":  "TDM",
-                                                 "url":  "https://news.google.com/rss/articles/CBMioAFBVV95cUxORDN1MW45UzFSaEczcE0xcUJZdGZWZUs5bkc5TE5NdmJwei1leUlZb3U3dzlWV29aR3dBbDhVRjJGWU9PMHlZQnhXZmY4ZV9pejk0MGt2ZGRwSkpqUTV2UThHbW1ScC10MlNrX1VBajhCaW55QmRwN1FLZXA1aHFQNEVPaUNlUEZYNGx0ajIxYkctdTF6NlZVRWdtdWNCSzRR?oc=5"
-                                             }
-                                         ]
-                  },
-                  {
-                      "id":  "0cfe962611ab",
-                      "title":  "科技園E1-3地段大樓基礎地庫工程料明年次季動工",
-                      "summary":  "",
-                      "url":  "https://news.google.com/rss/articles/CBMingFBVV95cUxOMHNGR0pFcTZCWWpsRERVUEpXOWhFZndJNExoMHQ0SkZXbkNYeFRMeEptU1Jtb0JQOUtsd2ZNaGdBNXhlQ3FXSFFfZFpWR3pJRGlRSngzOVRoMElaaVZpZjRUVEJyMDJSU183YTBGekVaTWc0MmhGVEFTU1A0UzVEeXk1UEo0NTFHLUJZMGtMbHRMTEZfNWpDZVpOQ2hFdw?oc=5",
-                      "publisher":  "TDM",
-                      "feedId":  "gnews_macau_breaking",
-                      "feedName":  "澳門工程與博企即時快訊（近 14 天）",
-                      "category":  "projects",
-                      "angle":  "project",
-                      "region":  "MO",
-                      "isKey":  false,
-                      "publishedAt":  "2026-12-29T04:50:27Z",
-                      "publishedLocal":  "2026-12-29 12:50",
-                      "geberitInsight":  "工程視角：澳門公建或博企翻新／擴建工程，建議核對澳門承建商與業主顧問名單，爭取潔具及靜音排水入標。",
-                      "developers":  [
-
-                                     ],
-                      "macauEntities":  [
-
-                                        ],
-                      "brands":  [
-
-                                 ],
-                      "entities":  [
-
-                                   ],
-                      "relatedSources":  [
-                                             {
-                                                 "publisher":  "TDM",
-                                                 "url":  "https://news.google.com/rss/articles/CBMingFBVV95cUxOMHNGR0pFcTZCWWpsRERVUEpXOWhFZndJNExoMHQ0SkZXbkNYeFRMeEptU1Jtb0JQOUtsd2ZNaGdBNXhlQ3FXSFFfZFpWR3pJRGlRSngzOVRoMElaaVZpZjRUVEJyMDJSU183YTBGekVaTWc0MmhGVEFTU1A0UzVEeXk1UEo0NTFHLUJZMGtMbHRMTEZfNWpDZVpOQ2hFdw?oc=5"
-                                             }
-                                         ]
-                  },
-                  {
                       "id":  "5650317c00ac",
                       "title":  "A區學校村B1第三區上蓋招標",
                       "summary":  "",
@@ -793,40 +725,6 @@
                                              {
                                                  "publisher":  "澳門日報",
                                                  "url":  "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhWms3X3ZPel9PYlJyMzQ0REZpbnhGdU5LMmhNUE9zTHFfdTZFNXF0MU1Ndlg5MjNTel9KekJpLVNUb3VoX3ZFZlh2REVMUVdOdmFHMUFJdjZHcXlObnROekZ3WU1RZEhi?oc=5"
-                                             }
-                                         ]
-                  },
-                  {
-                      "id":  "c4b17b9d28ec",
-                      "title":  "依頓電子(603328.SH)：高端PCB項目已於近日舉辦了正式動工儀式",
-                      "summary":  "",
-                      "url":  "https://news.google.com/rss/articles/CBMia0FVX3lxTE01T0Y4bGRaV2ZjX0FzdEoxRWR3akJVX2NQOF91U1B2U0cyVUdyb0ltRl83RmhIWE1pVDVqaWZSbGFCSHVBUmRIQkR0WUpJNkxEQ2ZFY2ZhUkJyWXRiTFBSYkliVGp1T1h6clg0?oc=5",
-                      "publisher":  "TradingView",
-                      "feedId":  "gnews_hk_breaking",
-                      "feedName":  "香港地產與賣地即時快訊（近 7 天）",
-                      "category":  "projects",
-                      "angle":  "project",
-                      "region":  "HK",
-                      "isKey":  false,
-                      "publishedAt":  "2026-12-28T10:36:41Z",
-                      "publishedLocal":  "2026-12-28 18:36",
-                      "geberitInsight":  "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
-                      "developers":  [
-
-                                     ],
-                      "macauEntities":  [
-
-                                        ],
-                      "brands":  [
-
-                                 ],
-                      "entities":  [
-
-                                   ],
-                      "relatedSources":  [
-                                             {
-                                                 "publisher":  "TradingView",
-                                                 "url":  "https://news.google.com/rss/articles/CBMia0FVX3lxTE01T0Y4bGRaV2ZjX0FzdEoxRWR3akJVX2NQOF91U1B2U0cyVUdyb0ltRl83RmhIWE1pVDVqaWZSbGFCSHVBUmRIQkR0WUpJNkxEQ2ZFY2ZhUkJyWXRiTFBSYkliVGp1T1h6clg0?oc=5"
                                              }
                                          ]
                   },
@@ -865,40 +763,6 @@
                                              {
                                                  "publisher":  "ANI News",
                                                  "url":  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeTl5bWFKaExvMUxNdFUtSUQyd2cyN2xQaTF1WkV4U0sxeEN1ZUt3ZnMzRUFRVnJaN1drV25CZmZzY0pvLTQ3c05kYnFHTjk1a1VVZXdHUVhvOFh1bHR2YS1KUXpkUmtqb245Vjc2dFkxekU3YXJOM3c4LV9ieS05M0I5V1JyVW03SXpBMWRSYmFQZ2dHSmF4QXMzV0loRnFxYTBqWXcwcmwxVm1rZTN5VXRzQXB5cmYxZkFBZjNFM1huZTlPWGtSZDJXVGgxTU0tWW1TcjM0UDBKODRVSjlPMkUtTGpOZ3h5RXc?oc=5"
-                                             }
-                                         ]
-                  },
-                  {
-                      "id":  "bd6f4cce9e71",
-                      "title":  "SpaceX Colossus 3 土地許可獲批 據報擬以電池應對電網斷供",
-                      "summary":  "",
-                      "url":  "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HLWFUYzAtc1BLcnJDMEJUZVBhZ0ZhVHdfWDRtTFlTN3BmajN0UDhzM2tmTVgwbDV6Zzh5YjZhZUhLUlpidzVGei10SjlSaldFMExRWUNEanRsRWFUR01RMFEyd2NuU3JIVVd5THV5LXZqTFBjWk9EVHFjNkg?oc=5",
-                      "publisher":  "unwire.pro",
-                      "feedId":  "gnews_hk_breaking",
-                      "feedName":  "香港地產與賣地即時快訊（近 7 天）",
-                      "category":  "projects",
-                      "angle":  "project",
-                      "region":  "HK",
-                      "isKey":  false,
-                      "publishedAt":  "2026-12-27T23:13:00Z",
-                      "publishedLocal":  "2026-12-28 07:13",
-                      "geberitInsight":  "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
-                      "developers":  [
-
-                                     ],
-                      "macauEntities":  [
-
-                                        ],
-                      "brands":  [
-
-                                 ],
-                      "entities":  [
-
-                                   ],
-                      "relatedSources":  [
-                                             {
-                                                 "publisher":  "unwire.pro",
-                                                 "url":  "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HLWFUYzAtc1BLcnJDMEJUZVBhZ0ZhVHdfWDRtTFlTN3BmajN0UDhzM2tmTVgwbDV6Zzh5YjZhZUhLUlpidzVGei10SjlSaldFMExRWUNEanRsRWFUR01RMFEyd2NuU3JIVVd5THV5LXZqTFBjWk9EVHFjNkg?oc=5"
                                              }
                                          ]
                   },
@@ -971,108 +835,6 @@
                                              {
                                                  "publisher":  "hk",
                                                  "url":  "https://hk.news.yahoo.com/%E9%A6%96%E5%B9%85%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D%E7%94%A8%E5%9C%B0%E6%8B%9B%E6%A8%99-%E8%AD%B0%E5%93%A1%E6%8C%87%E7%99%BC%E5%B1%95%E5%95%86%E6%8A%95%E5%85%A5%E5%A4%A7%E6%88%96%E8%87%B4%E5%AE%BF%E4%BD%8D%E7%A7%9F%E9%87%91%E5%8D%87-011036310.html"
-                                             }
-                                         ]
-                  },
-                  {
-                      "id":  "b52bee7a94df",
-                      "title":  "廣州中旅逐浪暨體育公園項目花都動工 總規劃約150畝",
-                      "summary":  "",
-                      "url":  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42SjUzOXVXcXlXZHJHLW54LUtWcU1VMGdoRDAwTkRhWVZVSFNjZXNaVW5NYng2cjhTbldRWnVkSWhyRnZyOTZWaE03ODRQVklRYXFpMElRZHM0amR3ZmJnM3VlNzM?oc=5",
-                      "publisher":  "觀點網",
-                      "feedId":  "gnews_hk_breaking",
-                      "feedName":  "香港地產與賣地即時快訊（近 7 天）",
-                      "category":  "projects",
-                      "angle":  "project",
-                      "region":  "HK",
-                      "isKey":  false,
-                      "publishedAt":  "2026-12-26T10:44:50Z",
-                      "publishedLocal":  "2026-12-26 18:44",
-                      "geberitInsight":  "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
-                      "developers":  [
-
-                                     ],
-                      "macauEntities":  [
-
-                                        ],
-                      "brands":  [
-
-                                 ],
-                      "entities":  [
-
-                                   ],
-                      "relatedSources":  [
-                                             {
-                                                 "publisher":  "觀點網",
-                                                 "url":  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42SjUzOXVXcXlXZHJHLW54LUtWcU1VMGdoRDAwTkRhWVZVSFNjZXNaVW5NYng2cjhTbldRWnVkSWhyRnZyOTZWaE03ODRQVklRYXFpMElRZHM0amR3ZmJnM3VlNzM?oc=5"
-                                             }
-                                         ]
-                  },
-                  {
-                      "id":  "e977dd7958be",
-                      "title":  "深圳羅湖口岸改造1月動工 聯檢樓翻新招標估價9884 萬元人民幣",
-                      "summary":  "",
-                      "url":  "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNTURVOEdHUlJ6aHAzMDhURjZ2TkVXRWUwRlBNbUVCdjVBb0ZSUTVJQ0xoUXNZWHo2MGV6OE1YUkVCTzFHTmx6UzZ2RlFnbmJUT0oxcFBWdEpVaGNrMl9fWm5adUZHUXFNTkhOTkE1QWxvcUNkck9ZQmI2LVJDTGhwTFVRNXczcUdESmNRd1IzX2dYSmdaWklQQVJuVXNWeDFlMHlsZUt3VmQ4Y1NuamtEbVpPbkNjYkpFWXUzNHVXb1VTdWZSQndNcEhGYTFVX0tvSUZ5ak10eDNJTzRvVUJkV1NOTVhiTDBLZjhETlh3dnpKTmU1MUZWSzB1VGtoREdZSnh2S3p0MEhRT0taeEN2R3BRR2ItUXlIVmRQZGhlS2VRbFoydXpfOXBad0dYR2hMLWxHQ3ZDNjNsMTQ5cnBoMGRKZmNYUzROVHpqYjY0QW5CZ3BCRG5WczdUV18zY1FfN2hPaFhNbUhTQQ?oc=5",
-                      "publisher":  "巴士的報",
-                      "feedId":  "gnews_hk_breaking",
-                      "feedName":  "香港地產與賣地即時快訊（近 7 天）",
-                      "category":  "projects",
-                      "angle":  "project",
-                      "region":  "HK",
-                      "isKey":  true,
-                      "publishedAt":  "2026-12-26T02:12:51Z",
-                      "publishedLocal":  "2026-12-26 10:12",
-                      "geberitInsight":  "工程視角：土地或工程進入招標／補地價階段，建議提早鎖定中標發展商及建築師事務所，推進 Geberit 隱藏式水箱及排水系統 Spec-in。",
-                      "developers":  [
-
-                                     ],
-                      "macauEntities":  [
-
-                                        ],
-                      "brands":  [
-
-                                 ],
-                      "entities":  [
-
-                                   ],
-                      "relatedSources":  [
-                                             {
-                                                 "publisher":  "巴士的報",
-                                                 "url":  "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNTURVOEdHUlJ6aHAzMDhURjZ2TkVXRWUwRlBNbUVCdjVBb0ZSUTVJQ0xoUXNZWHo2MGV6OE1YUkVCTzFHTmx6UzZ2RlFnbmJUT0oxcFBWdEpVaGNrMl9fWm5adUZHUXFNTkhOTkE1QWxvcUNkck9ZQmI2LVJDTGhwTFVRNXczcUdESmNRd1IzX2dYSmdaWklQQVJuVXNWeDFlMHlsZUt3VmQ4Y1NuamtEbVpPbkNjYkpFWXUzNHVXb1VTdWZSQndNcEhGYTFVX0tvSUZ5ak10eDNJTzRvVUJkV1NOTVhiTDBLZjhETlh3dnpKTmU1MUZWSzB1VGtoREdZSnh2S3p0MEhRT0taeEN2R3BRR2ItUXlIVmRQZGhlS2VRbFoydXpfOXBad0dYR2hMLWxHQ3ZDNjNsMTQ5cnBoMGRKZmNYUzROVHpqYjY0QW5CZ3BCRG5WczdUV18zY1FfN2hPaFhNbUhTQQ?oc=5"
-                                             }
-                                         ]
-                  },
-                  {
-                      "id":  "63129f487333",
-                      "title":  "【廣州新地標】南沙商文旅綜合體動工168米摩天輪內地最高、61米潛水館全球最深- 焦點新聞- 港人講地",
-                      "summary":  "【廣州新地標】南沙商文旅綜合體動工168米摩天輪內地最高、61米潛水館全球最深- 焦點新聞- 港人講地 LOOOP MEDIA LIMITED",
-                      "url":  "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQZ0NpUFpQZTFIRTNLWWRGTkFqRk9fbi1vQkR4TDEtOXRUTzlicUE0UVpHMmNPVGFCSEtIWU5GZnhUS1VlR0ZCT3V2dk9oYlVSVWdId3p0eVIwSmNTaUFMano5cVFBQ25MVk9BWlI0dkpWbHFyMTZzU1M3NkRXa21IdEpsWUxmd3hsMXROdzdVX0xUNjhJR1VrTmszS2Q1U0l0bUYwMFRhSS12a0Y1VjZlMXMyUnZ3djI5cHJsWThZdnh1d005U1FHbUhROVdmZDE1OEkxOWg1UDJZVDRnT1F6d2UtU0ZNSUc2UjV1aUVjQzZrWFVSVWp4MTdQN3gxX0FpUjVJNkoydDFrcnlucUhHRjR6b25xTWRDRnZfaFZnSlVQUk1TbjREMnUxYzdrRVNCa1ZqOHFnaWJDNDFlYkdtc0tqLUZXOFFOR1JVRGRzaVV1dkNJdUFmMlhsZW1qWHpMU001OHVnaGNONjRkaGhPb1VKTWw0YXkyQWxDWkdlVEhJMXJjU2tVWFBXQmFpQmJvOU1oRUFGbkxmODNmWUhDRl9JZVlVaW9fYWY0UXJsQlJvOFFQZ3JfMl9EeEJ3M3RoX3Fkd0I1SkVhZ0VQNzl4d3RMNi1SWUpuSFp1R04zREM4UnRGY1dHa0hKNG5nUGtMMkNodjVmWQ?oc=5",
-                      "publisher":  "LOOOP MEDIA LIMITED",
-                      "feedId":  "gnews_hk_breaking",
-                      "feedName":  "香港地產與賣地即時快訊（近 7 天）",
-                      "category":  "projects",
-                      "angle":  "project",
-                      "region":  "HK",
-                      "isKey":  true,
-                      "publishedAt":  "2026-12-25T03:00:00Z",
-                      "publishedLocal":  "2026-12-25 11:00",
-                      "geberitInsight":  "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
-                      "developers":  [
-                                         "新鴻基 SHKP"
-                                     ],
-                      "macauEntities":  [
-
-                                        ],
-                      "brands":  [
-
-                                 ],
-                      "entities":  [
-                                       "新鴻基 SHKP"
-                                   ],
-                      "relatedSources":  [
-                                             {
-                                                 "publisher":  "LOOOP MEDIA LIMITED",
-                                                 "url":  "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQZ0NpUFpQZTFIRTNLWWRGTkFqRk9fbi1vQkR4TDEtOXRUTzlicUE0UVpHMmNPVGFCSEtIWU5GZnhUS1VlR0ZCT3V2dk9oYlVSVWdId3p0eVIwSmNTaUFMano5cVFBQ25MVk9BWlI0dkpWbHFyMTZzU1M3NkRXa21IdEpsWUxmd3hsMXROdzdVX0xUNjhJR1VrTmszS2Q1U0l0bUYwMFRhSS12a0Y1VjZlMXMyUnZ3djI5cHJsWThZdnh1d005U1FHbUhROVdmZDE1OEkxOWg1UDJZVDRnT1F6d2UtU0ZNSUc2UjV1aUVjQzZrWFVSVWp4MTdQN3gxX0FpUjVJNkoydDFrcnlucUhHRjR6b25xTWRDRnZfaFZnSlVQUk1TbjREMnUxYzdrRVNCa1ZqOHFnaWJDNDFlYkdtc0tqLUZXOFFOR1JVRGRzaVV1dkNJdUFmMlhsZW1qWHpMU001OHVnaGNONjRkaGhPb1VKTWw0YXkyQWxDWkdlVEhJMXJjU2tVWFBXQmFpQmJvOU1oRUFGbkxmODNmWUhDRl9JZVlVaW9fYWY0UXJsQlJvOFFQZ3JfMl9EeEJ3M3RoX3Fkd0I1SkVhZ0VQNzl4d3RMNi1SWUpuSFp1R04zREM4UnRGY1dHa0hKNG5nUGtMMkNodjVmWQ?oc=5"
                                              }
                                          ]
                   },
@@ -1509,40 +1271,6 @@
                                          ]
                   },
                   {
-                      "id":  "c7d1b4aefa94",
-                      "title":  "圍標攻防戰⑥/內地善用科技反腐屢建功 香港可借鑒 AI查圍標 專家倡建招標數據平台",
-                      "summary":  "AI系統比對26間入標公司數據後發出「專家不公」及「圍標串標」預警。約2.1萬幢30年以上私人樓宇各自招標。有立法會議員支持運用AI作為「風險篩查及預警輔助工具」。但須先建立標準化及集中的招標數據平台。內地透過集中統一的電子招標平台。市建局透過「招標妥」電子招標平台及預審名單。政府應優先建立統一電子招標平台。",
-                      "url":  "https://www.wenweipo.com/epaper/view/newsDetail/2135444243957813248.html",
-                      "publisher":  "香港文匯網",
-                      "feedId":  "hk_bd_ura_plans",
-                      "feedName":  "屋宇署批圖、市建局與北部都會區項目",
-                      "category":  "projects",
-                      "angle":  "project",
-                      "region":  "HK",
-                      "isKey":  true,
-                      "publishedAt":  "2026-12-22T16:01:00Z",
-                      "publishedLocal":  "2026-12-23 00:01",
-                      "geberitInsight":  "工程視角：土地或工程進入招標／補地價階段，建議提早鎖定中標發展商及建築師事務所，推進 Geberit 隱藏式水箱及排水系統 Spec-in。",
-                      "developers":  [
-                                         "市建局 URA"
-                                     ],
-                      "macauEntities":  [
-
-                                        ],
-                      "brands":  [
-
-                                 ],
-                      "entities":  [
-                                       "市建局 URA"
-                                   ],
-                      "relatedSources":  [
-                                             {
-                                                 "publisher":  "香港文匯網",
-                                                 "url":  "https://www.wenweipo.com/epaper/view/newsDetail/2135444243957813248.html"
-                                             }
-                                         ]
-                  },
-                  {
                       "id":  "746d7b662964",
                       "title":  "本港賣地收入創4年新高 分析料加息陰霾不利明年地價表現",
                       "summary":  "連同長實日前以逾32億元投得的沙田石門住宅地，政府2026年賣地收入逾156億元，按年升8成，創4年新高。當中包括洪水橋片區項目，以及另外6幅住宅用地。今年地價最高是10月初由嘉里投得的何文田佛光街地皮，作價逾43億元。",
@@ -1611,40 +1339,6 @@
                                          ]
                   },
                   {
-                      "id":  "98fd93a9aebc",
-                      "title":  "東民大廈連接B1地段行人天橋工程招標",
-                      "summary":  "",
-                      "url":  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVEcxMDBENVpsVHA0VUctaUljWlFaS2UwTzNnbS1wTllLUlY3eE5OQy04VDZraGlVRHRxVmUzakExT0dQTkNZTHoxS2lSRmdkeTRLZ3h2MEh1Mnpib0FTYU5mZ0J5dE9YcUl1dXBRa3V4Z3RwU3U4OW9ISEFsVmVpVjhIbllhSFptbFQ5VjJuR3NTTUlpbk5Ia0tkQ1dGdmo5?oc=5",
-                      "publisher":  "TDM",
-                      "feedId":  "gnews_macau_breaking",
-                      "feedName":  "澳門工程與博企即時快訊（近 14 天）",
-                      "category":  "projects",
-                      "angle":  "project",
-                      "region":  "MO",
-                      "isKey":  true,
-                      "publishedAt":  "2026-12-19T14:58:16Z",
-                      "publishedLocal":  "2026-12-19 22:58",
-                      "geberitInsight":  "工程視角：澳門公建或博企翻新／擴建工程，建議核對澳門承建商與業主顧問名單，爭取潔具及靜音排水入標。",
-                      "developers":  [
-
-                                     ],
-                      "macauEntities":  [
-
-                                        ],
-                      "brands":  [
-
-                                 ],
-                      "entities":  [
-
-                                   ],
-                      "relatedSources":  [
-                                             {
-                                                 "publisher":  "TDM",
-                                                 "url":  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVEcxMDBENVpsVHA0VUctaUljWlFaS2UwTzNnbS1wTllLUlY3eE5OQy04VDZraGlVRHRxVmUzakExT0dQTkNZTHoxS2lSRmdkeTRLZ3h2MEh1Mnpib0FTYU5mZ0J5dE9YcUl1dXBRa3V4Z3RwU3U4OW9ISEFsVmVpVjhIbllhSFptbFQ5VjJuR3NTTUlpbk5Ia0tkQ1dGdmo5?oc=5"
-                                             }
-                                         ]
-                  },
-                  {
                       "id":  "aaf3ddd0dbc0",
                       "title":  "Built for Hospitality: GROHE PVD Finishes Combine Durability and Design",
                       "summary":  "",
@@ -1709,108 +1403,6 @@
                                              {
                                                  "publisher":  "TDM",
                                                  "url":  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VbVN5aktveXU2czluSzFnc3UtMkVfQV8zR09xdURPZ0N4d3o2anNJb1d2el9hMVlCWkM5Y1VnZTNzeUdHclB3UkR3ZXhYUDh3RS04bFJkenRHcWdmUGhv?oc=5"
-                                             }
-                                         ]
-                  },
-                  {
-                      "id":  "66c5e79ee4cd",
-                      "title":  "友誼橋大馬路將擴8線 料明年次季動工",
-                      "summary":  "",
-                      "url":  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWi0xOFB6SnNZejl3RnU2a3ZtWXJxYWVjSm9GTFZiQ2VKZW5xRmVsOGl5eE9aSDB1UzFRM04xVEgxMnR3VVhMX1RFR3Q2Sl9rSTBqN2pFeUo2NVlIbFZiektxSjhiQ08xUkdTa2hJVU1sQ0w0VjRycmRQVkJaMk0xTzBpd0JkWDlXM0lUa2lCUXdqdDQ?oc=5",
-                      "publisher":  "TDM",
-                      "feedId":  "gnews_macau_breaking",
-                      "feedName":  "澳門工程與博企即時快訊（近 14 天）",
-                      "category":  "projects",
-                      "angle":  "project",
-                      "region":  "MO",
-                      "isKey":  false,
-                      "publishedAt":  "2026-12-17T08:51:03Z",
-                      "publishedLocal":  "2026-12-17 16:51",
-                      "geberitInsight":  "工程視角：澳門公建或博企翻新／擴建工程，建議核對澳門承建商與業主顧問名單，爭取潔具及靜音排水入標。",
-                      "developers":  [
-
-                                     ],
-                      "macauEntities":  [
-
-                                        ],
-                      "brands":  [
-
-                                 ],
-                      "entities":  [
-
-                                   ],
-                      "relatedSources":  [
-                                             {
-                                                 "publisher":  "TDM",
-                                                 "url":  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWi0xOFB6SnNZejl3RnU2a3ZtWXJxYWVjSm9GTFZiQ2VKZW5xRmVsOGl5eE9aSDB1UzFRM04xVEgxMnR3VVhMX1RFR3Q2Sl9rSTBqN2pFeUo2NVlIbFZiektxSjhiQ08xUkdTa2hJVU1sQ0w0VjRycmRQVkJaMk0xTzBpd0JkWDlXM0lUa2lCUXdqdDQ?oc=5"
-                                             }
-                                         ]
-                  },
-                  {
-                      "id":  "97d96c31a914",
-                      "title":  "輕軌東線延長線盾構隧道工程監察招標",
-                      "summary":  "",
-                      "url":  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaTVlNXcyQmR6RFUyNjROZU5QOGFFZEZWT1V0clJSTDdYSWduQ1pfWjY2Z0RtN3FOU3dIYjFFZnFySnRJMnFqM0NibWgwTXRqUlhlZEZFSnV6RzVMY2lvbUZ2UzJFa3VNdnpWUldVSEpHMzNIc04zbHB0RnJYUmtyVEUwbUtYQWQtR3dSNTNOQjdNNTFieXhRdXlJYzY5X1M1MnNj?oc=5",
-                      "publisher":  "TDM",
-                      "feedId":  "gnews_macau_breaking",
-                      "feedName":  "澳門工程與博企即時快訊（近 14 天）",
-                      "category":  "projects",
-                      "angle":  "project",
-                      "region":  "MO",
-                      "isKey":  true,
-                      "publishedAt":  "2026-12-17T08:00:00Z",
-                      "publishedLocal":  "2026-12-17 16:00",
-                      "geberitInsight":  "工程視角：澳門公建或博企翻新／擴建工程，建議核對澳門承建商與業主顧問名單，爭取潔具及靜音排水入標。",
-                      "developers":  [
-
-                                     ],
-                      "macauEntities":  [
-
-                                        ],
-                      "brands":  [
-
-                                 ],
-                      "entities":  [
-
-                                   ],
-                      "relatedSources":  [
-                                             {
-                                                 "publisher":  "TDM",
-                                                 "url":  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaTVlNXcyQmR6RFUyNjROZU5QOGFFZEZWT1V0clJSTDdYSWduQ1pfWjY2Z0RtN3FOU3dIYjFFZnFySnRJMnFqM0NibWgwTXRqUlhlZEZFSnV6RzVMY2lvbUZ2UzJFa3VNdnpWUldVSEpHMzNIc04zbHB0RnJYUmtyVEUwbUtYQWQtR3dSNTNOQjdNNTFieXhRdXlJYzY5X1M1MnNj?oc=5"
-                                             }
-                                         ]
-                  },
-                  {
-                      "id":  "4641ca7b4202",
-                      "title":  "新聞稿 - “輕軌東線延長線ES1站至市民公園站盾構隧道設計連建造工程-監察”公開招標",
-                      "summary":  "“輕軌東線延長線ES1站至市民公園站盾構隧道設計連建造工程-監察”公開招標 公共建設局今（17）日對",
-                      "url":  "https://www.dsop.gov.mo/news/news/3833",
-                      "publisher":  "澳門公共建設局 (DSOP) 工程",
-                      "feedId":  "macau_dsop_news",
-                      "feedName":  "澳門公共建設局 (DSOP) 工程",
-                      "category":  "projects",
-                      "angle":  "project",
-                      "region":  "MO",
-                      "isKey":  true,
-                      "publishedAt":  "2026-12-17T01:52:36Z",
-                      "publishedLocal":  "2026-12-17 09:52",
-                      "geberitInsight":  "工程視角：澳門公建或博企翻新／擴建工程，建議核對澳門承建商與業主顧問名單，爭取潔具及靜音排水入標。",
-                      "developers":  [
-
-                                     ],
-                      "macauEntities":  [
-                                            "澳門公建局 DSOP"
-                                        ],
-                      "brands":  [
-
-                                 ],
-                      "entities":  [
-                                       "澳門公建局 DSOP"
-                                   ],
-                      "relatedSources":  [
-                                             {
-                                                 "publisher":  "澳門公共建設局 (DSOP) 工程",
-                                                 "url":  "https://www.dsop.gov.mo/news/news/3833"
                                              }
                                          ]
                   },

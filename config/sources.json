@@ -236,7 +236,7 @@
       "newsbreak", "quiver quantitative", "懂球帝", "u travel", "inquirer.net",
       "vocus.cc", "cdn.cloud.", "tiktok", "instagram", "youtube", "pinterest",
       "reddit", "yahoo sports", "espn", "facebook", "mobile01", "carousell", "msn.com/en-us/sports",
-      "1000logos", "architonic", "consumeraffairs"
+      "1000logos", "architonic", "consumeraffairs", "tradingview", "unwire.pro"
     ],
     "globalExcludePatterns": [
       "股價", "目標價", "大行", "評級", "熊貓債", "發債", "配股", "派息", "中期業績", "全年業績", "虧損", "蝕讓", "劈價", "二手成交", "二手居屋", "未補地價", "中層戶", "高層戶", "低層戶", "呎租", "租金回報",
@@ -245,6 +245,7 @@
       "工傷", "致命", "黑工", "活埋", "斜坡倒塌", "違例斜坡", "斜坡", "黑雨", "天文台", "交通意外", "改道資訊", "單向行車", "交通改道",
       "馬桶細菌", "只需一粒", "清潔劑", "中古屋", "房仲", "全新未拆",
       "委任", "諮詢委員會", "專利代理", "低空經濟", "非傳統航空器", "保持地方整潔", "郵輪碼頭", "集體運輸",
+      ".SH", ".SZ", "PCB", "半導體", "晶片", "鋰電池", "光伏", "SpaceX", "Colossus", "摩天輪", "盾構隧道", "行人天橋", "擴8線", "圍標攻防戰",
       "share price", "earnings", "dividend", "analyst", "target price", "market cap",
       "Wolff", "Mercedes", "Formula 1", "F1 ", "lottery", "Sports Toto", "Toto band",
       "helmet", "helmets", "riding gear", "motoverse", "motorcycle",
@@ -252,6 +253,19 @@
       "Sobre La Roca", "José Roca", "Casa Roca", "RocaJunyent", "Toys for Tots", "Roca City", "Alcalá",
       "tableware", "dinnerware", "porcelain mug", "cutlery", "Soha Ali Khan", "celebrity",
       "#favmovieclip", "Forbes Travel Guide", "sustainability indices", "CUHK", "404", "Page Not Found", "Access Denied"
+    ],
+    "nonHkMacauRegions": [
+      "廣州", "深圳", "南沙", "花都", "羅湖", "前海", "上海", "北京", "珠海", "佛山", "東莞", "中山", "惠州", "江門",
+      "成都", "重慶", "杭州", "蘇州", "南京", "武漢", "西安", "長沙", "天津", "廈門", "青島", "寧波", "合肥", "無錫",
+      "台灣", "台北", "高雄", "台中", "新加坡", "馬來西亞", "日本", "美國", "英國", "澳洲", "歐洲", "人民幣"
+    ],
+    "hkMacauAnchors": [
+      "香港", "本港", "港樓", "港島", "九龍", "新界", "北部都會區", "北都", "啟德", "西九", "中環", "金鐘", "灣仔", "銅鑼灣", "山頂",
+      "鰂魚涌", "北角", "太古", "黃竹坑", "鴨脷洲", "尖沙咀", "旺角", "長沙灣", "何文田", "土瓜灣", "紅磡", "觀塘", "油塘", "安達臣",
+      "將軍澳", "日出康城", "沙田", "石門", "小瀝源", "馬鞍山", "大埔", "粉嶺", "古洞", "新田", "元朗", "洪水橋", "屯門", "荃灣", "青衣", "東涌",
+      "地政總署", "屋宇署", "城規會", "市建局", "港鐵", "房委會", "房協", "簡約公屋", "賣地表", "官地",
+      "新鴻基", "新地", "恒基", "恒地", "長實", "新世界", "信和", "信置", "會德豐", "太古地產", "嘉里", "華懋", "麗新", "鷹君", "希慎", "南豐",
+      "澳門", "Macau", "Macao", "氹仔", "路環", "路氹", "新城A區", "A區", "澳門東區", "公共建設局", "公建局", "DSOP", "銀河", "金沙", "新濠", "永利", "美高梅", "澳娛"
     ],
     "projectMustMatchTitle": [
       "賣地", "地皮", "投地", "截標", "批地", "補地價", "建築圖則", "批圖", "批出圖則", "強拍", "重建", "市建局",
