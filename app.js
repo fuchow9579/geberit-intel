@@ -162,6 +162,90 @@
     });
   }
 
+  function extractEventTokens(item) {
+    const text = `${item.title || ""} ${item.summary || ""}`;
+    const tokens = new Set();
+    // Numeric amounts/addresses/units (e.g. 112萬, 163號, 26.88億, 105億, 5563宗, 1100伙, 34B區)
+    const numMatches = text.match(/\d+(?:\.\d+)?(?:萬|億|元|號|宗|伙|平方呎|呎|層|期|區|%)?/g) || [];
+    numMatches.forEach(m => { if (m.length >= 2) tokens.add(m); });
+    // Key HK/Macau districts & project keywords
+    const anchors = ["灣仔", "軒尼詩道", "土瓜灣", "榮光街", "石門", "小瀝源", "元朗南", "元朗", "洪水橋", "屯門", "柏架山", "鰂魚涌", "啟德", "北都", "北部都會區", "東區", "學生宿舍", "補地價", "二手居屋", "居屋", "賣地收入", "賣地收益", "建築圖則", "科技研發產業園", "輕軌東線", "B1地段", "E1-3"];
+    anchors.forEach(a => { if (text.includes(a)) tokens.add(a); });
+    return tokens;
+  }
+
+  function textBigrams(str) {
+    const norm = String(str || "").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+    const set = new Set();
+    for (let i = 0; i < norm.length - 1; i++) set.add(norm.slice(i, i + 2));
+    return set;
+  }
+
+  function jaccardSet(a, b) {
+    if (!a.size || !b.size) return 0;
+    let inter = 0;
+    for (const x of a) if (b.has(x)) inter++;
+    return inter / (a.size + b.size - inter);
+  }
+
+  function isLikelySameEvent(a, b) {
+    if (a.category !== b.category) return false;
+    const ta = a.publishedAt ? new Date(a.publishedAt).getTime() : 0;
+    const tb = b.publishedAt ? new Date(b.publishedAt).getTime() : 0;
+    if (ta && tb && Math.abs(ta - tb) > 5 * 86400000) return false;
+
+    const titleSim = jaccardSet(textBigrams(a.title), textBigrams(b.title));
+    if (titleSim >= 0.30) return true;
+
+    const fullSim = jaccardSet(textBigrams(`${a.title} ${a.summary}`), textBigrams(`${b.title} ${b.summary}`));
+    if (fullSim >= 0.25) return true;
+
+    // Shared distinctive numeric/money/address token + location/topic anchor
+    const tokA = extractEventTokens(a);
+    const tokB = extractEventTokens(b);
+    let sharedNum = 0, sharedAnchor = 0;
+    for (const t of tokA) {
+      if (tokB.has(t)) {
+        if (/^\d/.test(t)) sharedNum++;
+        else sharedAnchor++;
+      }
+    }
+    if (sharedNum >= 1 && sharedAnchor >= 2) return true;
+    if (sharedNum >= 2 && sharedAnchor >= 1) return true;
+    return false;
+  }
+
+  function dedupeItemsSmart(items) {
+    const sorted = sortByDateDesc(items);
+    const clusters = [];
+    for (const it of sorted) {
+      const target = clusters.find(c => isLikelySameEvent(c, it));
+      if (!target) {
+        clusters.push({
+          ...it,
+          entities: [...(it.entities || [])],
+          brands: [...(it.brands || [])],
+          relatedSources: [...(it.relatedSources || [{ publisher: it.publisher, url: it.url }])]
+        });
+      } else {
+        // Merge all sources (deduplicated by publisher)
+        const incomingSources = it.relatedSources || [{ publisher: it.publisher, url: it.url }];
+        for (const rs of incomingSources) {
+          if (!target.relatedSources.some(x => x.publisher === rs.publisher)) {
+            target.relatedSources.push(rs);
+          }
+        }
+        // Prefer richer summary and non-empty imageUrl
+        if ((it.summary || "").length > (target.summary || "").length) target.summary = it.summary;
+        if (!target.imageUrl && it.imageUrl) target.imageUrl = it.imageUrl;
+        for (const e of (it.entities || [])) if (!target.entities.includes(e)) target.entities.push(e);
+        for (const b of (it.brands || [])) if (!target.brands.includes(b)) target.brands.push(b);
+        if (it.isKey) target.isKey = true;
+      }
+    }
+    return sortByDateDesc(clusters);
+  }
+
   function filterByRangeAndSearch(items) {
     const q = state.search.trim().toLowerCase();
     const filtered = items.filter(it => {
@@ -175,7 +259,7 @@
       }
       return true;
     });
-    return sortByDateDesc(filtered);
+    return dedupeItemsSmart(filtered);
   }
 
   function filterBySearch(items) {
@@ -215,6 +299,15 @@
       }
       if (has(["動工"]) && has(["伙", "幢", "住宅", "商住", "大樓", "項目"])) {
         return "備註：項目已動工，留意採購及潔具／管道規格確認進度。";
+      }
+      if (has(["學生宿舍", "改建", "改裝", "共居", "工廈改", "酒店改", "商廈改"])) {
+        return "備註：涉及全幢改裝／改建項目，留意衛浴潔具及排水管道翻新需求。";
+      }
+      if (has(["醫院", "安老院", "院舍", "長者屋", "簡約公屋", "公營房屋", "體育館", "機場"])) {
+        return "備註：大型公營／醫療／院舍項目，潔具與無障礙衛浴規格需求高，建議核對顧問名單。";
+      }
+      if (has(["簡樸房", "WELS", "用水效益", "排水"])) {
+        return "備註：涉及法規或節水標準，留意產品合規及改造工程需求。";
       }
       return "";
     }

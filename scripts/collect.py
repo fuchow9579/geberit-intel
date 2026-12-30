@@ -562,28 +562,58 @@ def main():
         except Exception:
             pass
 
-    # Deduplicate similar headlines (prefer direct URL + richest summary, keep newest timestamp!)
+    # Deduplicate similar events (title OR full summary similarity OR shared numeric+district anchor within 5 days)
     raw_accepted.sort(
         key=lambda x: (
             "news.google.com" not in x["url"],
+            bool(x.get("imageUrl")),
             len(x.get("summary") or ""),
             x["publishedAt"],
         ),
         reverse=True,
     )
+    anchor_words = (
+        "灣仔", "軒尼詩道", "土瓜灣", "榮光街", "石門", "小瀝源", "元朗南", "元朗",
+        "洪水橋", "屯門", "柏架山", "鰂魚涌", "啟德", "北都", "北部都會區", "東區",
+        "學生宿舍", "補地價", "二手居屋", "居屋", "賣地收入", "賣地收益", "建築圖則",
+        "科技研發產業園", "輕軌東線", "B1地段", "E1-3",
+    )
+
+    def event_tokens(it):
+        txt = f"{it.get('title', '')} {it.get('summary', '')}"
+        nums = {m for m in re.findall(r"\d+(?:\.\d+)?(?:萬|億|元|號|宗|伙|平方呎|呎|層|期|區|%)?", txt) if len(m) >= 2}
+        ancs = {a for a in anchor_words if a in txt}
+        return nums, ancs
+
+    def is_same_event(a, b):
+        if a["category"] != b["category"]:
+            return False
+        if a["_normKey"] == b["_normKey"]:
+            return True
+        if jaccard(a["_bigrams"], b["_bigrams"]) >= 0.30:
+            return True
+        full_a = get_bigrams(re.sub(r"[^\w]", "", f"{a.get('title','')} {a.get('summary','')}".lower()))
+        full_b = get_bigrams(re.sub(r"[^\w]", "", f"{b.get('title','')} {b.get('summary','')}".lower()))
+        if jaccard(full_a, full_b) >= 0.25:
+            return True
+        na, aa = event_tokens(a)
+        nb, ab = event_tokens(b)
+        sn = len(na & nb)
+        sa = len(aa & ab)
+        return (sn >= 1 and sa >= 2) or (sn >= 2 and sa >= 1)
+
     deduped = []
     for item in raw_accepted:
         merged = False
         for ex in deduped:
-            if ex["category"] != item["category"]:
-                continue
-            sim = 1.0 if ex["_normKey"] == item["_normKey"] else jaccard(ex["_bigrams"], item["_bigrams"])
-            if sim >= 0.34:
+            if is_same_event(ex, item):
                 if not any(rs["publisher"] == item["publisher"] for rs in ex["relatedSources"]):
                     ex["relatedSources"].append({"publisher": item["publisher"], "url": item["url"]})
-                # Upgrade summary & URL if incoming item has a richer summary or direct publisher URL
+                # Upgrade summary, image & URL if incoming item has richer data
                 if len(item.get("summary") or "") > len(ex.get("summary") or ""):
                     ex["summary"] = item["summary"]
+                if not ex.get("imageUrl") and item.get("imageUrl"):
+                    ex["imageUrl"] = item["imageUrl"]
                 if "news.google.com" in ex["url"] and "news.google.com" not in item["url"]:
                     ex["url"] = item["url"]
                     ex["publisher"] = item["publisher"]
