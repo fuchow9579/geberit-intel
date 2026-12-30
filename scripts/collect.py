@@ -74,7 +74,7 @@ def unwrap_article_url(url: str) -> str:
     return url.strip()
 
 
-def fetch_url(url: str, timeout: int = 14, retries: int = 1) -> str:
+def fetch_url(url: str, timeout: int = 14, retries: int = 1, max_bytes: int = 1500000) -> str:
     last_err = None
     for attempt in range(retries + 1):
         try:
@@ -87,7 +87,7 @@ def fetch_url(url: str, timeout: int = 14, retries: int = 1) -> str:
                 },
             )
             with urllib.request.urlopen(req, timeout=timeout) as resp:
-                raw = resp.read(220000)
+                raw = resp.read(max_bytes)
                 charset = resp.headers.get_content_charset()
                 if not charset:
                     # Sniff meta charset for HK/Macau government pages (e.g. Big5/UTF-8)
@@ -213,7 +213,7 @@ def verify_and_enrich_item(item: dict, verify_urls: bool):
         return (True, item)
 
     try:
-        page_html = fetch_url(url, timeout=7, retries=0)
+        page_html = fetch_url(url, timeout=7, retries=0, max_bytes=220000)
         if re.search(r"<title>\s*(404|page not found|access denied|error)\b", page_html[:2000], re.I):
             return (False, item)
         if need_summary:
