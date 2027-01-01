@@ -1,0 +1,1452 @@
+{
+  "generatedAtUtc": "2027-01-01T01:58:59Z",
+  "generatedAtLocal": "2027-01-01 09:58",
+  "dateStamp": "2027-01-01",
+  "stats": {
+    "totalItems": 32,
+    "rejectedNoise": 408,
+    "rejectedBroken": 6,
+    "mergedCount": 33,
+    "keyCount": 28,
+    "projectsCount": 23,
+    "hkProjects": 19,
+    "macauProjects": 4,
+    "competitors": 4,
+    "distributorsCount": 2,
+    "retailCount": 3,
+    "sourcesOk": 35,
+    "sourcesTotal": 35
+  },
+  "topBriefIds": [
+    "a4daec698760",
+    "448b2c0916fa",
+    "340c5f44befd",
+    "b2365f79cae5",
+    "23e831aa3920",
+    "d459650049db",
+    "786c530680c2",
+    "7820261a85df"
+  ],
+  "sources": [
+    {
+      "id": "vsc_official_atom",
+      "name": "VSC 萬順昌官方最新推廣 (vscbphk.com)",
+      "category": "distributors",
+      "status": "ok",
+      "count": 2,
+      "elapsedMs": 342,
+      "error": ""
+    },
+    {
+      "id": "hk_gov_projects",
+      "name": "香港政府新聞公報",
+      "category": "projects",
+      "status": "ok",
+      "count": 1,
+      "elapsedMs": 929,
+      "error": ""
+    },
+    {
+      "id": "rthk_finance",
+      "name": "香港電台 RTHK",
+      "category": "projects",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 2924,
+      "error": ""
+    },
+    {
+      "id": "hk_land_tenders",
+      "name": "香港賣地、招標與地皮",
+      "category": "projects",
+      "status": "ok",
+      "count": 6,
+      "elapsedMs": 154,
+      "error": ""
+    },
+    {
+      "id": "hk_dev_redevelop",
+      "name": "香港發展商補地價、重建與動工",
+      "category": "projects",
+      "status": "ok",
+      "count": 8,
+      "elapsedMs": 217,
+      "error": ""
+    },
+    {
+      "id": "hk_bd_ura_plans",
+      "name": "屋宇署批圖、市建局與北部都會區項目",
+      "category": "projects",
+      "status": "ok",
+      "count": 2,
+      "elapsedMs": 173,
+      "error": ""
+    },
+    {
+      "id": "hk_developers_projects",
+      "name": "新鴻基、恒基、長實、新世界、信和、會德豐工程項目",
+      "category": "projects",
+      "status": "ok",
+      "count": 2,
+      "elapsedMs": 182,
+      "error": ""
+    },
+    {
+      "id": "macau_dsop_tender",
+      "name": "澳門公共建設局 (DSOP) 招標",
+      "category": "projects",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 1029,
+      "error": ""
+    },
+    {
+      "id": "macau_dsop_news",
+      "name": "澳門公共建設局 (DSOP) 工程",
+      "category": "projects",
+      "status": "ok",
+      "count": 3,
+      "elapsedMs": 516,
+      "error": ""
+    },
+    {
+      "id": "macau_hotel_works",
+      "name": "澳門博企酒店擴建與建造工程",
+      "category": "projects",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 183,
+      "error": ""
+    },
+    {
+      "id": "hk_sanitary_retail",
+      "name": "港澳衛浴、廚衛與建材零售動態",
+      "category": "retail",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 121,
+      "error": ""
+    },
+    {
+      "id": "comp_grohe",
+      "name": "GROHE 高儀（衛浴產品與項目）",
+      "category": "competitors",
+      "status": "ok",
+      "count": 1,
+      "elapsedMs": 225,
+      "error": ""
+    },
+    {
+      "id": "comp_hansgrohe",
+      "name": "hansgrohe / AXOR 漢斯格雅",
+      "category": "competitors",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 182,
+      "error": ""
+    },
+    {
+      "id": "comp_toto",
+      "name": "TOTO 衛浴（Washlet / Neorest / 潔具）",
+      "category": "competitors",
+      "status": "ok",
+      "count": 3,
+      "elapsedMs": 221,
+      "error": ""
+    },
+    {
+      "id": "comp_toto_washlet",
+      "name": "TOTO Washlet 智能座廁動態",
+      "category": "competitors",
+      "status": "ok",
+      "count": 3,
+      "elapsedMs": 195,
+      "error": ""
+    },
+    {
+      "id": "comp_kohler",
+      "name": "KOHLER 科勒（衛浴與展廳）",
+      "category": "competitors",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 206,
+      "error": ""
+    },
+    {
+      "id": "comp_roca_laufen",
+      "name": "Roca / Laufen 樂家與勞芬",
+      "category": "competitors",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 194,
+      "error": ""
+    },
+    {
+      "id": "comp_duravit_vb",
+      "name": "Duravit 杜拉維特",
+      "category": "competitors",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 146,
+      "error": ""
+    },
+    {
+      "id": "comp_vb_en",
+      "name": "Villeroy & Boch 衛浴",
+      "category": "competitors",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 156,
+      "error": ""
+    },
+    {
+      "id": "comp_zh_sanitary",
+      "name": "大中華／港澳衛浴品牌動態（中文）",
+      "category": "competitors",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 122,
+      "error": ""
+    },
+    {
+      "id": "gnews_hk_breaking",
+      "name": "香港地產與賣地即時快訊（近 7 天）",
+      "category": "projects",
+      "status": "ok",
+      "count": 2,
+      "elapsedMs": 373,
+      "error": ""
+    },
+    {
+      "id": "gnews_macau_breaking",
+      "name": "澳門工程與博企即時快訊（近 14 天）",
+      "category": "projects",
+      "status": "ok",
+      "count": 7,
+      "elapsedMs": 317,
+      "error": ""
+    },
+    {
+      "id": "gnews_comp_en",
+      "name": "國際衛浴競爭對手即時快訊（近 14 天）",
+      "category": "competitors",
+      "status": "ok",
+      "count": 9,
+      "elapsedMs": 465,
+      "error": ""
+    },
+    {
+      "id": "gnews_comp_zh",
+      "name": "大中華／港澳衛浴競品即時快訊（近 14 天）",
+      "category": "competitors",
+      "status": "ok",
+      "count": 2,
+      "elapsedMs": 255,
+      "error": ""
+    },
+    {
+      "id": "hk_student_dorm_conversion",
+      "name": "香港學生宿舍、全幢商住改建與翻新項目",
+      "category": "projects",
+      "status": "ok",
+      "count": 9,
+      "elapsedMs": 251,
+      "error": ""
+    },
+    {
+      "id": "hk_property_macro_retail",
+      "name": "香港樓市註冊量、居屋及成交趨勢（裝修需求指標）",
+      "category": "retail",
+      "status": "ok",
+      "count": 4,
+      "elapsedMs": 164,
+      "error": ""
+    },
+    {
+      "id": "hk_public_buildings",
+      "name": "香港公屋、居屋、醫院、學校及機場工程",
+      "category": "projects",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 158,
+      "error": ""
+    },
+    {
+      "id": "hk_office_industrial_elderly",
+      "name": "香港工廈改建、寫字樓翻新及安老院舍項目",
+      "category": "projects",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 156,
+      "error": ""
+    },
+    {
+      "id": "hk_regulations_wels_subdivided",
+      "name": "香港政策法規（簡樸房／WELS／屋宇署裝修排水新規）",
+      "category": "retail",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 168,
+      "error": ""
+    },
+    {
+      "id": "dist_vsc_zh",
+      "name": "分銷商 VSC 萬順昌（工程與零售）",
+      "category": "distributors",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 188,
+      "error": ""
+    },
+    {
+      "id": "dist_arnhold",
+      "name": "分銷商 Arnhold（工程與展廳）",
+      "category": "distributors",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 175,
+      "error": ""
+    },
+    {
+      "id": "dist_ebon_h2o",
+      "name": "分銷商 E. Bon 怡邦行 / H2O（衛浴與推廣）",
+      "category": "distributors",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 157,
+      "error": ""
+    },
+    {
+      "id": "dist_bsc",
+      "name": "分銷商 BSC 恆威（工程與零售）",
+      "category": "distributors",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 189,
+      "error": ""
+    },
+    {
+      "id": "gnews_dist_hk",
+      "name": "香港主要分銷商即時動態（VSC / Arnhold / E. Bon / BSC）",
+      "category": "distributors",
+      "status": "ok",
+      "count": 0,
+      "elapsedMs": 257,
+      "error": ""
+    },
+    {
+      "id": "dist_ebon_hkex_bkee",
+      "name": "怡邦行 (00599.HK) 企業公告及 BKEE 恒威網購動態",
+      "category": "distributors",
+      "status": "ok",
+      "count": 1,
+      "elapsedMs": 185,
+      "error": ""
+    }
+  ],
+  "officialPortals": [
+    {
+      "group": "香港工程與招標官方入口",
+      "name": "地政總署 — 賣地計劃及結果",
+      "url": "https://www.landsd.gov.hk/tc/land-sales/index.html"
+    },
+    {
+      "group": "香港工程與招標官方入口",
+      "name": "屋宇署 — 每月批出建築圖則摘要",
+      "url": "https://www.bd.gov.hk/tc/resources/statistics-and-registers/monthly-digests/index.html"
+    },
+    {
+      "group": "香港工程與招標官方入口",
+      "name": "城市規劃委員會 — 最新規劃申請",
+      "url": "https://www.tpb.gov.hk/tc/"
+    },
+    {
+      "group": "香港工程與招標官方入口",
+      "name": "市區重建局 (URA) — 項目招標",
+      "url": "https://www.ura.org.hk/tc"
+    },
+    {
+      "group": "香港工程與招標官方入口",
+      "name": "水務署 WELS — 用水效益標籤查詢",
+      "url": "https://www.wsd.gov.hk/tc/plumbing-engineering/water-efficiency-labelling-scheme/index.html"
+    },
+    {
+      "group": "澳門工程與規劃官方入口",
+      "name": "澳門公共建設局 (DSOP) — 公開招標",
+      "url": "https://www.dsop.gov.mo/tender/"
+    },
+    {
+      "group": "澳門工程與規劃官方入口",
+      "name": "澳門土地工務局 (DSSCU) — 規劃條件圖",
+      "url": "https://www.dsscu.gov.mo/zh_HANT/home/index"
+    },
+    {
+      "group": "競爭對手官方 Newsroom",
+      "name": "GROHE Official Newsroom",
+      "url": "https://www.grohe.com/en/corporate/press/newsroom.html"
+    },
+    {
+      "group": "競爭對手官方 Newsroom",
+      "name": "hansgrohe Group Press",
+      "url": "https://www.hansgrohe-group.com/en/about-us/press/press-releases"
+    },
+    {
+      "group": "競爭對手官方 Newsroom",
+      "name": "TOTO Global News",
+      "url": "https://www.toto.com/en/news/"
+    },
+    {
+      "group": "競爭對手官方 Newsroom",
+      "name": "KOHLER Press Room",
+      "url": "https://www.kohler.com/en/about-kohler/news"
+    },
+    {
+      "group": "競爭對手官方 Newsroom",
+      "name": "Duravit Press Releases",
+      "url": "https://www.duravit.com/press_releases"
+    },
+    {
+      "group": "競爭對手官方 Newsroom",
+      "name": "Roca Group News",
+      "url": "https://rocagroup.com/news/"
+    },
+    {
+      "group": "競爭對手官方 Newsroom",
+      "name": "Villeroy & Boch Newsroom",
+      "url": "https://www.villeroyboch-group.com/en/press/newsroom.html"
+    }
+  ],
+  "items": [
+    {
+      "id": "a4daec698760",
+      "title": "新聞稿 - 鏡湖馬路環保加Fun站建造工程公開開標",
+      "summary": "鏡湖馬路環保加Fun站建造工程公開開標 鏡湖馬路環保加Fun站建造工程公開招標今（18）日於公共建設局進行公開開標，共收到27份標書。 經開標程序後，所收到的27份標書中，1份不被接納，1份有條件被接納，需在指定日期內補交文件；其餘標書均被接納。工程造價介乎1千2百多萬澳門元至1千7百多萬澳門元，工期由399工作天至400工作天。 本項目位於鄰近鏡湖馬路之土地（昔日門牌鏡湖馬路67號），地段面積約76平方米，計劃興建一幢5層高建築物，用作設置環保加Fun站，當中設有24小時回收區、資源回收區、資源共享區、環保...",
+      "url": "https://www.dsop.gov.mo/news/news/3836",
+      "publisher": "澳門公共建設局 (DSOP) 工程",
+      "feedId": "macau_dsop_news",
+      "feedName": "澳門公共建設局 (DSOP) 工程",
+      "category": "projects",
+      "angle": "project",
+      "region": "MO",
+      "isKey": true,
+      "publishedAt": "2027-01-01T01:58:42Z",
+      "publishedLocal": "2027-01-01 09:58",
+      "geberitInsight": "工程視角：澳門公建或博企翻新／擴建工程，建議核對澳門承建商與業主顧問名單，爭取潔具及靜音排水入標。",
+      "developers": [],
+      "macauEntities": [
+        "澳門公建局 DSOP"
+      ],
+      "brands": [],
+      "entities": [
+        "澳門公建局 DSOP"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "澳門公共建設局 (DSOP) 工程",
+          "url": "https://www.dsop.gov.mo/news/news/3836"
+        },
+        {
+          "publisher": "TDM",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc1ZWOTI5clRtYW43eUw2MlZfcWlBVVlVMlNiVkZQejQ0Y1NRWnZSb0prMlZqcTNpV0lEdGtJS2JzRUQxa2VKcUx3TFl1bkx1TWxvUUpKM3FldEc0UXVMTy1Ob1lGaW1EaXRtcllWa0MzWmd6TnIyUzBEZm9tNS1seDI4S0RCbmVQaFZ4Z3RnZ21XUQ?oc=5"
+        },
+        {
+          "publisher": "澳門特別行政區政府入口網站",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvNjBLWmY3VGtxWGg5Y0k2QXJfSnlNWnhUeHFsYmhuVWViYUZGRG5PNWlXOVBCY2xhWkJSc0VUNDVlQXpJMnlobWE3bEZqd0tSVHc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "448b2c0916fa",
+      "title": "新聞稿 - 澳門東區-2教育用地B1地段上蓋工程 - 第三區公開招標",
+      "summary": "澳門東區-2教育用地B1地段上蓋工程 - 第三區公開招標 特區政府持續完善新城A區的公共設施，公共建設局今（28）日對澳門東區-2教育用地B1地段上蓋工程 - 第三區進行公開招標，有興趣競投者可到公共建設局網頁瀏覽有關內容及購買標書文件。 上述工程於2027年1月28日公開開標，工程招標不設底價，最長施工期為450工作天。有興趣的競投者可於項目招標期間到公共建設局網頁瀏覽有關內容及購買標書文件，亦可於辦公時間內到羅理基博士大馬路南光大廈9樓公共建設局購買。",
+      "url": "https://www.dsop.gov.mo/news/news/3866",
+      "publisher": "澳門公共建設局 (DSOP) 工程",
+      "feedId": "macau_dsop_news",
+      "feedName": "澳門公共建設局 (DSOP) 工程",
+      "category": "projects",
+      "angle": "project",
+      "region": "MO",
+      "isKey": true,
+      "publishedAt": "2027-01-01T01:58:42Z",
+      "publishedLocal": "2027-01-01 09:58",
+      "geberitInsight": "工程視角：澳門公建或博企翻新／擴建工程，建議核對澳門承建商與業主顧問名單，爭取潔具及靜音排水入標。",
+      "developers": [],
+      "macauEntities": [
+        "澳門公建局 DSOP"
+      ],
+      "brands": [],
+      "entities": [
+        "澳門公建局 DSOP"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "澳門公共建設局 (DSOP) 工程",
+          "url": "https://www.dsop.gov.mo/news/news/3866"
+        },
+        {
+          "publisher": "濠江日報",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WRmRCcjNza3JaUzNWQk5qYnZ4Mjk0cnZWYjQxWlVBTnVtTjlHVEVLbUtLMG8xUTRDSmFMYmxWbTAzXy1jamdyME8zMkJXOHF4TGdXU3RwcTBUUTY3MDJfbw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "340c5f44befd",
+      "title": "新聞稿 - 澳門科技研發產業園 – E1區第一期 – E1-3地段大樓基礎及地庫建造工程公開開標",
+      "summary": "澳門科技研發產業園 – E1區第一期 – E1-3地段大樓基礎及地庫建造工程公開開標",
+      "url": "https://www.dsop.gov.mo/news/news/3871",
+      "publisher": "澳門公共建設局 (DSOP) 工程",
+      "feedId": "macau_dsop_news",
+      "feedName": "澳門公共建設局 (DSOP) 工程",
+      "category": "projects",
+      "angle": "project",
+      "region": "MO",
+      "isKey": true,
+      "publishedAt": "2027-01-01T01:58:42Z",
+      "publishedLocal": "2027-01-01 09:58",
+      "geberitInsight": "工程視角：澳門公建或博企翻新／擴建工程，建議核對澳門承建商與業主顧問名單，爭取潔具及靜音排水入標。",
+      "developers": [],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [
+        "澳門公建局 DSOP"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "澳門公共建設局 (DSOP) 工程",
+          "url": "https://www.dsop.gov.mo/news/news/3871"
+        },
+        {
+          "publisher": "澳門特別行政區政府入口網站",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LY2JoRTRXSHRsWk5QMTRMbGJlUnhlUzhxWVNNSEpFV09zNkdkeDhuYWo0OWtNUWsyYVR0ZG8xNkNUTjNXNFRFX1oxaXAwYjdLRFE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "23e831aa3920",
+      "title": "TOTO将开拓美国市场，与中国占比对齐",
+      "summary": "TOTO（东陶）计划在未来3年内，将经销商开设展厅的美国城市数量增加到目前的2倍以上。此前以西海岸和东海岸大城市为中心的销售网络将陆续扩大到南部和东部的地方城市。将来还考虑在美国生产温水冲洗坐便器“卫洗丽（Washlet）”。目前TOTO的一半海外销售额来自中国，但由于中国加强房地产交易监管等，住宅需求的前景不明朗。TOTO的目标是从依赖中国的业务模式中摆脱出来。",
+      "url": "https://www.36kr.com/p/2145284461464070",
+      "publisher": "36氪",
+      "feedId": "comp_toto_washlet",
+      "feedName": "TOTO Washlet 智能座廁動態",
+      "category": "competitors",
+      "angle": "retail",
+      "region": "GLOBAL",
+      "isKey": true,
+      "publishedAt": "2026-12-31T07:02:00Z",
+      "publishedLocal": "2026-12-31 15:02",
+      "geberitInsight": "零售競品視角：對手有新品、智能座廁或展廳佈局動作，建議檢視 Geberit 同級型號（AquaClean／潔具／水箱）定價及經銷話術。",
+      "developers": [],
+      "macauEntities": [],
+      "brands": [
+        "TOTO"
+      ],
+      "entities": [
+        "TOTO"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "36氪",
+          "url": "https://www.36kr.com/p/2145284461464070"
+        }
+      ]
+    },
+    {
+      "id": "b2365f79cae5",
+      "title": "舊樓重建不必賣樓？ 新舊樓呎價相差逾萬元 自資重建耗費多少？",
+      "summary": "舊樓地皮價值或逾億元，業主卻可能無力支付維修外牆、更換升降機等費用。若無發展商問津，樓宇又未獲市建局納入重建項目，即使地皮價值不菲，業主仍須正視日益沉重的維修開支。政府今年9月推出為期五年的「額外地積比率先導計劃」，七個指定舊區內，樓齡達五十年或以上、地盤面積不少於700平方米的私人重建項目，經審批後可獲最多兩成免補地價額外樓面。新政有助提高重建收益，受惠者卻未必限於發展商。測量師蘇振顯今日（31 ...",
+      "url": "https://hk.finance.yahoo.com/news/%E8%88%8A%E6%A8%93%E9%87%8D%E5%BB%BA%E4%B8%8D%E5%BF%85%E8%B3%A3%E6%A8%93-%E6%96%B0%E8%88%8A%E6%A8%93%E5%91%8E%E5%83%B9%E7%9B%B8%E5%B7%AE%E9%80%BE%E8%90%AC%E5%85%83-%E8%87%AA%E8%B3%87%E9%87%8D%E5%BB%BA%E8%80%97%E8%B2%BB%E5%A4%9A%E5%B0%91-092932547.html",
+      "publisher": "雅虎財經",
+      "feedId": "hk_dev_redevelop",
+      "feedName": "香港發展商補地價、重建與動工",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-31T01:29:00Z",
+      "publishedLocal": "2026-12-31 09:29",
+      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
+      "developers": [
+        "市建局 URA"
+      ],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [
+        "市建局 URA"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "雅虎財經",
+          "url": "https://hk.finance.yahoo.com/news/%E8%88%8A%E6%A8%93%E9%87%8D%E5%BB%BA%E4%B8%8D%E5%BF%85%E8%B3%A3%E6%A8%93-%E6%96%B0%E8%88%8A%E6%A8%93%E5%91%8E%E5%83%B9%E7%9B%B8%E5%B7%AE%E9%80%BE%E8%90%AC%E5%85%83-%E8%87%AA%E8%B3%87%E9%87%8D%E5%BB%BA%E8%80%97%E8%B2%BB%E5%A4%9A%E5%B0%91-092932547.html"
+        }
+      ],
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/f1915d835e00133bd7f977f16ff19d9d83ec55cf92add285e74f22d5aff794db/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2F28hse_com_210%2Ffb98f2868f9f71262c75c1b31fda6ccd.jpg_up.jpg"
+    },
+    {
+      "id": "9a087caf7615",
+      "title": "《港樓》美聯馬泰陽：2026年超級一手豪宅交投創新高 明年整體物業註冊量料挑戰8.8萬宗",
+      "summary": "美聯集團行政總裁暨美聯物業執行董事馬泰陽指出，回顧2026年，本港住宅樓價呈「先急升、後微調」格局，全年暫升9.24%，連升兩年。在住屋需求相當強勁下，2026年美聯「租金走勢圖」首11個月累升5.53%，連升四年。 據美聯物業研究中心綜合土地註冊處資料顯示，今年截至12月30日，整體物業(包括一手私樓、二手住宅、一手公營房屋、工商舖、純車位及其他等)註冊量共錄85,966宗，較2025年高出約6 ...",
+      "url": "https://hk.finance.yahoo.com/news/%E6%B8%AF%E6%A8%93-%E7%BE%8E%E8%81%AF%E9%A6%AC%E6%B3%B0%E9%99%BD-2026%E5%B9%B4%E8%B6%85%E7%B4%9A-%E6%89%8B%E8%B1%AA%E5%AE%85%E4%BA%A4%E6%8A%95%E5%89%B5%E6%96%B0%E9%AB%98-%E6%98%8E%E5%B9%B4%E6%95%B4%E9%AB%94%E7%89%A9%E6%A5%AD%E8%A8%BB%E5%86%8A%E9%87%8F%E6%96%99%E6%8C%91%E6%88%B08-073421762.html",
+      "publisher": "雅虎財經",
+      "feedId": "hk_property_macro_retail",
+      "feedName": "香港樓市註冊量、居屋及成交趨勢（裝修需求指標）",
+      "category": "retail",
+      "angle": "retail",
+      "region": "HK",
+      "isKey": false,
+      "publishedAt": "2026-12-30T23:34:00Z",
+      "publishedLocal": "2026-12-31 07:34",
+      "geberitInsight": "零售視角：涉及本地衛浴零售、裝修趨勢或節水標準，可配合經銷商推廣策略及陳列室展示作即時部署。",
+      "developers": [],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [],
+      "relatedSources": [
+        {
+          "publisher": "雅虎財經",
+          "url": "https://hk.finance.yahoo.com/news/%E6%B8%AF%E6%A8%93-%E7%BE%8E%E8%81%AF%E9%A6%AC%E6%B3%B0%E9%99%BD-2026%E5%B9%B4%E8%B6%85%E7%B4%9A-%E6%89%8B%E8%B1%AA%E5%AE%85%E4%BA%A4%E6%8A%95%E5%89%B5%E6%96%B0%E9%AB%98-%E6%98%8E%E5%B9%B4%E6%95%B4%E9%AB%94%E7%89%A9%E6%A5%AD%E8%A8%BB%E5%86%8A%E9%87%8F%E6%96%99%E6%8C%91%E6%88%B08-073421762.html"
+        }
+      ],
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png"
+    },
+    {
+      "id": "d459650049db",
+      "title": "GROHE Rewards Excellence in Architecture and Design Through the Fifth GROHE SPA Bath & Design Awards",
+      "summary": "GROHE, a leading global brand for complete bathroom solutions and kitchen fittings, has announced the winners of the fifth edition of the GROHE SPA Bath & Design Awards, recognising excellence in bath ...",
+      "url": "https://www.business-standard.com/content/press-releases-ani/grohe-rewards-excellence-in-architecture-and-design-through-the-fifth-grohe-spa-bath-design-awards-126122800561_1.html",
+      "publisher": "Business Standard",
+      "feedId": "comp_grohe",
+      "feedName": "GROHE 高儀（衛浴產品與項目）",
+      "category": "competitors",
+      "angle": "project",
+      "region": "GLOBAL",
+      "isKey": true,
+      "publishedAt": "2026-12-30T20:00:00Z",
+      "publishedLocal": "2026-12-31 04:00",
+      "geberitInsight": "工程競品視角：對手正積極切入酒店或大型項目渠道，建議比對 Geberit 方案賣點並留意現有客戶專案防禦。",
+      "developers": [],
+      "macauEntities": [],
+      "brands": [
+        "GROHE",
+        "TOTO",
+        "Roca / Laufen"
+      ],
+      "entities": [
+        "GROHE",
+        "TOTO",
+        "Roca / Laufen"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "Business Standard",
+          "url": "https://www.business-standard.com/content/press-releases-ani/grohe-rewards-excellence-in-architecture-and-design-through-the-fifth-grohe-spa-bath-design-awards-126122800561_1.html"
+        },
+        {
+          "publisher": "Ad Hoc News",
+          "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/toto-stock-commits-jpy-71-billion-to-ceramics-expansion/70710296"
+        },
+        {
+          "publisher": "The Japan News",
+          "url": "https://japannews.yomiuri.co.jp/business/companies/20261229-366477/"
+        },
+        {
+          "publisher": "The Mainichi",
+          "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0bu/007000c"
+        },
+        {
+          "publisher": "ainvest",
+          "url": "https://www.ainvest.com/news/ai-says-it-solved-the-toilet-splash-toto-makes-its-money-in-the-chip-fab-2612/"
+        },
+        {
+          "publisher": "Contractor Magazine",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMzQ1dThXaUxyVVNlTDJab1AtVjd3eFJHeFNFaXdCS2JDcGhNRXVQazNRT19KanV2Zl9Mb0FRZG1ablBMemV6S0xRXzBoQU1DcTBYanMwRnFVLS1TbnBxenFLYW16UFREd1ktRThmaldFaW04TGNkSlVlQVl3aG5uQ0IyTElqd2Ewc0wzWV9PVGp0S0QtS2VDMXBuWURIUTNHVmh0QjZkYVZtb3JLZUNOa00yWDJJaE5EUnhaZlZQejQtZHp0?oc=5"
+        },
+        {
+          "publisher": "ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeTl5bWFKaExvMUxNdFUtSUQyd2cyN2xQaTF1WkV4U0sxeEN1ZUt3ZnMzRUFRVnJaN1drV25CZmZzY0pvLTQ3c05kYnFHTjk1a1VVZXdHUVhvOFh1bHR2YS1KUXpkUmtqb245Vjc2dFkxekU3YXJOM3c4LV9ieS05M0I5V1JyVW03SXpBMWRSYmFQZ2dHSmF4QXMzV0loRnFxYTBqWXcwcmwxVm1rZTN5VXRzQXB5cmYxZkFBZjNFM1huZTlPWGtSZDJXVGgxTU0tWW1TcjM0UDBKODRVSjlPMkUtTGpOZ3h5RXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "786c530680c2",
+      "title": "港置：今年二手居屋註冊錄5563宗 創兩年新高",
+      "summary": "受惠於今年樓市交投回暖，二手居屋市場表現平穩向好。香港置業研究部董事王品弟表示，據香港置業資料研究部綜合土地註冊處資料顯示，2026年截至12月29日，二手居屋（包括已補地價的自由市場及未補地價的第二市場），在扣除宏福苑個案後，錄5,563宗註冊，較去年全年的5,398宗輕微增加約3.1%，創兩年新高。房委會已於12月28日向成功通過詳細資格審核的「白居二2025」申請者發出批准信及確認書，料有助 ...",
+      "url": "https://www.wenweipo.com/a/202612/30/AP6b350845e4b0ab208cde2da7.html",
+      "publisher": "香港文匯網",
+      "feedId": "hk_property_macro_retail",
+      "feedName": "香港樓市註冊量、居屋及成交趨勢（裝修需求指標）",
+      "category": "retail",
+      "angle": "retail",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-30T16:00:00Z",
+      "publishedLocal": "2026-12-31 00:00",
+      "geberitInsight": "零售視角：涉及本地衛浴零售、裝修趨勢或節水標準，可配合經銷商推廣策略及陳列室展示作即時部署。",
+      "developers": [
+        "香港政府／房委會"
+      ],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [
+        "香港政府／房委會"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "香港文匯網",
+          "url": "https://www.wenweipo.com/a/202612/30/AP6b350845e4b0ab208cde2da7.html"
+        },
+        {
+          "publisher": "香港經濟日報",
+          "url": "https://paper.hket.com/article/4248661/%E4%BA%8C%E6%89%8B%E5%B1%85%E5%B1%8B%E8%A8%BB%E5%86%8A5563%E5%AE%97%20%E5%89%B5%E5%85%A9%E5%B9%B4%E9%AB%98"
+        }
+      ],
+      "imageUrl": "https://dw-media.wenweipo.com/dams/wwpproduct/image/202612/30/6b35081ee4b08bfc210b9da81.jpg"
+    },
+    {
+      "id": "6971d827e87d",
+      "title": "兩項措施加快舊樓重建",
+      "summary": "談談上述兩項政策對市區重建的影響及推動力。首先是「額外地積比先導計劃」為期5年，適用於樓宇老化集中地區，包括長沙灣、馬頭角、西營盤、上環、荃灣、灣仔、旺角及油麻地等地。樓齡最少50年及以住宅樓為主，重建樓宇亦以住宅為主要用途，地盤面積不少於700方米。這類舊樓重建，可獲得額外20%免補地價地積比 ...",
+      "url": "https://finance.now.com/news/post.php?id=998997",
+      "publisher": "Now 財經",
+      "feedId": "hk_dev_redevelop",
+      "feedName": "香港發展商補地價、重建與動工",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-30T16:00:00Z",
+      "publishedLocal": "2026-12-31 00:00",
+      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
+      "developers": [],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [],
+      "relatedSources": [
+        {
+          "publisher": "Now 財經",
+          "url": "https://finance.now.com/news/post.php?id=998997"
+        }
+      ]
+    },
+    {
+      "id": "66c1b10529f9",
+      "title": "政府張貼公告收回土地地下地層以興建北環線支線香港段",
+      "summary": "​地政總署今日（十二月三十日）根據《鐵路條例》（第519章）第19條張貼公告收回土地地下地層，以興建北環線支線香港段。 政府將收回49幅涉及面積約0.8公頃的私人土地的地下地層。上述土地地下地層將於公告張貼後三個月（即二○二七年三月三十一日）復歸政府所有。香港鐵路有限公司（港鐵公司）在北環線支線的詳細設計階段，已評估擬建鐵路隧道對隧道上及附近建築物的影響。收回相關地下地層興建鐵路隧道不影響地面現有的土地用途，亦不會對地面的建築物結構造成影響。 由主線和支線組成的北環線項目，是《香港第一個五年規劃》中的策略性鐵...",
+      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000279.htm",
+      "publisher": "香港政府新聞公報",
+      "feedId": "hk_gov_projects",
+      "feedName": "香港政府新聞公報",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-30T07:35:00Z",
+      "publishedLocal": "2026-12-30 15:35",
+      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
+      "developers": [
+        "港鐵 MTR",
+        "香港政府／房委會"
+      ],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [
+        "港鐵 MTR",
+        "香港政府／房委會"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "香港政府新聞公報",
+          "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000279.htm"
+        }
+      ]
+    },
+    {
+      "id": "da67a2de0b6c",
+      "title": "香港由北向「新」——北部都會區建設加速度",
+      "summary": "2026年，北部都會區九個新發展區全面動起來。古洞北/粉嶺北、洪水橋/廈村、元朗南及新田科技城和河套四個新發展區已進入建設階段，河套香港園區也已開園運作；第五個新發展區牛潭尾將於2027年上半年啟動土地平整，其餘新發展區陸續啟動法定規劃。截至目前，北都累計產出約120公頃熟地，未來五年將產出約900公頃熟地。",
+      "url": "https://bau.com.hk/web/article/1587440009085333504/web/content_1587440009085333504.html",
+      "publisher": "中央政府驻港联络办",
+      "feedId": "gnews_hk_breaking",
+      "feedName": "香港地產與賣地即時快訊（近 7 天）",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-30T02:51:30Z",
+      "publishedLocal": "2026-12-30 10:51",
+      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
+      "developers": [
+        "香港政府／房委會"
+      ],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [
+        "香港政府／房委會"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "中央政府驻港联络办",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZnpCZ0RlQngxVlpia05rc0lGR2ZjZmU3ajFrSjJKa3A1azU1MENfZ3ExZkVic2tzcDQyRG42amhRX3RrZllmWGFZNVpVZkJrdFhlZ2NYX1hQUjFuOG1PbkdRRUVuajdFc0pBdVQ0ZDg4Vkx2MFVVUkJuSG5NLWpuUzVHajFabU1qMXdFbXVQdGZLSjJGdzVQMXFHWktFLTBQVlE?oc=5"
+        }
+      ],
+      "imageUrl": "https://res.bauhk.com/contentcloud/44/REPRINT/MEDIA/PICTURE/2026/12/29/5afb9c793c444322837b2b90b6d1a782_wh160x160.jpg"
+    },
+    {
+      "id": "7820261a85df",
+      "title": "TOTO stock commits JPY 71 billion to ceramics expansion",
+      "summary": "TOTO committed JPY 71 billion to expand production of next-generation ceramic components on December 22, 2026, according to Newswitch by Nikkan Kogyo Shimbun. The investment responds to demand for ...",
+      "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/toto-stock-commits-jpy-71-billion-to-ceramics-expansion/70710296",
+      "publisher": "AD HOC NEWS",
+      "feedId": "gnews_comp_en",
+      "feedName": "國際衛浴競爭對手即時快訊（近 14 天）",
+      "category": "competitors",
+      "angle": "project",
+      "region": "GLOBAL",
+      "isKey": true,
+      "publishedAt": "2026-12-30T01:47:19Z",
+      "publishedLocal": "2026-12-30 09:47",
+      "geberitInsight": "工程競品視角：對手正積極切入酒店或大型項目渠道，建議比對 Geberit 方案賣點並留意現有客戶專案防禦。",
+      "developers": [],
+      "macauEntities": [],
+      "brands": [
+        "TOTO"
+      ],
+      "entities": [
+        "TOTO"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUnhJRXhLaHVFdnBXVDM4cHhuQmtLa3R4V1RIU0wtdzg4WjE0ZUx6LUdZdmNUV2k5YmFtaHR4Rm43NWl3dm1mbkIzYmRLRXROV1dSVkhtN0NjUVh2WXQya2FLVGZLR2lSRDF0M3FRUzZaNDlrT0hxanZ0d0d1aUtGbFlzaGFJTmlpby1KdW1id0J2SWdnOUFxQnBGMlktelVqMUhJRGx3NENPbmlHSEpGdy0xcVQ?oc=5"
+        }
+      ],
+      "imageUrl": "https://mdb.ad-hoc-news.de/bild/bild-2405036_1200_675.webp"
+    },
+    {
+      "id": "d63d3aa6510c",
+      "title": "內地酒店營運商進軍香港！112萬月租灣仔全幢改建學生宿舍 租用比收購划算？",
+      "summary": "近年不少財團購入商廈及酒店改建學生宿舍，但看好學生住宿需求，未必需要持有物業。除了收購物業，亦有營運商選擇租用全幢，專注經營住宿業務。繼京東集團早前斥資約2.8億元購入灣仔軒尼詩道218號全幢酒店，近日再有內地酒店營運商以月租約112萬元承租同區軒尼詩道163號全幢商住物業，首度進軍香港市場，擬改裝為學生宿舍，並引入酒店服務及管理標準。購入物業除了收取租金，日後樓價上升亦可獲利；租用物業則免卻大筆 ...",
+      "url": "https://hk.finance.yahoo.com/news/%E5%85%A7%E5%9C%B0%E9%85%92%E5%BA%97%E7%87%9F%E9%81%8B%E5%95%86%E9%80%B2%E8%BB%8D%E9%A6%99%E6%B8%AF-112%E8%90%AC%E6%9C%88%E7%A7%9F%E7%81%A3%E4%BB%94%E5%85%A8%E5%B9%A2%E6%94%B9%E5%BB%BA%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D-%E7%A7%9F%E7%94%A8%E6%AF%94%E6%94%B6%E8%B3%BC%E5%88%92%E7%AE%97-094057831.html",
+      "publisher": "雅虎財經",
+      "feedId": "hk_student_dorm_conversion",
+      "feedName": "香港學生宿舍、全幢商住改建與翻新項目",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-30T01:40:00Z",
+      "publishedLocal": "2026-12-30 09:40",
+      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
+      "developers": [],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [
+        "香港政府／房委會"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "雅虎財經",
+          "url": "https://hk.finance.yahoo.com/news/%E5%85%A7%E5%9C%B0%E9%85%92%E5%BA%97%E7%87%9F%E9%81%8B%E5%95%86%E9%80%B2%E8%BB%8D%E9%A6%99%E6%B8%AF-112%E8%90%AC%E6%9C%88%E7%A7%9F%E7%81%A3%E4%BB%94%E5%85%A8%E5%B9%A2%E6%94%B9%E5%BB%BA%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D-%E7%A7%9F%E7%94%A8%E6%AF%94%E6%94%B6%E8%B3%BC%E5%88%92%E7%AE%97-094057831.html"
+        },
+        {
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60426934/%E7%81%A3%E4%BB%94%E8%BB%92%E5%B0%BC%E8%A9%A9%E9%81%93%E5%95%86%E4%BD%8F%E6%A8%93%E6%9C%88%E7%A7%9F112%E8%90%AC-%E5%85%A7%E5%9C%B0%E9%85%92%E5%BA%97%E7%87%9F%E9%81%8B%E5%95%86%E6%89%BF%E7%A7%9F%E4%BD%9C%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D"
+        },
+        {
+          "publisher": "香港文匯網",
+          "url": "https://www.wenweipo.com/a/202612/29/AP6b3384fde4b0ab208cde0b04.html"
+        },
+        {
+          "publisher": "am730",
+          "url": "https://www.am730.com.hk/article/1071687"
+        },
+        {
+          "publisher": "on.cc東網",
+          "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261229/bkn-20261229154639132-1229_00842_001.html"
+        }
+      ],
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/f2fadb2b48bddda8cfe982e6a6572bc1c24704e4f465b96dc29a10f808f0a85a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F28hse_com_210%2F7829774c03cd59228535cfd487febf36.jpg_up.jpg"
+    },
+    {
+      "id": "2b62aaa3355d",
+      "title": "【樓市指南針】酒店改學生宿舍回報最少5%？",
+      "summary": "【Now財經台】專上院校非本地生比例升至50%，令宿位需求持續增加，唔少財團都睇準呢個商機，當中又以中資態度最積極，其中，華潤隆地今年已斥資近14億元，收購葵涌3幢酒店改裝學生宿舍，提供1230個宿位。不過，亦有資深投資者購入上環酒店後，未有改裝成學生宿舍，「大財團進取、個人投資者保守」呢個現象背後有咩考慮？酒店改裝學生宿舍投資回報如何？ 高力香港研究部及零售顧問主管李婉茵指，大財團近年積極出手， ...",
+      "url": "https://finance.now.com/news/post.php?id=998921&type=property",
+      "publisher": "Now 財經",
+      "feedId": "hk_student_dorm_conversion",
+      "feedName": "香港學生宿舍、全幢商住改建與翻新項目",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-30T00:17:00Z",
+      "publishedLocal": "2026-12-30 08:17",
+      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
+      "developers": [],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [],
+      "relatedSources": [
+        {
+          "publisher": "Now 財經",
+          "url": "https://finance.now.com/news/post.php?id=998921&type=property"
+        }
+      ],
+      "imageUrl": "https://d1x4njjgkw4jf2.cloudfront.net/nowfin/NewsImage/FIN-BNC-COMPASS-261230-1400.jpg"
+    },
+    {
+      "id": "fe5f7286811d",
+      "title": "麗新元朗中心轉型 建2幢商住大樓",
+      "summary": "隨着新界西北發展提速，元朗東頭工業區加快由傳統工業區蛻變成商住社區，當中麗新元朗中心已經完成補地價，將會重建成2幢商住大樓，總樓面約48.7萬平方呎，提供逾千伙。",
+      "url": "https://paper.hket.com/article/4248019/%E9%BA%97%E6%96%B0%E5%85%83%E6%9C%97%E4%B8%AD%E5%BF%83%E8%BD%89%E5%9E%8B%20%E5%BB%BA2%E5%B9%A2%E5%95%86%E4%BD%8F%E5%A4%A7%E6%A8%93",
+      "publisher": "香港經濟日報",
+      "feedId": "hk_dev_redevelop",
+      "feedName": "香港發展商補地價、重建與動工",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-29T16:00:00Z",
+      "publishedLocal": "2026-12-30 00:00",
+      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
+      "developers": [
+        "麗新發展"
+      ],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [
+        "麗新發展"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "香港經濟日報",
+          "url": "https://paper.hket.com/article/4248019/%E9%BA%97%E6%96%B0%E5%85%83%E6%9C%97%E4%B8%AD%E5%BF%83%E8%BD%89%E5%9E%8B%20%E5%BB%BA2%E5%B9%A2%E5%95%86%E4%BD%8F%E5%A4%A7%E6%A8%93"
+        }
+      ]
+    },
+    {
+      "id": "affa3b688749",
+      "title": "二手居屋 最新每宗均價432.4萬元：十大熱門屋苑買賣登記狀況曝光",
+      "summary": "二手居屋 11月平均每宗涉約429.0萬元，但如不計算宏福苑的登記，上月二手居屋每宗均價約為432.4萬元，比前月實錄均價422.8萬元升2.28%，創37月新高。如按屋苑細分，撇除宏福苑後，11月沙田穗禾苑以11宗買賣登記登頂熱賣居屋屋苑，按月升約83% ...",
+      "url": "https://www.businesstimes.com.hk/articles/368217/%e4%ba%8c%e6%89%8b%e5%b1%85%e5%b1%8b-%e6%9c%80%e6%96%b0%e6%af%8f%e5%ae%97%e5%9d%87%e5%83%b9-%e5%8d%81%e5%a4%a7%e7%86%b1%e9%96%80%e5%b1%8b%e8%8b%91%e8%b2%b7%e8%b3%a3%e7%99%bb%e8%a8%98/",
+      "publisher": "香港財經時報",
+      "feedId": "hk_property_macro_retail",
+      "feedName": "香港樓市註冊量、居屋及成交趨勢（裝修需求指標）",
+      "category": "retail",
+      "angle": "retail",
+      "region": "HK",
+      "isKey": false,
+      "publishedAt": "2026-12-29T14:56:00Z",
+      "publishedLocal": "2026-12-29 22:56",
+      "geberitInsight": "零售視角：涉及本地衛浴零售、裝修趨勢或節水標準，可配合經銷商推廣策略及陳列室展示作即時部署。",
+      "developers": [],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [],
+      "relatedSources": [
+        {
+          "publisher": "香港財經時報",
+          "url": "https://www.businesstimes.com.hk/articles/368217/%e4%ba%8c%e6%89%8b%e5%b1%85%e5%b1%8b-%e6%9c%80%e6%96%b0%e6%af%8f%e5%ae%97%e5%9d%87%e5%83%b9-%e5%8d%81%e5%a4%a7%e7%86%b1%e9%96%80%e5%b1%8b%e8%8b%91%e8%b2%b7%e8%b3%a3%e7%99%bb%e8%a8%98/"
+        }
+      ]
+    },
+    {
+      "id": "e92416f034d3",
+      "title": "SensoWash by Duravit – Intelligent hygiene for the modern bathroom",
+      "summary": "With its sleek skirted design and integrated flushing system, SensoWash® u is a Durvait classic, providing a modern wellness experience at a more accessible price point. · GlobeNewswire Inc.",
+      "url": "https://finance.yahoo.com/news/duravit-usa-expands-sensowash-collection-160000665.html",
+      "publisher": "HospiBuz",
+      "feedId": "gnews_comp_en",
+      "feedName": "國際衛浴競爭對手即時快訊（近 14 天）",
+      "category": "competitors",
+      "angle": "retail",
+      "region": "GLOBAL",
+      "isKey": true,
+      "publishedAt": "2026-12-29T09:20:52Z",
+      "publishedLocal": "2026-12-29 17:20",
+      "geberitInsight": "零售競品視角：對手有新品、智能座廁或展廳佈局動作，建議檢視 Geberit 同級型號（AquaClean／潔具／水箱）定價及經銷話術。",
+      "developers": [],
+      "macauEntities": [],
+      "brands": [
+        "Duravit"
+      ],
+      "entities": [
+        "Duravit"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "HospiBuz",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZVVOQTNHRFhvMXZiRHE4OWxVQUVwSE4wYjAyUFIxaWs5bWg5VW9xdkxJZDhhM2VTR19EVmtuRHRCM0FJZWxRQ1N1ZGJXd1Y2MV9XN2FhZ0xyem13RmlxSzhTUjVfenpycWxkX1NSU0pibU9aY0Y2bXZpRnRoNGFPOHpRRjJyOGRxZE80NGlmVzRPUHZaZFJkdmxSSG4xbXNlVm80UURUQkVRM3FTQm1BWNIBsAFBVV95cUxPZVVOQTNHRFhvMXZiRHE4OWxVQUVwSE4wYjAyUFIxaWs5bWg5VW9xdkxJZDhhM2VTR19EVmtuRHRCM0FJZWxRQ1N1ZGJXd1Y2MV9XN2FhZ0xyem13RmlxSzhTUjVfenpycWxkX1NSU0pibU9aY0Y2bXZpRnRoNGFPOHpRRjJyOGRxZE80NGlmVzRPUHZaZFJkdmxSSG4xbXNlVm80UURUQkVRM3FTQm1BWA?oc=5"
+        }
+      ],
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/b2e17a063d8194f9a6f409c7d9d1b30bebf3592698765e542cf06850501660e0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F3298811b9367e741817f47b032f2d361"
+    },
+    {
+      "id": "5650317c00ac",
+      "title": "A區學校村B1第三區上蓋招標",
+      "summary": "【本報消息】公共建設局昨日對東區-2教育用地B1地段上蓋工程第三區進行公開招標，有興趣競投者可到公共建設局網頁瀏覽有關內容及購買標書文件。 下月廿八日開標 上述工程將於明年一月廿八日公開開標，工程招標不設底價，最長施工期為四百五十工作天。競投者可於項目招標期間到公共建設局網頁瀏覽有關內容及購買標書文件，亦可於辦公時間內到羅理基博士大馬路南光大廈九樓公共建設局購買。 按《東區-2規劃分區詳細規劃》， ...",
+      "url": "https://www.macaodaily.com/content/202612/29/c636577.html",
+      "publisher": "澳門日報",
+      "feedId": "gnews_macau_breaking",
+      "feedName": "澳門工程與博企即時快訊（近 14 天）",
+      "category": "projects",
+      "angle": "project",
+      "region": "MO",
+      "isKey": true,
+      "publishedAt": "2026-12-28T23:02:02Z",
+      "publishedLocal": "2026-12-29 07:02",
+      "geberitInsight": "工程視角：澳門公建或博企翻新／擴建工程，建議核對澳門承建商與業主顧問名單，爭取潔具及靜音排水入標。",
+      "developers": [],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [],
+      "relatedSources": [
+        {
+          "publisher": "澳門日報",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhWms3X3ZPel9PYlJyMzQ0REZpbnhGdU5LMmhNUE9zTHFfdTZFNXF0MU1Ndlg5MjNTel9KekJpLVNUb3VoX3ZFZlh2REVMUVdOdmFHMUFJdjZHcXlObnROekZ3WU1RZEhi?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "vsc_my5_20261228",
+      "title": "VSC｜MY5 Series Promotional Offer（2026 年 12 月最新推廣）",
+      "summary": "VSC 建築及設計中心（vscbphk.com）於 2026 年 12 月 28 日公布最新「MY5 Series Promotional Offer」推廣活動，涵蓋展廳及零售渠道最新優惠組合。",
+      "url": "https://vscbphk.com/blogs/news/my5-series-promotional-offer",
+      "publisher": "VSC 萬順昌官方最新推廣 (vscbphk.com)",
+      "feedId": "vsc_official_atom",
+      "feedName": "VSC 萬順昌官方最新推廣 (vscbphk.com)",
+      "category": "distributors",
+      "angle": "retail",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-28T09:00:00Z",
+      "publishedLocal": "2026-12-28 17:00",
+      "geberitInsight": "分銷商零售動態：留意推廣優惠、陳列室活動或新代理品牌。",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0550/8258/2224/files/VSC-og-img.jpg?v=1779119218",
+      "developers": [],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [
+        "VSC 萬順昌"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "VSC 萬順昌官方最新推廣",
+          "url": "https://vscbphk.com/blogs/news/my5-series-promotional-offer"
+        }
+      ]
+    },
+    {
+      "id": "34fc07888597",
+      "title": "地價反彈！政府地價收益264億倍升 半數住宅地高價沽｜2026回顧",
+      "summary": "補地價個案方面，數據截至2026年11月補地價收入合共約逾108.19億元。若合計政府官地賣地收入及補地價收入，合共為庫房進帳264.42億元的地價收益，較去年全年的逾133億元，升近一倍。 今年政府賣出6幅住宅地，分布在佐敦谷彩興路、牛頭角彩霞道 ...",
+      "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60425231/%E5%9C%B0%E5%83%B9%E5%8F%8D%E5%BD%88-%E6%94%BF%E5%BA%9C%E5%9C%B0%E5%83%B9%E6%94%B6%E7%9B%8A264%E5%84%84%E5%80%8D%E5%8D%87-%E5%8D%8A%E6%95%B8%E4%BD%8F%E5%AE%85%E5%9C%B0%E9%AB%98%E5%83%B9%E6%B2%BD-2026%E5%9B%9E%E9%A1%A7",
+      "publisher": "香港01",
+      "feedId": "hk_land_tenders",
+      "feedName": "香港賣地、招標與地皮",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": false,
+      "publishedAt": "2026-12-28T06:49:00Z",
+      "publishedLocal": "2026-12-28 14:49",
+      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
+      "developers": [],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [],
+      "relatedSources": [
+        {
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60425231/%E5%9C%B0%E5%83%B9%E5%8F%8D%E5%BD%88-%E6%94%BF%E5%BA%9C%E5%9C%B0%E5%83%B9%E6%94%B6%E7%9B%8A264%E5%84%84%E5%80%8D%E5%8D%87-%E5%8D%8A%E6%95%B8%E4%BD%8F%E5%AE%85%E5%9C%B0%E9%AB%98%E5%83%B9%E6%B2%BD-2026%E5%9B%9E%E9%A1%A7"
+        }
+      ],
+      "imageUrl": "https://cdn.hk01.com/di/media/images/dw/20261228/1214232035837612032796418.jpeg/xlFum7HdMlE6S0CtWTrnJl3JSlFBPa5ONV8vEjVfLxI"
+    },
+    {
+      "id": "359a1eedb45c",
+      "title": "小瀝源宿舍地未採雙信封制 高力指或推高成本及租金",
+      "summary": "沙田小瀝源學生宿舍正在招標，是政府首次以賣地形式推出的學生宿舍用地。 高力香港研究部及零售顧問主管李婉茵指出，單靠地價定勝負未能考慮入標者的營運背景、經驗及發展建議書，加上競價或拉高整體項目價格及發展成本，發展商日後需要較高租金收入才可盈利，項目未來定位有機會較高端。 一旦項目入標數目或地價未達政府預期，將影響當局日後推售啟德及東涌東兩幅用地。 李婉茵在電台節目表示，小瀝源地皮鄰近港鐵站及數間大學 ...",
+      "url": "https://metroradio.com.hk/news/details.aspx?NewsId=20261228112327",
+      "publisher": "新城廣播",
+      "feedId": "hk_land_tenders",
+      "feedName": "香港賣地、招標與地皮",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-28T03:23:00Z",
+      "publishedLocal": "2026-12-28 11:23",
+      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
+      "developers": [
+        "港鐵 MTR"
+      ],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [
+        "港鐵 MTR"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "新城廣播",
+          "url": "https://metroradio.com.hk/news/details.aspx?NewsId=20261228112327"
+        }
+      ],
+      "imageUrl": "https://www.metroradio.com.hk/images/share2.jpg"
+    },
+    {
+      "id": "7725e2533634",
+      "title": "TOTO Winter Promotion 2026",
+      "summary": "Elevate your everyday life with the ultimate luxury of Japanese smart bathroom innovation. TOTO is proud to introduce the limited-edition “Warm Winter” Luxury Set — pairing our Tornado Flush Toilet with a WASHLET at an exclusive promotional price of HK$9,80...",
+      "url": "https://vscbphk.com/blogs/news/toto-winter-promotion-2026",
+      "publisher": "VSC 萬順昌官方最新推廣 (vscbphk.com)",
+      "feedId": "vsc_official_atom",
+      "feedName": "VSC 萬順昌官方最新推廣 (vscbphk.com)",
+      "category": "distributors",
+      "angle": "retail",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-28T02:46:48Z",
+      "publishedLocal": "2026-12-28 10:46",
+      "geberitInsight": "分銷商零售動態：留意推廣優惠、陳列室活動或新代理品牌。",
+      "developers": [],
+      "macauEntities": [],
+      "brands": [
+        "TOTO"
+      ],
+      "entities": [
+        "VSC 萬順昌",
+        "TOTO"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "VSC 萬順昌官方最新推廣 (vscbphk.com)",
+          "url": "https://vscbphk.com/blogs/news/toto-winter-promotion-2026"
+        }
+      ],
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0550/8258/2224/files/VSC-og-img.jpg?v=1779119218"
+    },
+    {
+      "id": "3828525d7f8c",
+      "title": "首幅學生宿舍用地招標 議員指發展商投入大或致宿位租金升",
+      "summary": "政府上周四就沙田小瀝源地皮公開招標，是首幅發展學生宿舍的用地。有立法會議員認為做法可給發展商機遇，但同時有機會推高宿位租金。 立法會議員(教育界)鄧飛：「建一個全新宿舍，發展商可以有較大個人風格，自己的學生公寓完全可以建立自己的品牌效應。以前改建商住兩用大廈或公寓式酒店，相對投入無現在大，現在大很多，大很多時，會否導致宿位收費相對水漲船高，我覺得是有機會。」 #要聞 ...",
+      "url": "https://hk.news.yahoo.com/%E9%A6%96%E5%B9%85%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D%E7%94%A8%E5%9C%B0%E6%8B%9B%E6%A8%99-%E8%AD%B0%E5%93%A1%E6%8C%87%E7%99%BC%E5%B1%95%E5%95%86%E6%8A%95%E5%85%A5%E5%A4%A7%E6%88%96%E8%87%B4%E5%AE%BF%E4%BD%8D%E7%A7%9F%E9%87%91%E5%8D%87-011036310.html",
+      "publisher": "hk",
+      "feedId": "hk_land_tenders",
+      "feedName": "香港賣地、招標與地皮",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-27T16:00:00Z",
+      "publishedLocal": "2026-12-28 00:00",
+      "geberitInsight": "工程視角：土地或工程進入招標／補地價階段，建議提早鎖定中標發展商及建築師事務所，推進 Geberit 隱藏式水箱及排水系統 Spec-in。",
+      "developers": [],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [],
+      "relatedSources": [
+        {
+          "publisher": "hk",
+          "url": "https://hk.news.yahoo.com/%E9%A6%96%E5%B9%85%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D%E7%94%A8%E5%9C%B0%E6%8B%9B%E6%A8%99-%E8%AD%B0%E5%93%A1%E6%8C%87%E7%99%BC%E5%B1%95%E5%95%86%E6%8A%95%E5%85%A5%E5%A4%A7%E6%88%96%E8%87%B4%E5%AE%BF%E4%BD%8D%E7%A7%9F%E9%87%91%E5%8D%87-011036310.html"
+        }
+      ],
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/03ff0e013db25d8e6fa476ae40ed1aab6edd06c376b3a710f746a5456d6dcf46/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fnow_com_news_hk_593%2F1852c886d835b5675dd8c2845a8cfc06.jpg"
+    },
+    {
+      "id": "c9fb23a51182",
+      "title": "2026財經新聞回顧與展望/今年成功標售地皮14幅 年增1.8倍 樓市復甦加快去庫存 發展商積極投地增土儲",
+      "summary": "加上特區政府以產業導向批出本港首個片區發展項目。較市場上限估值高逾50%。市建局市區項目受追捧。中海外（00688）以逾69億元奪標。較次高標價高逾22%。中標價更低過市場估值下限逾30%。今年競爭土地的發展商相對多元。安保工程爆冷擊敗新地及信置等大發展商。除獨資奪得1幅官地及1個市建局重建項目外。是今年發展商取得最多單位的單一發展商。",
+      "url": "https://www.wenweipo.com/epaper/view/newsDetail/2135807001308041216.html",
+      "publisher": "香港文匯網",
+      "feedId": "hk_land_tenders",
+      "feedName": "香港賣地、招標與地皮",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-23T16:00:00Z",
+      "publishedLocal": "2026-12-24 00:00",
+      "geberitInsight": "工程視角：土地或工程進入招標／補地價階段，建議提早鎖定中標發展商及建築師事務所，推進 Geberit 隱藏式水箱及排水系統 Spec-in。",
+      "developers": [
+        "新鴻基 SHKP",
+        "信和置業",
+        "中國海外",
+        "市建局 URA"
+      ],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [
+        "新鴻基 SHKP",
+        "信和置業",
+        "中國海外",
+        "市建局 URA"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "香港文匯網",
+          "url": "https://www.wenweipo.com/epaper/view/newsDetail/2135807001308041216.html"
+        }
+      ],
+      "imageUrl": "https://dw-media.tkww.hk/epaper/tkp/20261224/TXT_JPG/jj-41.jpg"
+    },
+    {
+      "id": "904619f05395",
+      "title": "發展商投地信心回升 官地收102億四年新高 業界分析：供地策略貼近市況 料樓價續溫和上升",
+      "summary": "賣地表內的土地（官地）招標已錄得約102.29億元收入。涉及約102.29億元（不計及補地價、換地、契約修訂、港鐵及市建局項目）。當中較大額的個案為港鐵屯門第16區站第二期物業發展項目。期內涉及的地價金額約為188.61億元。但最新成交仍反映發展商對具備良好交通及發展條件的住宅用地保持積極態度。維持穩定供應有助樓市健康發展。",
+      "url": "https://www.wenweipo.com/epaper/view/newsDetail/2135789954238910464.html",
+      "publisher": "香港文匯網",
+      "feedId": "hk_land_tenders",
+      "feedName": "香港賣地、招標與地皮",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-23T16:00:00Z",
+      "publishedLocal": "2026-12-24 00:00",
+      "geberitInsight": "工程視角：土地或工程進入招標／補地價階段，建議提早鎖定中標發展商及建築師事務所，推進 Geberit 隱藏式水箱及排水系統 Spec-in。",
+      "developers": [
+        "港鐵 MTR",
+        "市建局 URA"
+      ],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [
+        "港鐵 MTR",
+        "市建局 URA"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "香港文匯網",
+          "url": "https://www.wenweipo.com/epaper/view/newsDetail/2135789954238910464.html"
+        }
+      ],
+      "imageUrl": "https://dw-media.tkww.hk/epaper/wwp/20261224/TXT_JPG/a08a1.jpg"
+    },
+    {
+      "id": "29a20ded99d1",
+      "title": "內房港地皮遭接管出售 發展商齊「執平貨」",
+      "summary": "除了競投官地及補地價外，發展商亦轉向私人市場吸納土地儲備，包括會德豐地產45億元購鰂魚涌柏架山地皮，而華懋亦以逾19億元購北角台住宅作重建等。",
+      "url": "https://paper.hket.com/article/4245966/%E5%85%A7%E6%88%BF%E6%B8%AF%E5%9C%B0%E7%9A%AE%E9%81%AD%E6%8E%A5%E7%AE%A1%E5%87%BA%E5%94%AE%20%E7%99%BC%E5%B1%95%E5%95%86%E9%BD%8A%E3%80%8C%E5%9F%B7%E5%B9%B3%E8%B2%A8%E3%80%8D",
+      "publisher": "香港經濟日報",
+      "feedId": "hk_dev_redevelop",
+      "feedName": "香港發展商補地價、重建與動工",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-23T16:00:00Z",
+      "publishedLocal": "2026-12-24 00:00",
+      "geberitInsight": "工程視角：土地或工程進入招標／補地價階段，建議提早鎖定中標發展商及建築師事務所，推進 Geberit 隱藏式水箱及排水系統 Spec-in。",
+      "developers": [
+        "會德豐",
+        "華懋"
+      ],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [
+        "會德豐",
+        "華懋"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "香港經濟日報",
+          "url": "https://paper.hket.com/article/4245966/%E5%85%A7%E6%88%BF%E6%B8%AF%E5%9C%B0%E7%9A%AE%E9%81%AD%E6%8E%A5%E7%AE%A1%E5%87%BA%E5%94%AE%20%E7%99%BC%E5%B1%95%E5%95%86%E9%BD%8A%E3%80%8C%E5%9F%B7%E5%B9%B3%E8%B2%A8%E3%80%8D"
+        }
+      ]
+    },
+    {
+      "id": "8f873cdb5458",
+      "title": "市建局：未來一年工作重點希望加快市區更新步伐",
+      "summary": "市建局行政總監蔡宏興表示，未來一年工作重點希望加快市區更新步伐。他提到，發展局局長甯漢豪多次提及要檢討收購補償政策，這亦是市建局明年主要工作。至於由市建局與香港平民屋宇公司合作發展的石硤尾大坑西新邨重建項目，亦會按照計劃推進。",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882607-20261223.htm",
+      "publisher": "香港電台新聞",
+      "feedId": "hk_bd_ura_plans",
+      "feedName": "屋宇署批圖、市建局與北部都會區項目",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-23T09:30:00Z",
+      "publishedLocal": "2026-12-23 17:30",
+      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
+      "developers": [
+        "市建局 URA",
+        "香港政府／房委會"
+      ],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [
+        "市建局 URA",
+        "香港政府／房委會"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "香港電台新聞",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882607-20261223.htm"
+        }
+      ],
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882607_1_M_20261223170253.jpg"
+    },
+    {
+      "id": "e203a28a5abd",
+      "title": "市建局首個實踐「預防性維修」住宅項目 煥然懿居第三座落成入伙｜多圖",
+      "summary": "市區重建局位於紅磡的「煥然懿居第三座」竣工，正展開業主收樓程序。市建局今日(23日)於項目頂層海景住客會所舉行落成收樓慶祝活動。該廈屬市建局首個從規劃建造階段已納入「預防性維修」前瞻理念的新建住宅項目，從樓宇設計、選用耐用建築物料及定期保養管理等方面提升樓宇耐用程度，標誌着「預防性維修」理念全面實踐，引領私人樓宇樹立全新保養典範，為業界及市民建立定期保養的新文化。項目同時全方位優化社區環境，提升項 ...",
+      "url": "https://www.am730.com.hk/article/1070847",
+      "publisher": "am730",
+      "feedId": "hk_bd_ura_plans",
+      "feedName": "屋宇署批圖、市建局與北部都會區項目",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-23T05:23:00Z",
+      "publishedLocal": "2026-12-23 13:23",
+      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
+      "developers": [
+        "市建局 URA"
+      ],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [
+        "市建局 URA"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "am730",
+          "url": "https://www.am730.com.hk/article/1070847"
+        }
+      ],
+      "imageUrl": "https://cdn3.am730.com.hk/processed/2026-12/1070847/article/1070847/wm/01MAHJSRQEC3RVNVK9DK30XMQ6.JPG?updatedAt=1798035869"
+    },
+    {
+      "id": "bcbbb61fb50d",
+      "title": "學生宿舍｜無牌經營床位寓所招學生入住 兼違消防規定 經營者今認罪判罰4.2萬元",
+      "summary": "在「留學香港」品牌推動下，近年赴港的外地學生愈來愈多，住宿需求亦趨增，也衍生不法生意。政府今日 (23日)公布，再有一所自稱「學生宿舍」的經營者，因觸犯《床位寓所條例》（第447章），今日在九龍城裁判法院被定罪；今次也是歷來第二宗同類定罪。",
+      "url": "https://news.hket.com/article/4245736/%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D%EF%BD%9C%E7%84%A1%E7%89%8C%E7%B6%93%E7%87%9F%E5%BA%8A%E4%BD%8D%E5%AF%93%E6%89%80%E6%8B%9B%E5%AD%B8%E7%94%9F%E5%85%A5%E4%BD%8F%E3%80%80%E5%85%BC%E9%81%95%E6%B6%88%E9%98%B2%E8%A6%8F%E5%AE%9A%E3%80%80%E7%B6%93%E7%87%9F%E8%80%85%E4%BB%8A%E8%AA%8D%E7%BD%AA%E5%88%A4%E7%BD%B04.2%E8%90%AC%E5%85%83?mtc=10009",
+      "publisher": "news.hket",
+      "feedId": "hk_student_dorm_conversion",
+      "feedName": "香港學生宿舍、全幢商住改建與翻新項目",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": false,
+      "publishedAt": "2026-12-23T02:04:00Z",
+      "publishedLocal": "2026-12-23 10:04",
+      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
+      "developers": [],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [],
+      "relatedSources": [
+        {
+          "publisher": "news.hket",
+          "url": "https://news.hket.com/article/4245736/%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D%EF%BD%9C%E7%84%A1%E7%89%8C%E7%B6%93%E7%87%9F%E5%BA%8A%E4%BD%8D%E5%AF%93%E6%89%80%E6%8B%9B%E5%AD%B8%E7%94%9F%E5%85%A5%E4%BD%8F%E3%80%80%E5%85%BC%E9%81%95%E6%B6%88%E9%98%B2%E8%A6%8F%E5%AE%9A%E3%80%80%E7%B6%93%E7%87%9F%E8%80%85%E4%BB%8A%E8%AA%8D%E7%BD%AA%E5%88%A4%E7%BD%B04.2%E8%90%AC%E5%85%83?mtc=10009"
+        }
+      ]
+    },
+    {
+      "id": "7c477211977a",
+      "title": "長實32億奪石門地！地價高兩年前逾五成 為何加息仍買地？",
+      "summary": "文：易家成樓市前景如何，與其聽發展商怎樣說，不如看他們願意付多少錢買地。市況未明、息口回升，從發展商的投地取態，往往可窺見市場信心的消長。長實近日以32.08億元投得沙田石門大涌橋路與安心街交界住宅地，每呎樓面地價約5,997元，較兩年前同區批出的兩幅住宅地高逾五成，亦是集團自2022年12月以來首次奪得住宅官地。相隔四年，長實再度中標，碰巧本港銀行重啟加息周期，時機耐人尋味。究竟是長實看好本港樓 ...",
+      "url": "https://hk.finance.yahoo.com/news/%E9%95%B7%E5%AF%A632%E5%84%84%E5%A5%AA%E7%9F%B3%E9%96%80%E5%9C%B0-%E5%9C%B0%E5%83%B9%E9%AB%98%E5%85%A9%E5%B9%B4%E5%89%8D%E9%80%BE%E4%BA%94%E6%88%90-%E7%82%BA%E4%BD%95%E5%8A%A0%E6%81%AF%E4%BB%8D%E8%B2%B7%E5%9C%B0-050448578.html",
+      "publisher": "雅虎財經",
+      "feedId": "hk_land_tenders",
+      "feedName": "香港賣地、招標與地皮",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-22T21:04:00Z",
+      "publishedLocal": "2026-12-23 05:04",
+      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
+      "developers": [
+        "長實 CK"
+      ],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [
+        "長實 CK",
+        "新鴻基 SHKP",
+        "會德豐"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "雅虎財經",
+          "url": "https://hk.finance.yahoo.com/news/%E9%95%B7%E5%AF%A632%E5%84%84%E5%A5%AA%E7%9F%B3%E9%96%80%E5%9C%B0-%E5%9C%B0%E5%83%B9%E9%AB%98%E5%85%A9%E5%B9%B4%E5%89%8D%E9%80%BE%E4%BA%94%E6%88%90-%E7%82%BA%E4%BD%95%E5%8A%A0%E6%81%AF%E4%BB%8D%E8%B2%B7%E5%9C%B0-050448578.html"
+        },
+        {
+          "publisher": "Now 新聞",
+          "url": "https://news.now.com/home/finance/player?newsId=674088"
+        }
+      ],
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/114c41c9086f85f184b021738005a841da7d7884ca36966bd81d0d596f3386d6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fvi%2F28hse_com_210%2F18f26557b1c2e6ee35d91f13dd032548.jpg_up.jpg"
+    },
+    {
+      "id": "746d7b662964",
+      "title": "本港賣地收入創4年新高 分析料加息陰霾不利明年地價表現",
+      "summary": "連同長實日前以逾32億元投得的沙田石門住宅地，政府2026年賣地收入逾156億元，按年升8成，創4年新高。當中包括洪水橋片區項目，以及另外6幅住宅用地。今年地價最高是10月初由嘉里投得的何文田佛光街地皮，作價逾43億元。",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882451-20261222.htm",
+      "publisher": "香港電台新聞",
+      "feedId": "hk_dev_redevelop",
+      "feedName": "香港發展商補地價、重建與動工",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-22T05:14:00Z",
+      "publishedLocal": "2026-12-22 13:14",
+      "geberitInsight": "工程視角：土地或工程進入招標／補地價階段，建議提早鎖定中標發展商及建築師事務所，推進 Geberit 隱藏式水箱及排水系統 Spec-in。",
+      "developers": [
+        "長實 CK"
+      ],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [
+        "長實 CK"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "香港電台新聞",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882451-20261222.htm"
+        },
+        {
+          "publisher": "阿斯達克財經網",
+          "url": "https://www.aastocks.com/tc/stocks/news/zhitong-news/ZT1541158/"
+        }
+      ],
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882451_1_M_20261222131237.jpg"
+    },
+    {
+      "id": "2c869e771a99",
+      "title": "長實逾32億奪沙田石門住宅地 符合市場預期 長實：繼續在本地投資",
+      "summary": "是次截標地皮佔地約8.6萬方呎，可建總樓面約53.5萬方呎，住宅面積佔約51.8萬方呎，預計提供約960個單位。另外設有約1.7萬方呎商業樓面，同時需要提供公眾停車場，項目須於2032年9月底前完成。市場對該用地的估值介乎約24.1億至42.8億元，即每方呎樓面地價約4,500至8,000元。",
+      "url": "https://www.am730.com.hk/article/1070387",
+      "publisher": "am730",
+      "feedId": "hk_developers_projects",
+      "feedName": "新鴻基、恒基、長實、新世界、信和、會德豐工程項目",
+      "category": "projects",
+      "angle": "project",
+      "region": "HK",
+      "isKey": true,
+      "publishedAt": "2026-12-21T01:54:00Z",
+      "publishedLocal": "2026-12-21 09:54",
+      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
+      "developers": [
+        "長實 CK"
+      ],
+      "macauEntities": [],
+      "brands": [],
+      "entities": [
+        "長實 CK"
+      ],
+      "relatedSources": [
+        {
+          "publisher": "am730",
+          "url": "https://www.am730.com.hk/article/1070387"
+        }
+      ],
+      "imageUrl": "https://cdn3.am730.com.hk/processed/2026-12/1070387/article/1070387/wm/01MAC08TYS87MYF0WNCQYFJM1Q.jpg?updatedAt=1797855659"
+    }
+  ]
+}
