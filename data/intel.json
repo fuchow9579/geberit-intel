@@ -1,20 +1,20 @@
 {
-  "generatedAtUtc": "2027-01-01T01:58:59Z",
-  "generatedAtLocal": "2027-01-01 09:58",
-  "dateStamp": "2027-01-01",
+  "generatedAtUtc": "2027-01-02T01:51:12Z",
+  "generatedAtLocal": "2027-01-02 09:51",
+  "dateStamp": "2027-01-02",
   "stats": {
-    "totalItems": 32,
-    "rejectedNoise": 408,
-    "rejectedBroken": 6,
-    "mergedCount": 33,
-    "keyCount": 28,
-    "projectsCount": 23,
-    "hkProjects": 19,
+    "totalItems": 26,
+    "rejectedNoise": 361,
+    "rejectedBroken": 4,
+    "mergedCount": 22,
+    "keyCount": 24,
+    "projectsCount": 19,
+    "hkProjects": 15,
     "macauProjects": 4,
     "competitors": 4,
-    "distributorsCount": 2,
-    "retailCount": 3,
-    "sourcesOk": 35,
+    "distributorsCount": 3,
+    "retailCount": 0,
+    "sourcesOk": 29,
     "sourcesTotal": 35
   },
   "topBriefIds": [
@@ -23,9 +23,9 @@
     "340c5f44befd",
     "b2365f79cae5",
     "23e831aa3920",
+    "7820261a85df",
     "d459650049db",
-    "786c530680c2",
-    "7820261a85df"
+    "e92416f034d3"
   ],
   "sources": [
     {
@@ -34,7 +34,7 @@
       "category": "distributors",
       "status": "ok",
       "count": 2,
-      "elapsedMs": 342,
+      "elapsedMs": 448,
       "error": ""
     },
     {
@@ -43,7 +43,7 @@
       "category": "projects",
       "status": "ok",
       "count": 1,
-      "elapsedMs": 929,
+      "elapsedMs": 1123,
       "error": ""
     },
     {
@@ -52,7 +52,7 @@
       "category": "projects",
       "status": "ok",
       "count": 0,
-      "elapsedMs": 2924,
+      "elapsedMs": 3018,
       "error": ""
     },
     {
@@ -60,8 +60,8 @@
       "name": "香港賣地、招標與地皮",
       "category": "projects",
       "status": "ok",
-      "count": 6,
-      "elapsedMs": 154,
+      "count": 5,
+      "elapsedMs": 233,
       "error": ""
     },
     {
@@ -69,8 +69,8 @@
       "name": "香港發展商補地價、重建與動工",
       "category": "projects",
       "status": "ok",
-      "count": 8,
-      "elapsedMs": 217,
+      "count": 9,
+      "elapsedMs": 211,
       "error": ""
     },
     {
@@ -79,7 +79,7 @@
       "category": "projects",
       "status": "ok",
       "count": 2,
-      "elapsedMs": 173,
+      "elapsedMs": 259,
       "error": ""
     },
     {
@@ -88,7 +88,7 @@
       "category": "projects",
       "status": "ok",
       "count": 2,
-      "elapsedMs": 182,
+      "elapsedMs": 210,
       "error": ""
     },
     {
@@ -97,7 +97,7 @@
       "category": "projects",
       "status": "ok",
       "count": 0,
-      "elapsedMs": 1029,
+      "elapsedMs": 1177,
       "error": ""
     },
     {
@@ -106,7 +106,7 @@
       "category": "projects",
       "status": "ok",
       "count": 3,
-      "elapsedMs": 516,
+      "elapsedMs": 536,
       "error": ""
     },
     {
@@ -115,7 +115,7 @@
       "category": "projects",
       "status": "ok",
       "count": 0,
-      "elapsedMs": 183,
+      "elapsedMs": 236,
       "error": ""
     },
     {
@@ -124,7 +124,7 @@
       "category": "retail",
       "status": "ok",
       "count": 0,
-      "elapsedMs": 121,
+      "elapsedMs": 236,
       "error": ""
     },
     {
@@ -133,26 +133,26 @@
       "category": "competitors",
       "status": "ok",
       "count": 1,
-      "elapsedMs": 225,
+      "elapsedMs": 232,
       "error": ""
     },
     {
       "id": "comp_hansgrohe",
       "name": "hansgrohe / AXOR 漢斯格雅",
       "category": "competitors",
-      "status": "ok",
+      "status": "error",
       "count": 0,
-      "elapsedMs": 182,
-      "error": ""
+      "elapsedMs": 118,
+      "error": "not well-formed (invalid token): line 1, column 41"
     },
     {
       "id": "comp_toto",
       "name": "TOTO 衛浴（Washlet / Neorest / 潔具）",
       "category": "competitors",
-      "status": "ok",
-      "count": 3,
-      "elapsedMs": 221,
-      "error": ""
+      "status": "error",
+      "count": 0,
+      "elapsedMs": 166,
+      "error": "not well-formed (invalid token): line 1, column 41"
     },
     {
       "id": "comp_toto_washlet",
@@ -160,7 +160,7 @@
       "category": "competitors",
       "status": "ok",
       "count": 3,
-      "elapsedMs": 195,
+      "elapsedMs": 230,
       "error": ""
     },
     {
@@ -169,7 +169,7 @@
       "category": "competitors",
       "status": "ok",
       "count": 0,
-      "elapsedMs": 206,
+      "elapsedMs": 241,
       "error": ""
     },
     {
@@ -178,7 +178,7 @@
       "category": "competitors",
       "status": "ok",
       "count": 0,
-      "elapsedMs": 194,
+      "elapsedMs": 263,
       "error": ""
     },
     {
@@ -186,8 +186,8 @@
       "name": "Duravit 杜拉維特",
       "category": "competitors",
       "status": "ok",
-      "count": 0,
-      "elapsedMs": 146,
+      "count": 1,
+      "elapsedMs": 288,
       "error": ""
     },
     {
@@ -196,17 +196,17 @@
       "category": "competitors",
       "status": "ok",
       "count": 0,
-      "elapsedMs": 156,
+      "elapsedMs": 217,
       "error": ""
     },
     {
       "id": "comp_zh_sanitary",
       "name": "大中華／港澳衛浴品牌動態（中文）",
       "category": "competitors",
-      "status": "ok",
+      "status": "error",
       "count": 0,
-      "elapsedMs": 122,
-      "error": ""
+      "elapsedMs": 179,
+      "error": "not well-formed (invalid token): line 1, column 41"
     },
     {
       "id": "gnews_hk_breaking",
@@ -214,7 +214,7 @@
       "category": "projects",
       "status": "ok",
       "count": 2,
-      "elapsedMs": 373,
+      "elapsedMs": 395,
       "error": ""
     },
     {
@@ -222,8 +222,8 @@
       "name": "澳門工程與博企即時快訊（近 14 天）",
       "category": "projects",
       "status": "ok",
-      "count": 7,
-      "elapsedMs": 317,
+      "count": 4,
+      "elapsedMs": 360,
       "error": ""
     },
     {
@@ -231,8 +231,8 @@
       "name": "國際衛浴競爭對手即時快訊（近 14 天）",
       "category": "competitors",
       "status": "ok",
-      "count": 9,
-      "elapsedMs": 465,
+      "count": 7,
+      "elapsedMs": 544,
       "error": ""
     },
     {
@@ -241,26 +241,26 @@
       "category": "competitors",
       "status": "ok",
       "count": 2,
-      "elapsedMs": 255,
+      "elapsedMs": 371,
       "error": ""
     },
     {
       "id": "hk_student_dorm_conversion",
       "name": "香港學生宿舍、全幢商住改建與翻新項目",
       "category": "projects",
-      "status": "ok",
-      "count": 9,
-      "elapsedMs": 251,
-      "error": ""
+      "status": "error",
+      "count": 0,
+      "elapsedMs": 141,
+      "error": "not well-formed (invalid token): line 1, column 41"
     },
     {
       "id": "hk_property_macro_retail",
       "name": "香港樓市註冊量、居屋及成交趨勢（裝修需求指標）",
       "category": "retail",
-      "status": "ok",
-      "count": 4,
-      "elapsedMs": 164,
-      "error": ""
+      "status": "error",
+      "count": 0,
+      "elapsedMs": 147,
+      "error": "not well-formed (invalid token): line 1, column 41"
     },
     {
       "id": "hk_public_buildings",
@@ -268,7 +268,7 @@
       "category": "projects",
       "status": "ok",
       "count": 0,
-      "elapsedMs": 158,
+      "elapsedMs": 216,
       "error": ""
     },
     {
@@ -277,7 +277,7 @@
       "category": "projects",
       "status": "ok",
       "count": 0,
-      "elapsedMs": 156,
+      "elapsedMs": 304,
       "error": ""
     },
     {
@@ -286,7 +286,7 @@
       "category": "retail",
       "status": "ok",
       "count": 0,
-      "elapsedMs": 168,
+      "elapsedMs": 259,
       "error": ""
     },
     {
@@ -295,7 +295,7 @@
       "category": "distributors",
       "status": "ok",
       "count": 0,
-      "elapsedMs": 188,
+      "elapsedMs": 197,
       "error": ""
     },
     {
@@ -304,17 +304,17 @@
       "category": "distributors",
       "status": "ok",
       "count": 0,
-      "elapsedMs": 175,
+      "elapsedMs": 251,
       "error": ""
     },
     {
       "id": "dist_ebon_h2o",
       "name": "分銷商 E. Bon 怡邦行 / H2O（衛浴與推廣）",
       "category": "distributors",
-      "status": "ok",
+      "status": "error",
       "count": 0,
-      "elapsedMs": 157,
-      "error": ""
+      "elapsedMs": 120,
+      "error": "not well-formed (invalid token): line 1, column 41"
     },
     {
       "id": "dist_bsc",
@@ -322,7 +322,7 @@
       "category": "distributors",
       "status": "ok",
       "count": 0,
-      "elapsedMs": 189,
+      "elapsedMs": 198,
       "error": ""
     },
     {
@@ -331,7 +331,7 @@
       "category": "distributors",
       "status": "ok",
       "count": 0,
-      "elapsedMs": 257,
+      "elapsedMs": 231,
       "error": ""
     },
     {
@@ -339,8 +339,8 @@
       "name": "怡邦行 (00599.HK) 企業公告及 BKEE 恒威網購動態",
       "category": "distributors",
       "status": "ok",
-      "count": 1,
-      "elapsedMs": 185,
+      "count": 2,
+      "elapsedMs": 283,
       "error": ""
     }
   ],
@@ -429,8 +429,8 @@
       "angle": "project",
       "region": "MO",
       "isKey": true,
-      "publishedAt": "2027-01-01T01:58:42Z",
-      "publishedLocal": "2027-01-01 09:58",
+      "publishedAt": "2027-01-02T01:50:55Z",
+      "publishedLocal": "2027-01-02 09:50",
       "geberitInsight": "工程視角：澳門公建或博企翻新／擴建工程，建議核對澳門承建商與業主顧問名單，爭取潔具及靜音排水入標。",
       "developers": [],
       "macauEntities": [
@@ -444,14 +444,6 @@
         {
           "publisher": "澳門公共建設局 (DSOP) 工程",
           "url": "https://www.dsop.gov.mo/news/news/3836"
-        },
-        {
-          "publisher": "TDM",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc1ZWOTI5clRtYW43eUw2MlZfcWlBVVlVMlNiVkZQejQ0Y1NRWnZSb0prMlZqcTNpV0lEdGtJS2JzRUQxa2VKcUx3TFl1bkx1TWxvUUpKM3FldEc0UXVMTy1Ob1lGaW1EaXRtcllWa0MzWmd6TnIyUzBEZm9tNS1seDI4S0RCbmVQaFZ4Z3RnZ21XUQ?oc=5"
-        },
-        {
-          "publisher": "澳門特別行政區政府入口網站",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvNjBLWmY3VGtxWGg5Y0k2QXJfSnlNWnhUeHFsYmhuVWViYUZGRG5PNWlXOVBCY2xhWkJSc0VUNDVlQXpJMnlobWE3bEZqd0tSVHc?oc=5"
         }
       ]
     },
@@ -467,8 +459,8 @@
       "angle": "project",
       "region": "MO",
       "isKey": true,
-      "publishedAt": "2027-01-01T01:58:42Z",
-      "publishedLocal": "2027-01-01 09:58",
+      "publishedAt": "2027-01-02T01:50:55Z",
+      "publishedLocal": "2027-01-02 09:50",
       "geberitInsight": "工程視角：澳門公建或博企翻新／擴建工程，建議核對澳門承建商與業主顧問名單，爭取潔具及靜音排水入標。",
       "developers": [],
       "macauEntities": [
@@ -501,8 +493,8 @@
       "angle": "project",
       "region": "MO",
       "isKey": true,
-      "publishedAt": "2027-01-01T01:58:42Z",
-      "publishedLocal": "2027-01-01 09:58",
+      "publishedAt": "2027-01-02T01:50:55Z",
+      "publishedLocal": "2027-01-02 09:50",
       "geberitInsight": "工程視角：澳門公建或博企翻新／擴建工程，建議核對澳門承建商與業主顧問名單，爭取潔具及靜音排水入標。",
       "developers": [],
       "macauEntities": [],
@@ -581,126 +573,6 @@
         }
       ],
       "imageUrl": "https://s.yimg.com/lo/mysterio/api/f1915d835e00133bd7f977f16ff19d9d83ec55cf92add285e74f22d5aff794db/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2F28hse_com_210%2Ffb98f2868f9f71262c75c1b31fda6ccd.jpg_up.jpg"
-    },
-    {
-      "id": "9a087caf7615",
-      "title": "《港樓》美聯馬泰陽：2026年超級一手豪宅交投創新高 明年整體物業註冊量料挑戰8.8萬宗",
-      "summary": "美聯集團行政總裁暨美聯物業執行董事馬泰陽指出，回顧2026年，本港住宅樓價呈「先急升、後微調」格局，全年暫升9.24%，連升兩年。在住屋需求相當強勁下，2026年美聯「租金走勢圖」首11個月累升5.53%，連升四年。 據美聯物業研究中心綜合土地註冊處資料顯示，今年截至12月30日，整體物業(包括一手私樓、二手住宅、一手公營房屋、工商舖、純車位及其他等)註冊量共錄85,966宗，較2025年高出約6 ...",
-      "url": "https://hk.finance.yahoo.com/news/%E6%B8%AF%E6%A8%93-%E7%BE%8E%E8%81%AF%E9%A6%AC%E6%B3%B0%E9%99%BD-2026%E5%B9%B4%E8%B6%85%E7%B4%9A-%E6%89%8B%E8%B1%AA%E5%AE%85%E4%BA%A4%E6%8A%95%E5%89%B5%E6%96%B0%E9%AB%98-%E6%98%8E%E5%B9%B4%E6%95%B4%E9%AB%94%E7%89%A9%E6%A5%AD%E8%A8%BB%E5%86%8A%E9%87%8F%E6%96%99%E6%8C%91%E6%88%B08-073421762.html",
-      "publisher": "雅虎財經",
-      "feedId": "hk_property_macro_retail",
-      "feedName": "香港樓市註冊量、居屋及成交趨勢（裝修需求指標）",
-      "category": "retail",
-      "angle": "retail",
-      "region": "HK",
-      "isKey": false,
-      "publishedAt": "2026-12-30T23:34:00Z",
-      "publishedLocal": "2026-12-31 07:34",
-      "geberitInsight": "零售視角：涉及本地衛浴零售、裝修趨勢或節水標準，可配合經銷商推廣策略及陳列室展示作即時部署。",
-      "developers": [],
-      "macauEntities": [],
-      "brands": [],
-      "entities": [],
-      "relatedSources": [
-        {
-          "publisher": "雅虎財經",
-          "url": "https://hk.finance.yahoo.com/news/%E6%B8%AF%E6%A8%93-%E7%BE%8E%E8%81%AF%E9%A6%AC%E6%B3%B0%E9%99%BD-2026%E5%B9%B4%E8%B6%85%E7%B4%9A-%E6%89%8B%E8%B1%AA%E5%AE%85%E4%BA%A4%E6%8A%95%E5%89%B5%E6%96%B0%E9%AB%98-%E6%98%8E%E5%B9%B4%E6%95%B4%E9%AB%94%E7%89%A9%E6%A5%AD%E8%A8%BB%E5%86%8A%E9%87%8F%E6%96%99%E6%8C%91%E6%88%B08-073421762.html"
-        }
-      ],
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png"
-    },
-    {
-      "id": "d459650049db",
-      "title": "GROHE Rewards Excellence in Architecture and Design Through the Fifth GROHE SPA Bath & Design Awards",
-      "summary": "GROHE, a leading global brand for complete bathroom solutions and kitchen fittings, has announced the winners of the fifth edition of the GROHE SPA Bath & Design Awards, recognising excellence in bath ...",
-      "url": "https://www.business-standard.com/content/press-releases-ani/grohe-rewards-excellence-in-architecture-and-design-through-the-fifth-grohe-spa-bath-design-awards-126122800561_1.html",
-      "publisher": "Business Standard",
-      "feedId": "comp_grohe",
-      "feedName": "GROHE 高儀（衛浴產品與項目）",
-      "category": "competitors",
-      "angle": "project",
-      "region": "GLOBAL",
-      "isKey": true,
-      "publishedAt": "2026-12-30T20:00:00Z",
-      "publishedLocal": "2026-12-31 04:00",
-      "geberitInsight": "工程競品視角：對手正積極切入酒店或大型項目渠道，建議比對 Geberit 方案賣點並留意現有客戶專案防禦。",
-      "developers": [],
-      "macauEntities": [],
-      "brands": [
-        "GROHE",
-        "TOTO",
-        "Roca / Laufen"
-      ],
-      "entities": [
-        "GROHE",
-        "TOTO",
-        "Roca / Laufen"
-      ],
-      "relatedSources": [
-        {
-          "publisher": "Business Standard",
-          "url": "https://www.business-standard.com/content/press-releases-ani/grohe-rewards-excellence-in-architecture-and-design-through-the-fifth-grohe-spa-bath-design-awards-126122800561_1.html"
-        },
-        {
-          "publisher": "Ad Hoc News",
-          "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/toto-stock-commits-jpy-71-billion-to-ceramics-expansion/70710296"
-        },
-        {
-          "publisher": "The Japan News",
-          "url": "https://japannews.yomiuri.co.jp/business/companies/20261229-366477/"
-        },
-        {
-          "publisher": "The Mainichi",
-          "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0bu/007000c"
-        },
-        {
-          "publisher": "ainvest",
-          "url": "https://www.ainvest.com/news/ai-says-it-solved-the-toilet-splash-toto-makes-its-money-in-the-chip-fab-2612/"
-        },
-        {
-          "publisher": "Contractor Magazine",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMzQ1dThXaUxyVVNlTDJab1AtVjd3eFJHeFNFaXdCS2JDcGhNRXVQazNRT19KanV2Zl9Mb0FRZG1ablBMemV6S0xRXzBoQU1DcTBYanMwRnFVLS1TbnBxenFLYW16UFREd1ktRThmaldFaW04TGNkSlVlQVl3aG5uQ0IyTElqd2Ewc0wzWV9PVGp0S0QtS2VDMXBuWURIUTNHVmh0QjZkYVZtb3JLZUNOa00yWDJJaE5EUnhaZlZQejQtZHp0?oc=5"
-        },
-        {
-          "publisher": "ANI News",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeTl5bWFKaExvMUxNdFUtSUQyd2cyN2xQaTF1WkV4U0sxeEN1ZUt3ZnMzRUFRVnJaN1drV25CZmZzY0pvLTQ3c05kYnFHTjk1a1VVZXdHUVhvOFh1bHR2YS1KUXpkUmtqb245Vjc2dFkxekU3YXJOM3c4LV9ieS05M0I5V1JyVW03SXpBMWRSYmFQZ2dHSmF4QXMzV0loRnFxYTBqWXcwcmwxVm1rZTN5VXRzQXB5cmYxZkFBZjNFM1huZTlPWGtSZDJXVGgxTU0tWW1TcjM0UDBKODRVSjlPMkUtTGpOZ3h5RXc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "786c530680c2",
-      "title": "港置：今年二手居屋註冊錄5563宗 創兩年新高",
-      "summary": "受惠於今年樓市交投回暖，二手居屋市場表現平穩向好。香港置業研究部董事王品弟表示，據香港置業資料研究部綜合土地註冊處資料顯示，2026年截至12月29日，二手居屋（包括已補地價的自由市場及未補地價的第二市場），在扣除宏福苑個案後，錄5,563宗註冊，較去年全年的5,398宗輕微增加約3.1%，創兩年新高。房委會已於12月28日向成功通過詳細資格審核的「白居二2025」申請者發出批准信及確認書，料有助 ...",
-      "url": "https://www.wenweipo.com/a/202612/30/AP6b350845e4b0ab208cde2da7.html",
-      "publisher": "香港文匯網",
-      "feedId": "hk_property_macro_retail",
-      "feedName": "香港樓市註冊量、居屋及成交趨勢（裝修需求指標）",
-      "category": "retail",
-      "angle": "retail",
-      "region": "HK",
-      "isKey": true,
-      "publishedAt": "2026-12-30T16:00:00Z",
-      "publishedLocal": "2026-12-31 00:00",
-      "geberitInsight": "零售視角：涉及本地衛浴零售、裝修趨勢或節水標準，可配合經銷商推廣策略及陳列室展示作即時部署。",
-      "developers": [
-        "香港政府／房委會"
-      ],
-      "macauEntities": [],
-      "brands": [],
-      "entities": [
-        "香港政府／房委會"
-      ],
-      "relatedSources": [
-        {
-          "publisher": "香港文匯網",
-          "url": "https://www.wenweipo.com/a/202612/30/AP6b350845e4b0ab208cde2da7.html"
-        },
-        {
-          "publisher": "香港經濟日報",
-          "url": "https://paper.hket.com/article/4248661/%E4%BA%8C%E6%89%8B%E5%B1%85%E5%B1%8B%E8%A8%BB%E5%86%8A5563%E5%AE%97%20%E5%89%B5%E5%85%A9%E5%B9%B4%E9%AB%98"
-        }
-      ],
-      "imageUrl": "https://dw-media.wenweipo.com/dams/wwpproduct/image/202612/30/6b35081ee4b08bfc210b9da81.jpg"
     },
     {
       "id": "6971d827e87d",
@@ -823,78 +695,6 @@
       "imageUrl": "https://mdb.ad-hoc-news.de/bild/bild-2405036_1200_675.webp"
     },
     {
-      "id": "d63d3aa6510c",
-      "title": "內地酒店營運商進軍香港！112萬月租灣仔全幢改建學生宿舍 租用比收購划算？",
-      "summary": "近年不少財團購入商廈及酒店改建學生宿舍，但看好學生住宿需求，未必需要持有物業。除了收購物業，亦有營運商選擇租用全幢，專注經營住宿業務。繼京東集團早前斥資約2.8億元購入灣仔軒尼詩道218號全幢酒店，近日再有內地酒店營運商以月租約112萬元承租同區軒尼詩道163號全幢商住物業，首度進軍香港市場，擬改裝為學生宿舍，並引入酒店服務及管理標準。購入物業除了收取租金，日後樓價上升亦可獲利；租用物業則免卻大筆 ...",
-      "url": "https://hk.finance.yahoo.com/news/%E5%85%A7%E5%9C%B0%E9%85%92%E5%BA%97%E7%87%9F%E9%81%8B%E5%95%86%E9%80%B2%E8%BB%8D%E9%A6%99%E6%B8%AF-112%E8%90%AC%E6%9C%88%E7%A7%9F%E7%81%A3%E4%BB%94%E5%85%A8%E5%B9%A2%E6%94%B9%E5%BB%BA%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D-%E7%A7%9F%E7%94%A8%E6%AF%94%E6%94%B6%E8%B3%BC%E5%88%92%E7%AE%97-094057831.html",
-      "publisher": "雅虎財經",
-      "feedId": "hk_student_dorm_conversion",
-      "feedName": "香港學生宿舍、全幢商住改建與翻新項目",
-      "category": "projects",
-      "angle": "project",
-      "region": "HK",
-      "isKey": true,
-      "publishedAt": "2026-12-30T01:40:00Z",
-      "publishedLocal": "2026-12-30 09:40",
-      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
-      "developers": [],
-      "macauEntities": [],
-      "brands": [],
-      "entities": [
-        "香港政府／房委會"
-      ],
-      "relatedSources": [
-        {
-          "publisher": "雅虎財經",
-          "url": "https://hk.finance.yahoo.com/news/%E5%85%A7%E5%9C%B0%E9%85%92%E5%BA%97%E7%87%9F%E9%81%8B%E5%95%86%E9%80%B2%E8%BB%8D%E9%A6%99%E6%B8%AF-112%E8%90%AC%E6%9C%88%E7%A7%9F%E7%81%A3%E4%BB%94%E5%85%A8%E5%B9%A2%E6%94%B9%E5%BB%BA%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D-%E7%A7%9F%E7%94%A8%E6%AF%94%E6%94%B6%E8%B3%BC%E5%88%92%E7%AE%97-094057831.html"
-        },
-        {
-          "publisher": "香港01",
-          "url": "https://www.hk01.com/%E5%9C%B0%E7%94%A2%E6%A8%93%E5%B8%82/60426934/%E7%81%A3%E4%BB%94%E8%BB%92%E5%B0%BC%E8%A9%A9%E9%81%93%E5%95%86%E4%BD%8F%E6%A8%93%E6%9C%88%E7%A7%9F112%E8%90%AC-%E5%85%A7%E5%9C%B0%E9%85%92%E5%BA%97%E7%87%9F%E9%81%8B%E5%95%86%E6%89%BF%E7%A7%9F%E4%BD%9C%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D"
-        },
-        {
-          "publisher": "香港文匯網",
-          "url": "https://www.wenweipo.com/a/202612/29/AP6b3384fde4b0ab208cde0b04.html"
-        },
-        {
-          "publisher": "am730",
-          "url": "https://www.am730.com.hk/article/1071687"
-        },
-        {
-          "publisher": "on.cc東網",
-          "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261229/bkn-20261229154639132-1229_00842_001.html"
-        }
-      ],
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/f2fadb2b48bddda8cfe982e6a6572bc1c24704e4f465b96dc29a10f808f0a85a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F28hse_com_210%2F7829774c03cd59228535cfd487febf36.jpg_up.jpg"
-    },
-    {
-      "id": "2b62aaa3355d",
-      "title": "【樓市指南針】酒店改學生宿舍回報最少5%？",
-      "summary": "【Now財經台】專上院校非本地生比例升至50%，令宿位需求持續增加，唔少財團都睇準呢個商機，當中又以中資態度最積極，其中，華潤隆地今年已斥資近14億元，收購葵涌3幢酒店改裝學生宿舍，提供1230個宿位。不過，亦有資深投資者購入上環酒店後，未有改裝成學生宿舍，「大財團進取、個人投資者保守」呢個現象背後有咩考慮？酒店改裝學生宿舍投資回報如何？ 高力香港研究部及零售顧問主管李婉茵指，大財團近年積極出手， ...",
-      "url": "https://finance.now.com/news/post.php?id=998921&type=property",
-      "publisher": "Now 財經",
-      "feedId": "hk_student_dorm_conversion",
-      "feedName": "香港學生宿舍、全幢商住改建與翻新項目",
-      "category": "projects",
-      "angle": "project",
-      "region": "HK",
-      "isKey": true,
-      "publishedAt": "2026-12-30T00:17:00Z",
-      "publishedLocal": "2026-12-30 08:17",
-      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
-      "developers": [],
-      "macauEntities": [],
-      "brands": [],
-      "entities": [],
-      "relatedSources": [
-        {
-          "publisher": "Now 財經",
-          "url": "https://finance.now.com/news/post.php?id=998921&type=property"
-        }
-      ],
-      "imageUrl": "https://d1x4njjgkw4jf2.cloudfront.net/nowfin/NewsImage/FIN-BNC-COMPASS-261230-1400.jpg"
-    },
-    {
       "id": "fe5f7286811d",
       "title": "麗新元朗中心轉型 建2幢商住大樓",
       "summary": "隨着新界西北發展提速，元朗東頭工業區加快由傳統工業區蛻變成商住社區，當中麗新元朗中心已經完成補地價，將會重建成2幢商住大樓，總樓面約48.7萬平方呎，提供逾千伙。",
@@ -925,28 +725,56 @@
       ]
     },
     {
-      "id": "affa3b688749",
-      "title": "二手居屋 最新每宗均價432.4萬元：十大熱門屋苑買賣登記狀況曝光",
-      "summary": "二手居屋 11月平均每宗涉約429.0萬元，但如不計算宏福苑的登記，上月二手居屋每宗均價約為432.4萬元，比前月實錄均價422.8萬元升2.28%，創37月新高。如按屋苑細分，撇除宏福苑後，11月沙田穗禾苑以11宗買賣登記登頂熱賣居屋屋苑，按月升約83% ...",
-      "url": "https://www.businesstimes.com.hk/articles/368217/%e4%ba%8c%e6%89%8b%e5%b1%85%e5%b1%8b-%e6%9c%80%e6%96%b0%e6%af%8f%e5%ae%97%e5%9d%87%e5%83%b9-%e5%8d%81%e5%a4%a7%e7%86%b1%e9%96%80%e5%b1%8b%e8%8b%91%e8%b2%b7%e8%b3%a3%e7%99%bb%e8%a8%98/",
-      "publisher": "香港財經時報",
-      "feedId": "hk_property_macro_retail",
-      "feedName": "香港樓市註冊量、居屋及成交趨勢（裝修需求指標）",
-      "category": "retail",
-      "angle": "retail",
-      "region": "HK",
-      "isKey": false,
-      "publishedAt": "2026-12-29T14:56:00Z",
-      "publishedLocal": "2026-12-29 22:56",
-      "geberitInsight": "零售視角：涉及本地衛浴零售、裝修趨勢或節水標準，可配合經銷商推廣策略及陳列室展示作即時部署。",
+      "id": "d459650049db",
+      "title": "GROHE Rewards Excellence in Architecture and Design Through the Fifth GROHE SPA Bath & Design Awards",
+      "summary": "GROHE, a leading global brand for complete bathroom solutions and kitchen fittings, has announced the winners of the fifth edition of the GROHE SPA Bath & Design Awards, recognising excellence in bath ...",
+      "url": "https://www.business-standard.com/content/press-releases-ani/grohe-rewards-excellence-in-architecture-and-design-through-the-fifth-grohe-spa-bath-design-awards-126122800561_1.html",
+      "publisher": "Business Standard",
+      "feedId": "comp_grohe",
+      "feedName": "GROHE 高儀（衛浴產品與項目）",
+      "category": "competitors",
+      "angle": "project",
+      "region": "GLOBAL",
+      "isKey": true,
+      "publishedAt": "2026-12-29T10:53:00Z",
+      "publishedLocal": "2026-12-29 18:53",
+      "geberitInsight": "工程競品視角：對手正積極切入酒店或大型項目渠道，建議比對 Geberit 方案賣點並留意現有客戶專案防禦。",
       "developers": [],
       "macauEntities": [],
-      "brands": [],
-      "entities": [],
+      "brands": [
+        "GROHE",
+        "TOTO",
+        "Duravit"
+      ],
+      "entities": [
+        "GROHE",
+        "TOTO",
+        "Duravit"
+      ],
       "relatedSources": [
         {
-          "publisher": "香港財經時報",
-          "url": "https://www.businesstimes.com.hk/articles/368217/%e4%ba%8c%e6%89%8b%e5%b1%85%e5%b1%8b-%e6%9c%80%e6%96%b0%e6%af%8f%e5%ae%97%e5%9d%87%e5%83%b9-%e5%8d%81%e5%a4%a7%e7%86%b1%e9%96%80%e5%b1%8b%e8%8b%91%e8%b2%b7%e8%b3%a3%e7%99%bb%e8%a8%98/"
+          "publisher": "Business Standard",
+          "url": "https://www.business-standard.com/content/press-releases-ani/grohe-rewards-excellence-in-architecture-and-design-through-the-fifth-grohe-spa-bath-design-awards-126122800561_1.html"
+        },
+        {
+          "publisher": "The Japan News",
+          "url": "https://japannews.yomiuri.co.jp/business/companies/20261229-366477/"
+        },
+        {
+          "publisher": "ainvest",
+          "url": "https://www.ainvest.com/news/ai-says-it-solved-the-toilet-splash-toto-makes-its-money-in-the-chip-fab-2612/"
+        },
+        {
+          "publisher": "India Today on MSN",
+          "url": "https://www.msn.com/en-in/news/other/live-in-luxe-duravit/ar-AA2jRnQP"
+        },
+        {
+          "publisher": "Big News Network.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaV9oRWdrMEYyWnYtTmJTSmVLVnJfRFBfZ19KRkdVaEJRenpld25JZ1BBdkVSQkdfLUJscjRSeUliUnlSZnl5bXpKSGlCMEZmbjdBbGlLNWlkNDFyTW1EVmt0MnV5YlQ4VThvdTNxX0Iyb0FKdzNkVVhRejJWZl9QN2p2TzVJS25kSVdQU3ZMaFk2RmZOWXRjV21ha2hGaUFWWkRRaDZHODZOZWdsdXo4cUV4Z3NpUG1oVUVmeVdrSEJRODhidUQtd19Ca05ZVkpJcnNXc1VQVGxSN2t2?oc=5"
+        },
+        {
+          "publisher": "ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeTl5bWFKaExvMUxNdFUtSUQyd2cyN2xQaTF1WkV4U0sxeEN1ZUt3ZnMzRUFRVnJaN1drV25CZmZzY0pvLTQ3c05kYnFHTjk1a1VVZXdHUVhvOFh1bHR2YS1KUXpkUmtqb245Vjc2dFkxekU3YXJOM3c4LV9ieS05M0I5V1JyVW03SXpBMWRSYmFQZ2dHSmF4QXMzV0loRnFxYTBqWXcwcmwxVm1rZTN5VXRzQXB5cmYxZkFBZjNFM1huZTlPWGtSZDJXVGgxTU0tWW1TcjM0UDBKODRVSjlPMkUtTGpOZ3h5RXc?oc=5"
         }
       ]
     },
@@ -1320,67 +1148,33 @@
       "imageUrl": "https://cdn3.am730.com.hk/processed/2026-12/1070847/article/1070847/wm/01MAHJSRQEC3RVNVK9DK30XMQ6.JPG?updatedAt=1798035869"
     },
     {
-      "id": "bcbbb61fb50d",
-      "title": "學生宿舍｜無牌經營床位寓所招學生入住 兼違消防規定 經營者今認罪判罰4.2萬元",
-      "summary": "在「留學香港」品牌推動下，近年赴港的外地學生愈來愈多，住宿需求亦趨增，也衍生不法生意。政府今日 (23日)公布，再有一所自稱「學生宿舍」的經營者，因觸犯《床位寓所條例》（第447章），今日在九龍城裁判法院被定罪；今次也是歷來第二宗同類定罪。",
-      "url": "https://news.hket.com/article/4245736/%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D%EF%BD%9C%E7%84%A1%E7%89%8C%E7%B6%93%E7%87%9F%E5%BA%8A%E4%BD%8D%E5%AF%93%E6%89%80%E6%8B%9B%E5%AD%B8%E7%94%9F%E5%85%A5%E4%BD%8F%E3%80%80%E5%85%BC%E9%81%95%E6%B6%88%E9%98%B2%E8%A6%8F%E5%AE%9A%E3%80%80%E7%B6%93%E7%87%9F%E8%80%85%E4%BB%8A%E8%AA%8D%E7%BD%AA%E5%88%A4%E7%BD%B04.2%E8%90%AC%E5%85%83?mtc=10009",
-      "publisher": "news.hket",
-      "feedId": "hk_student_dorm_conversion",
-      "feedName": "香港學生宿舍、全幢商住改建與翻新項目",
-      "category": "projects",
-      "angle": "project",
+      "id": "7cf8aa0b4f80",
+      "title": "怡邦行控股(00599) 展示文件",
+      "summary": "怡邦行控股有限公司(00599)公布截至2024年9月30日止中期業績: 股東應佔溢利: 888.6萬元, 同比升 5.65% (去年同期純利841.1萬元) ...",
+      "url": "https://hk.finance.yahoo.com/news/%E6%80%A1%E9%82%A6%E8%A1%8C%E6%8E%A7%E8%82%A1-00599-%E4%B8%AD%E6%9C%9F%E7%B4%94%E5%88%A9889%E8%90%AC%E5%85%83%E5%8D%876-%E4%B8%8D%E6%B4%BE%E6%81%AF-182551920.html",
+      "publisher": "信報網站",
+      "feedId": "dist_ebon_hkex_bkee",
+      "feedName": "怡邦行 (00599.HK) 企業公告及 BKEE 恒威網購動態",
+      "category": "distributors",
+      "angle": "retail",
       "region": "HK",
       "isKey": false,
-      "publishedAt": "2026-12-23T02:04:00Z",
-      "publishedLocal": "2026-12-23 10:04",
-      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
+      "publishedAt": "2026-12-22T08:00:00Z",
+      "publishedLocal": "2026-12-22 16:00",
+      "geberitInsight": "分銷商零售動態：留意推廣優惠、陳列室活動或新代理品牌。",
       "developers": [],
       "macauEntities": [],
       "brands": [],
-      "entities": [],
-      "relatedSources": [
-        {
-          "publisher": "news.hket",
-          "url": "https://news.hket.com/article/4245736/%E5%AD%B8%E7%94%9F%E5%AE%BF%E8%88%8D%EF%BD%9C%E7%84%A1%E7%89%8C%E7%B6%93%E7%87%9F%E5%BA%8A%E4%BD%8D%E5%AF%93%E6%89%80%E6%8B%9B%E5%AD%B8%E7%94%9F%E5%85%A5%E4%BD%8F%E3%80%80%E5%85%BC%E9%81%95%E6%B6%88%E9%98%B2%E8%A6%8F%E5%AE%9A%E3%80%80%E7%B6%93%E7%87%9F%E8%80%85%E4%BB%8A%E8%AA%8D%E7%BD%AA%E5%88%A4%E7%BD%B04.2%E8%90%AC%E5%85%83?mtc=10009"
-        }
-      ]
-    },
-    {
-      "id": "7c477211977a",
-      "title": "長實32億奪石門地！地價高兩年前逾五成 為何加息仍買地？",
-      "summary": "文：易家成樓市前景如何，與其聽發展商怎樣說，不如看他們願意付多少錢買地。市況未明、息口回升，從發展商的投地取態，往往可窺見市場信心的消長。長實近日以32.08億元投得沙田石門大涌橋路與安心街交界住宅地，每呎樓面地價約5,997元，較兩年前同區批出的兩幅住宅地高逾五成，亦是集團自2022年12月以來首次奪得住宅官地。相隔四年，長實再度中標，碰巧本港銀行重啟加息周期，時機耐人尋味。究竟是長實看好本港樓 ...",
-      "url": "https://hk.finance.yahoo.com/news/%E9%95%B7%E5%AF%A632%E5%84%84%E5%A5%AA%E7%9F%B3%E9%96%80%E5%9C%B0-%E5%9C%B0%E5%83%B9%E9%AB%98%E5%85%A9%E5%B9%B4%E5%89%8D%E9%80%BE%E4%BA%94%E6%88%90-%E7%82%BA%E4%BD%95%E5%8A%A0%E6%81%AF%E4%BB%8D%E8%B2%B7%E5%9C%B0-050448578.html",
-      "publisher": "雅虎財經",
-      "feedId": "hk_land_tenders",
-      "feedName": "香港賣地、招標與地皮",
-      "category": "projects",
-      "angle": "project",
-      "region": "HK",
-      "isKey": true,
-      "publishedAt": "2026-12-22T21:04:00Z",
-      "publishedLocal": "2026-12-23 05:04",
-      "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
-      "developers": [
-        "長實 CK"
-      ],
-      "macauEntities": [],
-      "brands": [],
       "entities": [
-        "長實 CK",
-        "新鴻基 SHKP",
-        "會德豐"
+        "E. Bon / 怡邦行 (H2O)"
       ],
       "relatedSources": [
         {
-          "publisher": "雅虎財經",
-          "url": "https://hk.finance.yahoo.com/news/%E9%95%B7%E5%AF%A632%E5%84%84%E5%A5%AA%E7%9F%B3%E9%96%80%E5%9C%B0-%E5%9C%B0%E5%83%B9%E9%AB%98%E5%85%A9%E5%B9%B4%E5%89%8D%E9%80%BE%E4%BA%94%E6%88%90-%E7%82%BA%E4%BD%95%E5%8A%A0%E6%81%AF%E4%BB%8D%E8%B2%B7%E5%9C%B0-050448578.html"
-        },
-        {
-          "publisher": "Now 新聞",
-          "url": "https://news.now.com/home/finance/player?newsId=674088"
+          "publisher": "信報網站",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzSkxjc182T1FvX3BBMjFSdW5PcWIxb08zSkswUUhlT2NQQmk5SnlldjNMOTZzak1CbHpOSThibTU4WHFEODB4S3VqRVlZcHRRTFd1RS04amU4Y0RPNGlrWUdrSS1uUQ?oc=5"
         }
       ],
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/114c41c9086f85f184b021738005a841da7d7884ca36966bd81d0d596f3386d6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fvi%2F28hse_com_210%2F18f26557b1c2e6ee35d91f13dd032548.jpg_up.jpg"
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png"
     },
     {
       "id": "746d7b662964",
@@ -1418,35 +1212,43 @@
       "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882451_1_M_20261222131237.jpg"
     },
     {
-      "id": "2c869e771a99",
-      "title": "長實逾32億奪沙田石門住宅地 符合市場預期 長實：繼續在本地投資",
-      "summary": "是次截標地皮佔地約8.6萬方呎，可建總樓面約53.5萬方呎，住宅面積佔約51.8萬方呎，預計提供約960個單位。另外設有約1.7萬方呎商業樓面，同時需要提供公眾停車場，項目須於2032年9月底前完成。市場對該用地的估值介乎約24.1億至42.8億元，即每方呎樓面地價約4,500至8,000元。",
-      "url": "https://www.am730.com.hk/article/1070387",
-      "publisher": "am730",
+      "id": "09fdb22657df",
+      "title": "長實逾32億元投得沙田石門大涌橋路住宅地 符合預期",
+      "summary": "【Now新聞台】沙田石門大涌橋路住宅地皮，由長實集團以逾32億元投得，每平方呎樓面地價符合預期。 上周五(18日)截標的石門大涌橋路與安心街交界住宅地皮，政府公布招標結果，由長實集團以32.08億元，擊敗新鴻基地產、會德豐地產等6間發展商或財團投得，每平方呎樓面地價約6000元。 長實集團回應表示，只要項目有合理回報，會繼續在本港投資。 大涌橋路項目面積約8.6萬平方呎，最高可建樓面面積約53.4 ...",
+      "url": "https://news.now.com/home/finance/player?newsId=674088",
+      "publisher": "Now 新聞",
       "feedId": "hk_developers_projects",
       "feedName": "新鴻基、恒基、長實、新世界、信和、會德豐工程項目",
       "category": "projects",
       "angle": "project",
       "region": "HK",
       "isKey": true,
-      "publishedAt": "2026-12-21T01:54:00Z",
-      "publishedLocal": "2026-12-21 09:54",
+      "publishedAt": "2026-12-21T11:39:00Z",
+      "publishedLocal": "2026-12-21 19:39",
       "geberitInsight": "工程視角：項目進入批圖、強拍或上蓋建造期，正值 MEP 及衛浴選料黃金窗口，建議安排 Project Team 跟進規格與報價。",
       "developers": [
-        "長實 CK"
+        "新鴻基 SHKP",
+        "長實 CK",
+        "會德豐"
       ],
       "macauEntities": [],
       "brands": [],
       "entities": [
-        "長實 CK"
+        "新鴻基 SHKP",
+        "長實 CK",
+        "會德豐"
       ],
       "relatedSources": [
+        {
+          "publisher": "Now 新聞",
+          "url": "https://news.now.com/home/finance/player?newsId=674088"
+        },
         {
           "publisher": "am730",
           "url": "https://www.am730.com.hk/article/1070387"
         }
       ],
-      "imageUrl": "https://cdn3.am730.com.hk/processed/2026-12/1070387/article/1070387/wm/01MAC08TYS87MYF0WNCQYFJM1Q.jpg?updatedAt=1797855659"
+      "imageUrl": "https://d1x4njjgkw4jf2.cloudfront.net/nownews/NewsImage/FIN-LAND-SHATIN-261221-1900.jpg"
     }
   ]
 }
